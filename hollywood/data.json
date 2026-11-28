@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:56:39.685537+00:00",
+ "updated": "2026-11-28T20:15:46.294830+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 64,
+ "search_cursor": 66,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
@@ -358,6 +358,38 @@
   "ecd3b491c726cc92"
  ],
  "items": [
+  {
+   "id": "b7c8e5f2cce32db5",
+   "title": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
+   "link": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/",
+   "summary": "Rob Lowe recently revealed he and his “Hotel New Hampshire” co-stars, which included Nastassja Kinski, Jodie Foster and others, were encouraged to have sex with one another by director Tony Richardson. Lowe made the claim in his recently released Netflix documentary, “The Outsider.” Lowe was cast in the 1984 film after breaking out in Francis […]",
+   "source": "Variety",
+   "author": "Payton Turkeltaub",
+   "published": "2026-11-28T19:44:28+00:00",
+   "found": "2026-11-28T20:15:46.294830+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2f9e470194343110",
+   "title": "Scout Willis, Will Peltz and Kurt Deimer to Star in Indie Thriller ‘The Prostitute’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003/",
+   "summary": "Scout Willis, Will Peltz and Kurt Deimer lead the cast of writer-director Paul Boyd’s dark psychological thriller “The Prostitute.” The indie film stars Peltz (“Euphoria,” “Manifest,” “Unfriended”) as a young, struggling filmmaker living out of his van in Hollywood who becomes fixated on documenting a mysterious blonde woman (Willis) he encounters on the streets. As […]",
+   "source": "Variety",
+   "author": "Marcmalkin",
+   "published": "2026-11-28T16:08:43+00:00",
+   "found": "2026-11-28T20:15:46.294830+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "72b5f47cb8e073b2",
    "title": "Anurag Kashyap, Ranjan Singh Back Haryana-Rooted Short ‘The Melody of Destiny’ as Executive Producers (EXCLUSIVE)",
