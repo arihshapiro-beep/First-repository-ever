@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:35:55.354047+00:00",
+ "updated": "2026-11-29T19:23:36.474066+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 70,
+ "search_cursor": 72,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
@@ -358,6 +358,21 @@
   "ecd3b491c726cc92"
  ],
  "items": [
+  {
+   "id": "92a6cc3925197537",
+   "title": "Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut",
+   "link": "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/",
+   "summary": "Cinema owners should be thankful for the Hunger Games. Without “Sunrise on the Reaping,” the latest entry in Lionsgate’s dystopian franchise, this could have been a dreary Thanksgiving at the box office. “Sunrise on the Reaping” remained a force in its second weekend, feasting on $83.6 million from 4,018 venues between Wednesday and Sunday while […]",
+   "source": "Variety",
+   "author": "Rebecca Rubin",
+   "published": "2026-11-29T16:14:14+00:00",
+   "found": "2026-11-29T19:23:36.474066+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "1810d2cb1c951a5c",
    "title": "Franco-Ivorian Post-Production Outfit Cinekita Inks Deal With Ivory Coast Government to Support Local Cinema",
