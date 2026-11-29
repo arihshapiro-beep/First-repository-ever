@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:15:46.294830+00:00",
+ "updated": "2026-11-29T01:25:32.081978+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 66,
+ "search_cursor": 68,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
@@ -358,6 +358,21 @@
   "ecd3b491c726cc92"
  ],
  "items": [
+  {
+   "id": "8ea1f7fa37c4f6b0",
+   "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
+   "link": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
+   "summary": "Danny Trejo is claiming he tried to exit the pro-ICE film “Pawn Shop” from Ben Shapiro’s production company, The Daily Wire, but was told they’d “sue the hell out of me” if he did. “You know what? I tried, and they said no, they’d sue the hell out of me,” Trejo told TMZ Saturday when […]",
+   "source": "Variety",
+   "author": "Payton Turkeltaub",
+   "published": "2026-11-28T22:26:43+00:00",
+   "found": "2026-11-29T01:25:32.081978+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "b7c8e5f2cce32db5",
    "title": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
