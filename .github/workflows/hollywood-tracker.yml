@@ -10,7 +10,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
 
 concurrency:
   group: hollywood-tracker
@@ -46,32 +45,3 @@ jobs:
             sleep 5
           done
           exit 1
-
-      - name: Notify me about people on my list
-        uses: actions/github-script@v7
-        env:
-          ALERTS_OUT: ${{ runner.temp }}/alerts.json
-        with:
-          script: |
-            const fs = require('fs');
-            const p = process.env.ALERTS_OUT;
-            if (!fs.existsSync(p)) return;
-            const alerts = JSON.parse(fs.readFileSync(p, 'utf8'));
-            if (!alerts.length) return;
-            const names = [...new Set(alerts.flatMap(a => a.people))];
-            const title = `🎬 In the trades: ${names.slice(0, 4).join(', ')}${names.length > 4 ? ` +${names.length - 4} more` : ''}`;
-            const body = alerts.map(a =>
-              `### ${a.people.join(', ')}\n**[${a.title}](${a.link})** — ${a.source}` +
-              `${a.tags.length ? ` · _${a.tags.join(', ')}_` : ''}\n\n${a.summary || ''}`
-            ).join('\n\n---\n\n');
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title,
-              body: body + `\n\n_Close this when you've read it._`,
-              labels: ['trades-alert'],
-              assignees: [context.repo.owner],
-            }).catch(async e => {
-              // label/assignee problems shouldn't block the alert
-              await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title, body });
-            });

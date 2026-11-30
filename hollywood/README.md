@@ -7,8 +7,8 @@ castings, agency and management moves) and flags any story that mentions **peopl
   limited to those three sites, which catches names that appear only in the body of an article.
 - **How often:** GitHub Actions runs `scripts/hollywood_scan.py` every hour
   (`.github/workflows/hollywood-tracker.yml`) and saves the results to `hollywood/data.json`.
-- **Alerts:** when someone on your list shows up, the workflow opens a GitHub issue labeled `trades-alert`,
-  which GitHub sends to your phone (GitHub app) and email.
+- **Alerts:** turned off (2026-11-30). They used to be posted as GitHub issues, but this repo is
+  public, so the issues showed everyone whose names are on your list.
 - **Your list:** `hollywood/people.txt`, or, to keep it private, a repository secret named `PEOPLE_LIST`
   in the same format (the secret wins if both exist).
 
