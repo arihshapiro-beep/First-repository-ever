@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:23:36.474066+00:00",
+ "updated": "2026-11-30T01:59:15.203964+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 72,
+ "search_cursor": 74,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
@@ -358,6 +358,52 @@
   "ecd3b491c726cc92"
  ],
  "items": [
+  {
+   "id": "217f3bd70877c2e2",
+   "title": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: ‘He Finds It Hard to Write His Own F—ing Name’ and ‘Every 6-Year-Old’ Learns the ‘Not That Hard’ Solo From ‘Comfortably Numb’",
+   "link": "https://variety.com/2026/music/news/roger-waters-david-gilmouir-scorched-earth-interview-sphere-1236960448/",
+   "summary": "Roger Waters used a fresh interview with The Times of London to lay into former bandmate David Gilmour, arguably even more harshly than he has in the past… which is saying something. Let’s just say that the temperature for any Pink Floyd reunion ever taking place has now plummeted to approximately -1,000 degrees Celsius. Among […]",
+   "source": "Variety",
+   "author": "Chris Willman",
+   "published": "2026-11-29T21:30:49+00:00",
+   "found": "2026-11-30T01:59:15.203964+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f52fbb39be754ae2",
+   "title": "Rob Lowe Claims ‘Hotel New Hampshire’ Director Encouraged Cast to “Have Sex With Each Other”",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/rob-lowe-hotel-new-hampshire-director-encouraged-cast-sex-1236764577/",
+   "summary": "Lowe starred in director Tony Richardson's 1984 film with Nastassja Kinski and Jodie Foster.",
+   "source": "THR",
+   "author": "Carly Thomas",
+   "published": "2026-11-29T19:32:40+00:00",
+   "found": "2026-11-30T01:59:15.203964+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1aa80af801833c77",
+   "title": "‘It Gets Worse’ Star Leo Reich Was Worried Andrew Scott Would File “Restraining Order” After He Pitched Raunchy Scene: “He Was So Game”",
+   "link": "https://deadline.com/2026/11/it-gets-worse-leo-reich-worried-andrew-scott-restraining-order-1237234912/",
+   "summary": "After his steamy It Gets Worse scene with Andrew Scott recently went viral, Leo Reich revealed there was more raunch left on the cutting room floor. The creator and star of the A24 series, which is now available to stream on Paramount+, admitted he thought the 3x Golden Globe nominee would file a “restraining order” […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-11-29T19:30:28+00:00",
+   "found": "2026-11-30T01:59:15.203964+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "92a6cc3925197537",
    "title": "Thanksgiving Box Office: ‘Hunger Games: Sunrise on the Reaping’ Feasts on $84 Million, ‘Focker In-Law’ Launches to $40 Million, ‘Hexed’ Struggles With $32 Million Holiday Debut",
