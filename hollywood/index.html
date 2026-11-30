@@ -74,6 +74,10 @@ input[type=search]{width:100%;padding:11px 12px;border-radius:10px;border:1px so
 .sheet .row{display:flex;gap:8px;margin-top:12px}
 .sheet .row button{flex:1;padding:12px;border-radius:12px;border:0;font:inherit;font-weight:700}
 .sheet .go{background:#ea4335;color:#fff} .sheet .alt{background:var(--line);color:var(--text)}
+.sec{font-size:15px;margin:18px 0 2px;display:flex;align-items:center;gap:8px}
+.sec span{font-size:12px;color:var(--muted);font-weight:600}
+.secsub{color:var(--muted);font-size:13px;margin:0 0 10px}
+.more{width:100%;margin:14px 0 10px;padding:12px;border-radius:12px;border:1px dashed var(--line);background:transparent;color:var(--muted);font:inherit;font-size:14px}
 </style>
 </head>
 <body>
@@ -167,14 +171,14 @@ function render(){
 
   if (!rows.length){
     if (state.tab === 'people' && !(data.people || []).length){
-      list.innerHTML = `<div class="empty">You haven't added anyone yet.<br><br><a href="${document.getElementById('editLink').href}">Add names to your PEOPLE_LIST secret →</a></div>`;
+      list.innerHTML = `<div class="empty">You haven't added anyone yet.<br><br><a href="${document.getElementById('editLink').href}">Add names to your Google Sheet →</a></div>`;
     } else if (state.tab === 'people'){
       list.innerHTML = `<div class="empty">No stories about your people ${state.tag || state.src || state.q ? 'match these filters' : 'yet'}.<br>The tracker checks the trades every hour.</div>`;
     } else list.innerHTML = '<div class="empty">Nothing matches these filters.</div>';
     return;
   }
 
-  list.innerHTML = rows.slice(0, 300).map(i => {
+  const card = i => {
     const isNew = lastSeen && i.found > lastSeen;
     const named = state.tab === 'people' ? (i.people||[]).filter(p => namedInHeadline(i, p)) : [];
     const congrats = named.length
@@ -187,7 +191,28 @@ function render(){
       <div class="tags">${(i.people||[]).map(p => `<span class="who">${esc(p)}</span>`).join('')}${i.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
       ${congrats}
     </div>`;
-  }).join('');
+  };
+
+  if (state.tab !== 'people'){ list.innerHTML = rows.slice(0, 300).map(card).join(''); return; }
+
+  // My People: real news about them first, passing mentions folded away.
+  const inSummary = (i, p) => (i.summary || '').toLowerCase().includes(p.toLowerCase());
+  const headline = rows.filter(i => i.people.some(p => namedInHeadline(i, p)));
+  const summary = rows.filter(i => !headline.includes(i) && i.people.some(p => inSummary(i, p)));
+  const passing = rows.filter(i => !headline.includes(i) && !summary.includes(i));
+  const section = (title, sub, items) => items.length
+    ? `<h2 class="sec">${title} <span>${items.length}</span></h2>${sub ? `<p class="secsub">${sub}</p>` : ''}${items.map(card).join('')}` : '';
+  let html = section('📣 Reach out', 'Your people are named in the headline. Tap Congrats to send a note.', headline)
+           + section('In the story', 'Named in the summary.', summary);
+  if (!headline.length && !summary.length)
+    html += `<div class="empty">No headlines about your people right now.<br>The tracker checks every hour.</div>`;
+  if (passing.length){
+    html += `<button class="more" id="toggle-passing">${state.showPassing ? 'Hide' : 'Show'} ${passing.length} passing mention${passing.length === 1 ? '' : 's'}</button>`;
+    if (state.showPassing) html += `<p class="secsub">Their name appears somewhere in the article. Often a different person with the same name, or a brief mention.</p>` + passing.map(card).join('');
+  }
+  list.innerHTML = html;
+  const t = document.getElementById('toggle-passing');
+  if (t) t.onclick = () => { state.showPassing = !state.showPassing; render(); };
 }
 
 
