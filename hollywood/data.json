@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:59:15.203964+00:00",
+ "updated": "2026-11-30T11:48:25.847403+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 74,
+ "search_cursor": 76,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
@@ -358,6 +358,117 @@
   "ecd3b491c726cc92"
  ],
  "items": [
+  {
+   "id": "0e63d27a74e9cb32",
+   "title": "Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group",
+   "link": "https://www.hollywoodreporter.com/business/business-news/sky-entertainment-head-of-youtube-music-exec-dan-borrelli-1236764719/",
+   "summary": "\"YouTube will give us a way to explore new content formats, work with creators and discover emerging talent.\"",
+   "source": "THR",
+   "author": "Georg Szalai",
+   "published": "2026-11-30T10:59:00+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ddad0f65b84e90f4",
+   "title": "Sky Hires First YouTube Chief",
+   "link": "https://deadline.com/2026/11/sky-hires-youtube-chief-dan-borrelli-universal-music-1237235167/",
+   "summary": "Sky has raided Universal Music Group’s Mercury Studios for its first head of YouTube. Dan Borrelli is joining the pay-TV giant to lead global content strategy and creative with a focus on the global platform. He will oversee the development of new genre-led channels, including Sky Arts and Sky Comedy, alongside the growth of existing […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-11-30T10:12:00+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "58a4c25b8fad5d86",
+   "title": "U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup",
+   "link": "https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/",
+   "summary": "Guess who remains on top! Ampere Research also calls the 2026 Cup next year’s Women’s World Cup \"a chance to convert viewers who tune in for major tournaments\" in the U.S. into fans of national leagues.",
+   "source": "THR",
+   "author": "Georg Szalai",
+   "published": "2026-11-30T10:01:38+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9626d00341d1a455",
+   "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
+   "link": "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
+   "summary": "Now that “Outlander” is over, Sam Heughan is heading to Middle-Earth. Warner Bros. revealed via social media on Monday that the Scottish actor has joined the cast of Andy Serkis’ upcoming “The Lord of the Rings: The Hunt for Gollum,” which wrapped production four days ago. Heughan is playing Berric, one of the last woodmen […]",
+   "source": "Variety",
+   "author": "Ellise Shafer",
+   "published": "2026-11-30T09:39:53+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e5cc3a18224527da",
+   "title": "Georgia Brown Joins Independent Newspaper As CEO Of Studio Arm",
+   "link": "https://deadline.com/2026/11/georgia-brown-joins-independent-studio-1237235147/",
+   "summary": "Former Amazon Europe originals chief Georgia Brown has joined the studio arm of the UK’s Independent newspaper as CEO. Brown is exiting her role as Chief Content Officer at Danish podcast group Podimo, and will lead Independent Studio, which is the Independent’s creator and talent video, podcast and production business. She joins in January 2027. […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-11-30T09:18:09+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1994c0d6a4a56a07",
+   "title": "‘White Lotus’ Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)",
+   "link": "https://variety.com/2026/theater/global/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047/",
+   "summary": "Aimee Lou Wood is reuniting with her “White Lotus” co-star Leslie Bibb in London. The duo, who both appeared in Season 3 of Mike White’s hit HBO comedy, are both set to star in a West End revival of John Patrick Shanley’s showbiz comedy “Four Dogs and a Bone.” They will be joined by Archie […]",
+   "source": "Variety",
+   "author": "K.J. Yossman",
+   "published": "2026-11-30T07:30:00+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "d66474766fbf6725",
+   "title": "‘Outlander’ Star Sam Heughan Cast In ‘The Hunt For Gollum’",
+   "link": "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/",
+   "summary": "Filming may have wrapped on Warner Bros.’ The Lord of the Rings: The Hunt For Gollum, but director Andy Serkis and company still aren’t done announcing castings. The latest is Outlander star Sam Heughan, who will play Berric, one of the last woodmen of Mirkwood. In Tolkien lore, the woodmen are a groups of Northmen […]",
+   "source": "Deadline",
+   "author": "Tomt",
+   "published": "2026-11-30T06:02:32+00:00",
+   "found": "2026-11-30T11:48:25.847403+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "217f3bd70877c2e2",
    "title": "Roger Waters Goes Even More Scorched-Earth on David Gilmour: ‘He Finds It Hard to Write His Own F—ing Name’ and ‘Every 6-Year-Old’ Learns the ‘Not That Hard’ Solo From ‘Comfortably Numb’",
@@ -383,8 +494,8 @@
    "published": "2026-11-29T19:32:40+00:00",
    "found": "2026-11-30T01:59:15.203964+00:00",
    "tags": [
-    "Writers & Directors",
-    "Casting"
+    "Casting",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
