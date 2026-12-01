@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:28:50.918087+00:00",
+ "updated": "2026-12-01T21:26:22.344646+00:00",
  "people": [
   {
    "name": "",
@@ -335,10 +335,11 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 0,
+ "search_cursor": 2,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
+  "3ea9410e1aa8c847",
   "401a58bb8b923743",
   "463682ba56a3cb7c",
   "4a1f4158f487e5fa",
@@ -355,9 +356,437 @@
   "ca2197a6701fd82c",
   "cc10a16f4e4cdd3e",
   "d353f0957d4a9f56",
-  "ecd3b491c726cc92"
+  "ecd3b491c726cc92",
+  "ef38885fe444bb90"
  ],
  "items": [
+  {
+   "id": "a6527a74b9cc3ee7",
+   "title": "Dove Cameron Joins ‘The Hunting Wives’ Season 3",
+   "link": "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
+   "summary": "Dove Cameron is moving from one erotic thriller to another. The 56 Days star has joined the upcoming third season of Netflix’s The Hunting Wives as a series regular. The series, from creator Rebecca Cutter, Lionsgate Television and 3 Arts Entertainment, was renewed for a third season in October, ahead of Season 2’s Thanksgiving release. […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-01T20:55:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9a2d6bcaf345713d",
+   "title": "‘Hunting Wives’ Season 3 Casts Dove Cameron",
+   "link": "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-dove-cameron-1236962322/",
+   "summary": "Dove Cameron has joined “The Hunting Wives” Season 3 at Netflix, Variety has learned. News of Cameron’s casting comes less than two weeks after the launch of Season 2 of the popular drama series, which was renewed for its third season back in October. Cameron will appear in a series regular role, though exact character […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-01T20:55:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5d664811643ee99e",
+   "title": "‘You Can See Everything’ Named Best Film Of 2026 By New York Film Critics Circle",
+   "link": "https://deadline.com/2026/12/new-york-film-critics-2026-winners-1237236684/",
+   "summary": "The New York Film Critics Circle has named You Can See Everything its Best Film of the year, a rare documentary to take that spot. The kudos arrives amid a blockbuster box office run for the buzzy A24 film by Nathan Fielder and Lance Oppenheim that debuted at Telluride. The award capped the group’s tally […]",
+   "source": "Deadline",
+   "author": "Jill Goldsmith",
+   "published": "2026-12-01T19:19:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "86f6ebad4f2bf60c",
+   "title": "Angela Russo-Otstot Named President Of AGBO, Adding To Her Chief Creative Officer Role",
+   "link": "https://deadline.com/2026/12/avengers-doomsday-agbo-angela-russo-otstot-1237237186/",
+   "summary": "AGBO’s Chief Creative Officer Angela Russo-Otstot has been promoted and will add the title of President at the Anthony and Joe Russo co-founded studio. In her expanded role, Russo-Otstot will serve as AGBO’s day-to-day creative leader, guiding the company’s creative strategy, overseeing its film and TV slate from development through production and release, and heading […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-01T19:00:21+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2eb660b39ec6dd93",
+   "title": "AGBO Names Angela Russo-Otstot as President, Expanding Her Role From Chief Creative Officer",
+   "link": "https://variety.com/2026/film/news/agbo-angela-russo-otstot-named-president-cco-1236961505/",
+   "summary": "Angela Russo-Otstot has been named president of AGBO, expanding her current role as Chief Creative Officer. AGBO partners Anthony and Joe Russo, Donald Mustard and Chris Brearton announced the news on Tuesday. In her expanded role, Russo-Otstot will serve as AGBO’s day-to-day creative leader, guiding the company’s creative strategy, overseeing its film and television slate […]",
+   "source": "Variety",
+   "author": "Angelique Jackson",
+   "published": "2026-12-01T19:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c6b89d4b9ebfa036",
+   "title": "‘The Hunger Games: Sunrise on the Reaping’ Sets Limited-Edition 4K Steelbook Release",
+   "link": "https://variety.com/2026/shopping/news/hunger-games-sunrise-on-the-reaping-steelbook-4k-buy-online-1236962167/",
+   "summary": "“The Hunger Games: Sunrise on the Reaping” is still dominating the box office, but fans can already secure a copy of the latest installment in Lionsgate’s dystopian franchise for their physical media collections. The film, which hit theaters Nov. 20, is now available to pre-order in a limited-edition, Amazon-exclusive 4K Ultra HD Steelbook for $34.99. […]",
+   "source": "Variety",
+   "author": "Anna Tingley",
+   "published": "2026-12-01T18:01:09+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4f785704f8ce3875",
+   "title": "Adele Lim, ‘Crazy Rich Asians’ TV Series Showrunner & EP, Signs Overall Deal With HBO Max & Warner Bros. Television",
+   "link": "https://deadline.com/2026/12/adele-lim-deal-hbo-max-warner-bros-television-1237236688/",
+   "summary": "EXCLUSIVE: Adele Lim has signed an overall deal with HBO Max and Warner Bros. Television. Through an exclusive, multiyear pact, Lim will develop and produce new TV projects. Most recently, Lim adapted the Crazy Rich Asians novels by Kevin Kwan for a one-hour drama series which was greenlit at HBO in early October. She will […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-01T18:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "82b95dc9280d438d",
+   "title": "LGBTQ Film Festival NewFest Names Andrew Peterson as Executive Director (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/columns/new-york-city-lgbtq-film-festival-newfest-andrew-peterson-executive-director-1236961399/",
+   "summary": "New York City’s leading LGBTQ+ film festival NewFest has named Andrew Peterson as its next executive director. Peterson, who has led the Minnesota filmmaker support organization FilmNorth for 14 years and programmed the Provincetown International Film Festival since 2006, begins at NewFest on Jan. 4. “NewFest audiences are some of the most passionate anywhere,” Peterson […]",
+   "source": "Variety",
+   "author": "Marc Malkin",
+   "published": "2026-12-01T18:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6ff32cf81b971267",
+   "title": "Coco König Joins Bailee Madison In Darkly Comic Thriller ‘In The Blue’",
+   "link": "https://deadline.com/2026/12/coco-konig-joins-in-the-blue-bailee-madison-1237237215/",
+   "summary": "EXCLUSIVE: Austrian-Hungarian actress Coco König will round out the cast of In the Blue, a darkly comic thriller from writer-directors Lucy Powers and Delilah Napier, which has wrapped filming in Los Angeles. Character details are being kept under wraps. König joins the previously announced Bailee Madison, Adam Goldberg, Sasha Lane, Nat Faxon, Betsy Brandt, Maddox […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-01T17:38:39+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a4c37828cd4e88c1",
+   "title": "Podcast Company Acast Agrees to Acquire Libsyn in $103 Million Deal",
+   "link": "https://www.hollywoodreporter.com/business/digital/podcast-company-acast-agrees-to-acquire-rival-libsyn-1236765922/",
+   "summary": "The deal will make Acast the largest pure-play podcasting company in the U.S.",
+   "source": "THR",
+   "author": "Caitlin Huston",
+   "published": "2026-12-01T17:21:34+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c14ec52b200f7ff7",
+   "title": "Filmmaker Maria Belafonte Signs With Black Bear For Representation",
+   "link": "https://deadline.com/2026/12/maria-belafonte-signs-with-black-bear-representation-1237237008/",
+   "summary": "EXCLUSIVE: Writer, director and producer Maria Belafonte, whose feature debut Pockets Of Heaven is in post, has signed with Black Bear for representation. Belafonte, the granddaughter of Hollywood icon and civil rights trailblazer Harry Belafonte, has signed with Joanne Wiles at Black Bear. Brandon Wilson (Nickel Boys), model Soap Collins, and Aaron Holliday (Sharp Objects) […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-01T17:15:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "cf36d6a3addc982a",
+   "title": "NBCUniversal Acquires Oscar Contender ‘The Second Life Of Freddie Nole,’ Sets Peacock Premiere Date",
+   "link": "https://deadline.com/2026/12/the-second-life-of-freddie-nole-nbcuniversal-acquisition-1237236696/",
+   "summary": "EXCLUSIVE: NBCUniversal has acquired rights to The Second Life of Freddie Nole, an award-winning short documentary about a man who spent nearly half a century behind bars and now dedicates himself to helping newly freed prisoners. The film directed by Dana Nachman has won jury prizes at the Philadelphia Film Festival, Naples International Film Festival, […]",
+   "source": "Deadline",
+   "author": "Matthew Carey",
+   "published": "2026-12-01T17:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e872127324330a46",
+   "title": "IAG Signs ‘Breeder’ Filmmaker Alex Goyette",
+   "link": "https://deadline.com/2026/12/breeder-alex-goyette-signs-independent-artist-group-1237237019/",
+   "summary": "EXCLUSIVE: Alex Goyette, the rising genre filmmaker behind the darkly comedic thriller Breeder, has signed with Independent Artist Group for representation. Breeder was snapped up by IFC and Shudder ahead of this year’s Tribeca Festival, where it was one of the most talked-about titles. Starring Dot-Marie Jones and Daniel Doheny, the film follows an eccentric […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-01T16:30:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9143de184ef96991",
+   "title": "Disney+ Adds Hulu + Live TV and Premium Add-Ons as Streaming Platforms Keep Bundling",
+   "link": "https://www.hollywoodreporter.com/business/digital/disney-adds-hulu-live-tv-paramount-starz-app-expansion-1236765244/",
+   "summary": "Live TV and add-ons like select programming from Paramount+ and Starz will soon be available from within Disney+ as the company continues to merge Hulu into its flagship add.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-01T16:00:57+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8e28fcab83478141",
+   "title": "Disney+ Launches Full Hulu Integration, Including Access to 100-Plus Live TV Channels",
+   "link": "https://variety.com/2026/tv/news/disney-plus-hulu-integration-live-tv-app-not-going-away-1236961287/",
+   "summary": "After a multiyear integration effort, Disney says it has fully merged Hulu into the Disney+ app — although the stand-alone Hulu service for now is not going to be phased out. One of the final pieces in the Disney+/Hulu unification process was the addition of live TV. Over the next few days, Hulu + Live […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-01T16:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3fe6052b766cbf76",
+   "title": "Mario Lopez Expands iHeartMedia Deal With New Radio Show and Podcast (EXCLUSIVE)",
+   "link": "https://variety.com/2026/digital/columns/mario-lopez-iheartmedia-radio-show-podcast-1236960582/",
+   "summary": "Mario Lopez is expanding his deal with iHeartMedia, adding a new radio show and podcast to his already far-reaching programming with the audio media giant. A new morning radio show, “Mornings with Mario Lopez,” and a daily podcast, “The Drop with Mario Lopez,” will launch alongside his nationally syndicated radio programs, “On with Mario Lopez” […]",
+   "source": "Variety",
+   "author": "Marc Malkin",
+   "published": "2026-12-01T16:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c24bd56abec12d88",
+   "title": "Daisy Edgar-Jones’ ‘Sense And Sensibility’ Sets Peacock Premiere Date",
+   "link": "https://deadline.com/2026/12/sense-and-sensibility-streaming-where-to-watch-1237236995/",
+   "summary": "Peacock has announced that the latest take on Jane Austen’s Sense and Sensibility, from Focus Features and Working Title, will begin streaming exclusively on the platform this Friday, December 4. Daisy Edgar-Jones and Esmé Creed-Miles star in this story of love, heartbreak and sisterhood. The film revolves around Dashwood sisters Elinor (Edgar-Jones) and Marianne (Creed-Miles), […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-01T15:51:45+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0fc5ba3573f17719",
+   "title": "“Absolutely Not!”: BBC Content Chief Is Withering When Asked Whether She Would Have Greenlit Huw Edwards Doc",
+   "link": "https://deadline.com/2026/12/huw-edwards-doc-bbc-wouldnt-have-greenlit-kate-phillips-1237236928/",
+   "summary": "The BBC’s content chief did not think twice when questioned over whether she would have commissioned the controversial Channel 4 Huw Edwards documentary that lands in a few hours’ time. “Absolutely not,” said Kate Phillips at Content London, responding to a question from Deadline. “I don’t think I need to say why not as it’s […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-01T15:34:09+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "99a2610f698c68bd",
+   "title": "Netflix Euro Chief Doesn’t Rule Out Another Studio Deal",
+   "link": "https://www.hollywoodreporter.com/business/business-news/netflix-europe-content-chief-studio-deal-ben-affleck-ai-1236764746/",
+   "summary": "Larry Tanz, during a Content London panel, addressed a wide range of topics, from AI to competition with YouTube to its investment in original content and M&A speculation.",
+   "source": "THR",
+   "author": "Georg Szalai",
+   "published": "2026-12-01T15:15:08+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4246e074593f09b8",
+   "title": "BuzzFeed Studios Hires ‘The Housemaid’ Exec Producer Connor DiGregorio To Lead M&A And Creator Investment Push",
+   "link": "https://deadline.com/2026/12/buzzfeed-studios-hires-connor-digregorio-investment-push-1237236919/",
+   "summary": "EXCLUSIVE: BuzzFeed Studios has named Media Capital Technologies founding member Connor DiGregorio as its SVP, Ventures and Strategy. His hire marks an investment push that cross feature films, creator formats and emerging digital talent. In the newly created role, DiGregorio will be responsible for identifying strategic partnerships and investment opportunities, including corporate acquisitions c",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-01T15:08:42+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3dfd9cbeaa39cdc6",
+   "title": "‘Voltron’ Trailer: Henry Cavill Stars In First Look At Amazon’s Live Action Sci-Fi Movie; Release Date Revealed",
+   "link": "https://deadline.com/2026/12/voltron-henry-cavill-first-trailer-release-date-may-5-1237236923/",
+   "summary": "Amazon MGM has revealed the first trailer and release date for its live-action Voltron movie, which debuts May 5 exclusively online. No theatrical for this one. Rawson Marshall Thurber directs the film, which takes place generations after the goings on of the original 1980s animated TV series, and introduces a new team of Lion pilots […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-01T15:07:33+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c8d74b6367afdf72",
+   "title": "Salaud Morisset Picks Up Award-Winning Vietnamese Short ‘The Dream Is A Snail’ Ahead Of Oscars Push",
+   "link": "https://deadline.com/2026/12/salaud-morisset-vietnamese-short-the-dream-is-a-snail-1237236449/",
+   "summary": "EXCLUSIVE: Paris and Berlin-based sales company Salaud Morisset has acquired international sales rights to short film The Dream Is A Snail, directed by Vietnam’s Thiên Ân Nguyễn. Selected as the first Vietnamese short to compete for the Short Film Palme d’Or at the Cannes Film Festival, the film is now being readied for an Oscars […]",
+   "source": "Deadline",
+   "author": "Liz Shackleton",
+   "published": "2026-12-01T14:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "95174ce92935a2df",
+   "title": "Banijay Rights CEO Cathy Payne On U.S. Buyer Appetite For Europe’s Scripted Shows",
+   "link": "https://deadline.com/2026/12/american-buyers-appetite-euro-shows-banijay-rights-1237236798/",
+   "summary": "What’s the best way for European scripted shows to hook U.S. buyers? Pragmatism. That was the analysis from Banijay Rights CEO Cathy Payne during a session at Content London in the UK today during a keynote interview. Asked about U.S. buyers’ appetite for European scripted TV deals, the senior Banijay distribution exec said the market […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-01T12:37:41+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "aa89e97305363eb8",
+   "title": "Jimmy Mulville Becoming Exec Chairman At Hat Trick",
+   "link": "https://deadline.com/2026/12/jimmy-mulville-exec-chairman-hat-trick-1237236799/",
+   "summary": "Storied British comedy producer Jimmy Mulville is becoming Executive Chairman of his Hat Trick Productions after 40 years at the helm. His place as MD will be taken by Paul Cohen and Jessica Sharkey. Andy Dugdale becomes Chief Operating Officer and ex-BBC comedy boss Jon Petrie is now established as Creative Director. Hat Trick has […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-01T11:34:09+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "09f2f210199f536a",
+   "title": "Willem Dafoe Named As Jury President Of 2027 Berlin Film Festival",
+   "link": "https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/",
+   "summary": "U.S. actor Willem Dafoe has been announced as the president of the jury for the 2027 Berlinale, following in the footsteps of Wim Wenders, Todd Haynes, Lupita Nyong’o and Kristen Stewart. The four-time Academy Award nominee, who has collaborated with a host of top directors including Martin Scorsese, David Lynch, Kathryn Bigelow, Lars von Trier, […]",
+   "source": "Deadline",
+   "author": "Melanie Goodfellow",
+   "published": "2026-12-01T11:13:25+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e6d00eb1be648deb",
+   "title": "Tilly Norwood Outfit Particle 6 Hires ‘Teletubbies’ Star",
+   "link": "https://deadline.com/2026/12/tilly-norwood-firm-particle-6-hires-teletubbies-star-1237236760/",
+   "summary": "Tinky Winky is teaming up with Tilly Norwood. Particle 6, the company behind controversial AI actor Tilly Norwood, has recruited Jeremiah Krage, best known for starring in hit kids TV series Teletubbies. Particle 6 has recruited Krage to the newly-created role of Head of Character. Having helped develop the Tilly Norwood character, he is now […]",
+   "source": "Deadline",
+   "author": "Stewart Clarke",
+   "published": "2026-12-01T09:40:57+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "68b08b434c26b5f9",
+   "title": "Samsung TV Plus Names EMEA Chief To Replace Gus Grimaldi",
+   "link": "https://deadline.com/2026/12/samsung-tv-plus-names-emea-chief-1237235284/",
+   "summary": "EXCLUSIVE: Samsung TV Plus has appointed Asia-Pacific boss Brigitte Slattery as its EMEA chief. Based in London, Slattery will be Head of Samsung TV Plus EMEA. She replaced Gus Grimaldi, who recently joined Versant Media as Vice President of International Distribution at CNBC. Best known as a TV set maker, Samsung has pushed heavily into […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-01T09:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "1065e3e4b8e67d3f",
    "title": "‘The Great British Bake Off,’ ‘Ghosts,’ ‘The 1% Club’ Head to Southeast Asia as BBC Studios Extends Banijay Asia Pact (EXCLUSIVE)",
@@ -468,6 +897,23 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "ef38885fe444bb90",
+   "title": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWpKQVA0LXgtSDJpNVBVdkJqbm1naHJJWEpTVnF1QUJMZ3FZU2FlZHhkRmFoMTFBU3BoQ3FWN283QTFCVUUwNS1feldSTUJmTEFETlZFTVFfY1QxVkdLOFpMZzhONVhrUi1lbDFhNkYxbDY1UGlXS1R4a0JLeE1Kb3BzRVY0MG9kR1RJWWpRc2V3am14bDdLR0dLRWFBUTgxaTF3aTY2WQ?oc=5",
+   "summary": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden Variety",
+   "source": "Variety",
+   "author": "",
+   "published": "2026-11-30T22:37:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": false,
+   "people": [
+    "Alejandro Hernandez"
+   ]
   },
   {
    "id": "0c114d128a1efb1a",
@@ -3254,6 +3700,21 @@
    "business": false,
    "people": [
     "Lucas Hedges"
+   ]
+  },
+  {
+   "id": "3ea9410e1aa8c847",
+   "title": "TV Shows Based On Books Coming Out In 2026",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kVG12WE56eEc1aWhkaGl4cGo4RjJnTWRZUUd3R0p6cEM5M3prN2FrWWU4YmhMQ0pQSjBpbklhWklDWVhpem9kVnNoRDUtWEtKSjhqbUpYU3NrTU0zZm1qem1JMlJ1S1AzUFRscDNudWx0VnFqVUlaYlBIVlRRQQ?oc=5",
+   "summary": "TV Shows Based On Books Coming Out In 2026 Deadline",
+   "source": "Deadline",
+   "author": "",
+   "published": "2026-11-10T08:00:00+00:00",
+   "found": "2026-12-01T21:26:22.344646+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Kayli Carter"
    ]
   },
   {
