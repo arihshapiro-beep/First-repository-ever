@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:48:25.847403+00:00",
+ "updated": "2026-12-01T02:28:50.918087+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 76,
+ "search_cursor": 0,
  "alerted": [
   "0359c18088737022",
   "13eb7ff74db5d319",
@@ -358,6 +358,307 @@
   "ecd3b491c726cc92"
  ],
  "items": [
+  {
+   "id": "1065e3e4b8e67d3f",
+   "title": "‘The Great British Bake Off,’ ‘Ghosts,’ ‘The 1% Club’ Head to Southeast Asia as BBC Studios Extends Banijay Asia Pact (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/bake-off-ghosts-1-club-southeast-asian-remakes-bbc-studios-banijay-asia-1236960782/",
+   "summary": "Local versions of BBC Studios hits including “The 1% Club,” “Ghosts,” “The Great British Bake Off” and “Dancing With the Stars” are headed for Southeast Asia after Banijay Asia widened its production alliance with the British company beyond India. Under the multi-year pact, Banijay Asia gets exclusive rights to remake titles from BBC Studios’ scripted […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-01T01:50:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4298e96212440af9",
+   "title": "Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.",
+   "link": "https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/",
+   "summary": "EXCLUSIVE: Renowned filmmaker Yance Ford (Strong Island, Power) is joining the Oscar-contending documentary Buckskin as an executive producer. The film directed by Mars Verrone won the Silver Hugo for Best Documentary Short at the Chicago International Film Festival, the Freedom 250 Award at the Nashville Film Festival, and the Documentary Shorts Competition award at the […]",
+   "source": "Deadline",
+   "author": "Matthew Carey",
+   "published": "2026-12-01T01:02:05+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e89c1858f415d930",
+   "title": "CJ’s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
+   "summary": "Two Korean dramas from CJ Group’s short-form venture Studio Shortnapse, one starring I.O.I’s Choi Yoo-jung, are coming to microdrama platform FlareFlow along with AI-produced adaptations of hit Chinese web fiction. FlareFlow operator COL Group International, the overseas arm of Shenzhen-listed COL Group, will roll out the new titles between December and the end of the […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-01T00:50:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "42f709fea1c390b3",
+   "title": "Hollywood Storm Warning: Studios, Streamers & Agencies Offer Work Options As Torrential Rain Expected To Drench L.A.",
+   "link": "https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/",
+   "summary": "EXCLUSIVE: Studio lots across the town will be wet and virtually empty on Tuesday due to the storm set to hit L.A. County starting late tonight. Warner Bros already hit the pause button this afternoon on Tuesday’s L.A. Dune Part 3 premiere, as the National Weather System and city officials warned of flooding, mudslides and […]",
+   "source": "Deadline",
+   "author": "Dominic Patten",
+   "published": "2026-12-01T00:47:12+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "03d9c17230dd771c",
+   "title": "Josh Soskin, Filmmaker Behind Shia LaBeouf’s ‘The Rooster Prince,’ Signs with CAA (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/josh-soskin-shia-labeouf-the-rooster-prince-caa-1236765039/",
+   "summary": "Soskin wrote and directed 'Rooster Prince,' based on his relationship with his brother.",
+   "source": "THR",
+   "author": "Aaron Couch",
+   "published": "2026-11-30T23:46:26+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "87b4df7ffc85a220",
+   "title": "DIRECTV Sets Sights on SVODS With $27.99/mo. Netflix, HBO Max and Apple TV Bundle Deal",
+   "link": "https://variety.com/2026/shopping/news/directv-svod-netflix-hbo-max-apple-tv-bundle-deal-dec-2026-1236961257/",
+   "summary": "DIRECTV is branching out beyond its live streaming offerings and into on-demand programming with a new bundle deal that combines Netflix, HBO Max and Apple TV for one low price. The new offer dropped this week and gets you access to all three streaming services starting from just $27.99/month. The deal saves you 20% versus […]",
+   "source": "Variety",
+   "author": "Tim Chan",
+   "published": "2026-11-30T23:34:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2059666de7320b4d",
+   "title": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
+   "link": "https://variety.com/2026/tv/news/demon-slayer-edgerunners-2-top-netflix-new-monthly-anime-chart-1236961370/",
+   "summary": "Netflix is giving anime its own front-of-house destination. Starting Dec. 1, the streamer is rolling out “Home of Anime” worldwide, a dedicated hub placed prominently on members’ homepages across TV, web and mobile. The move follows audience behavior on the platform. Close to half of Netflix members watched anime during the past year, and “anime” […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-11-30T22:40:24+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0c114d128a1efb1a",
+   "title": "Where to Watch Disney’s ‘Holiday Spectacular’ With ‘DWTS’ Cast, Aespa, Kelly Clarkson and More",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-disney-holiday-spectacular-2026-special-free-stream-1236765249/",
+   "summary": "Hosted by Derek Hough and narrated by Quinta Brunson, the two-hour special also features performances by Alanis Morissette, Madison Beer, The War and Treaty, Anthony Ramos and Warren Zeiders.",
+   "source": "THR",
+   "author": "Erin Lassner",
+   "published": "2026-11-30T22:33:53+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c910f8463d81dabb",
+   "title": "‘Bad Monkey’ Lands Early Season 3 Renewal At Apple",
+   "link": "https://deadline.com/2026/11/bad-monkey-season-3-renewal-apple-tv-1237235655/",
+   "summary": "Apple TV has renewed Bad Monkey for a third season, just days ahead of its upcoming second season premiere on December 2. The comedy’s Season 2 will air one episode at premiere with new episodes dropping Wednesdays until February 3. The series is executive produced and led by Vince Vaughn in the role of Andrew […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-11-30T22:15:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "af57da0443369fd4",
+   "title": "Charles Tremblay Exits TIFF: The Market After Inaugural Edition",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/charles-tremblay-exits-tiff-the-market-1236765227/",
+   "summary": "The distribution veteran launched the Toronto Film Festival’s big-bet official market in September with funding from the federal government.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-11-30T21:37:45+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e13a98581127f5bb",
+   "title": "‘Concrete Land’ Director to Buy Land for Family in Doc With Doha Prize Money, but Adds, ‘They Changed My Life More Than I Changed Theirs’",
+   "link": "https://variety.com/2026/film/global/concrete-land-asmahan-bkerat-doha-1236960851/",
+   "summary": "A pet sheep named Badrya brought Palestinian-Jordanian filmmaker Asmahan Bkerat and her childhood friend and creative partner Ban Maraqa into the lives of the Najars, an Afro-Palestinian Bedouin family living on the outskirts of Amman. Intrigued when they spotted the family’s grandmother, Hakima, walking her sheep on a leash, the pair struck up a conversation. […]",
+   "source": "Variety",
+   "author": "Essie Assibu",
+   "published": "2026-11-30T19:20:11+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ed71eaa4d5d5239e",
+   "title": "Cinema United Hires New State Government Affairs Director",
+   "link": "https://www.hollywoodreporter.com/business/business-news/cinema-united-new-state-government-affairs-director-1236764902/",
+   "summary": "The movie theater lobbying group has tapped Meg Michiels, formerly of Citigroup, to head up its statehouse efforts.",
+   "source": "THR",
+   "author": "Katie Kilkenny",
+   "published": "2026-11-30T18:13:36+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b9013561f34c26e6",
+   "title": "‘It’s A Miracle’: Comedian Andrew Stanley Sets Debut Special With Nateland Entertainment",
+   "link": "https://deadline.com/2026/11/andrew-stanley-comedian-special-youtube-1237235392/",
+   "summary": "EXCLUSIVE: Comedian Andrew Stanley is partnering with Nate Bargatze’s Nateland Entertainment on the release of his debut special, It’s a Miracle. Filmed over three sold-out shows at the Buckhead Theatre in Stanley’s hometown of Atlanta, GA, it’ll premiere on Nateland’s YouTube page at 7 p.m. CT on Friday, December 4. Check out a trailer above. […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-11-30T17:28:29+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5fded449b803d1a6",
+   "title": "Cedric Nicolas-Troyan To Direct Action Comedy Movie ‘My Girlfriend’s Boyfriend Is A Spy’ From Longshot & AF Films",
+   "link": "https://deadline.com/2026/11/cedric-nicolas-troyan-my-girlfriends-boyfriend-is-a-spy-1237235333/",
+   "summary": "EXCLUSIVE: Longshot and AF Films have joined forces on action comedy My Girlfriend’s Boyfriend Is a Spy, which will be helmed by Cedric Nicolas-Troyan. Longshot Productions is the label launched by The Beekeeper producer Chris Long, per Deadline’s exclusive report in late 2024. AF Films, meanwhile, is Frank Ariza and Manu Vega’s Spain-based indie. Cameras […]",
+   "source": "Deadline",
+   "author": "Stewart Clarke",
+   "published": "2026-11-30T17:00:55+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "221fcaabe8939847",
+   "title": "Sara Boustany, Babou Ceesay & Laith Nakli Latest To Join Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’",
+   "link": "https://deadline.com/2026/11/sara-boustany-joins-martha-and-muhammad-a24-1237235330/",
+   "summary": "EXCLUSIVE: Sara Boustany, star of the buzzy Netflix series The Body, is among three new additions to Martha & Muhammad, the new A24 comedy written, directed by and starring Ramy Youssef. Also newly aboard are Babou Ceesay (Alien: Earth) and Laith Nakli (Your Mother Your Mother Your Mother). Plot and character details for the film, […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-11-30T17:00:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e2987a2aa147a819",
+   "title": "‘The Summer I Turned Pretty: The Movie’ Lands Late June 2027 Theatrical Release",
+   "link": "https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
+   "summary": "Next year’s Independence Day stretch at the box office just got steamy: Amazon MGM Studios has just dated the big screen take of Prime Video’s hit YA series, The Summer I Turned Pretty, for Wednesday, June 30, 2027. The Summer I Turned Pretty: The Movie joins DreamWorks Animation/Universal’s highly anticipated Shrek 5 which is already […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-11-30T14:00:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8b31e4bff6c8cd15",
+   "title": "UTA Names Robin Clarke EMEA Brand Advisory Business Lead",
+   "link": "https://www.hollywoodreporter.com/business/business-news/uta-appoints-robin-clarke-emea-brand-advisory-business-lead-1236764771/",
+   "summary": "\"Brands are increasingly looking for more than traditional marketing campaigns: they want to participate meaningfully in the culture their audiences care about,\" the M+C Saatchi Sport & Entertainment exec says.",
+   "source": "THR",
+   "author": "Georg Szalai",
+   "published": "2026-11-30T13:46:15+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bd80a51982b14de5",
+   "title": "Ilana Glazer & Drew Tarver Join Amy Gledhill’s BBC Rom-Com Series ‘Opening Up’",
+   "link": "https://deadline.com/2026/11/ilana-glazer-drew-tarver-amy-gledhill-opening-up-bbc-romcom-1237235156/",
+   "summary": "EXCLUSIVE: Ilana Glazer and Drew Tarver have joined the cast of Amy Gledhill’s rom-com Opening Up. Patrick Fabian (Better Call Saul) has also taken a supporting role in the upcoming BBC series, which is produced by Avalon. British comedy stalwart Kevin Eldon (Hot Fuzz) will also appear. It will be the first UK project for […]",
+   "source": "Deadline",
+   "author": "Stewart Clarke",
+   "published": "2026-11-30T12:30:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "358adf4fe01c85a2",
+   "title": "‘Plan B’ Producer KOTV Hires Misha Solomon For Scripted Push & Builds Out Sales Team",
+   "link": "https://deadline.com/2026/11/kotv-hires-misha-solomon-english-language-scripted-1237235188/",
+   "summary": "EXCLUSIVE: Montreal-based producer KOTV is renewing its focus on English-language scripted TV with the hire of Misha Solomon as Creative Consultant. His hire comes as KOTV Distribution, the sales arm of the Plan B and The Perfect Storm producer, adds Nicolas Uribe to its ranks as International Distribution Coordinator. Solomon is an experienced scripted TV […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-11-30T12:00:00+00:00",
+   "found": "2026-12-01T02:28:50.918087+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "0e63d27a74e9cb32",
    "title": "Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group",
