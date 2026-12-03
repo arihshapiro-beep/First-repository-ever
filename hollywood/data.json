@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:33:26.266992+00:00",
+ "updated": "2026-12-03T19:38:08.127928+00:00",
  "people": [
   {
    "name": "",
@@ -335,9 +335,10 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 4,
+ "search_cursor": 6,
  "alerted": [
   "0359c18088737022",
+  "037c17856c6e7bb0",
   "13eb7ff74db5d319",
   "3144c4ad210552b4",
   "3ea9410e1aa8c847",
@@ -352,8 +353,10 @@
   "6f3d9dbc7ed0959a",
   "759d86b1a1353798",
   "7fdbd765b5ad52f7",
+  "7fdc1920f94c1810",
   "b006f9bb33131433",
   "b67f73a10caf85c0",
+  "b6b3050f832eb4df",
   "ca2197a6701fd82c",
   "cc10a16f4e4cdd3e",
   "d353f0957d4a9f56",
@@ -361,6 +364,726 @@
   "ef38885fe444bb90"
  ],
  "items": [
+  {
+   "id": "3f9c2187414968d3",
+   "title": "‘I Play Rocky’: Why Peter Farrelly Took A Gamble And Hired A Complete Unknown To Play Action Hero Sylvester Stallone",
+   "link": "https://deadline.com/2026/12/anthony-ippolito-peter-farrelly-i-play-rocky-interviews-1237234343/",
+   "summary": "As a struggling actor with a heavy-set physique, partial facial paralysis and slurred speech, Sylvester Stallone knew his casting would be limited — a thug or a cop — and by the mid-1970s, time was running out. He’d started writing screenplays, pretty good ones at that, but the one that changed his life came out […]",
+   "source": "Deadline",
+   "author": "Mike Fleming Jr",
+   "published": "2026-12-03T19:30:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bb40390a6bb180a9",
+   "title": "‘Kennedy’ Drama Series Gets Netflix Release Date; First-Look Photos",
+   "link": "https://deadline.com/2026/12/kennedy-netflix-series-release-date-photos-1237239887/",
+   "summary": "Netflix has set March 25, 2027 for the premiere of Kennedy, its upcoming drama series that explores the lives, loves, rivalries and tragedies of the Kennedy family. The streamer also released several first-look photos which you can see above and below. From showrunner Sam Shaw and director Thomas Vinterberg, Kennedy begins in the 1930s. The […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-03T19:17:11+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "90ec967e39e87470",
+   "title": "J.J. Abrams, Bad Robot And Sony Pictures Developing ‘Magic Castle’ Movie With Joe Cornish Penning Script",
+   "link": "https://deadline.com/2026/12/j-j-abrams-bad-robot-magic-castle-movie-joe-cornish-1237239879/",
+   "summary": "EXCLUSIVE: One of Los Angeles’ iconic landmarks is getting the movie treatment, as sources tell Deadline, Sony Pictures has landed film rights to the Magic Castle, the legendary Hollywood club, with J.J. Abrams and Bad Robot set to develop and produce. Joe Cornish is attached to write the script. The project is in very early […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-03T19:15:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "646d8dbc60764dd2",
+   "title": "YouTube’s $415 Million Oscars Deal Revealed as Film Academy Discloses New Financials",
+   "link": "https://www.hollywoodreporter.com/business/business-news/youtube-oscars-deal-revealed-film-academy-1236768855/",
+   "summary": "The Film Academy retains brand sponsorship rights, while YouTube holds global ad sales rights as well as \"consultation and input rights over the entertainment value, production and format of the Show.\"",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-03T19:07:33+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "587d26f40f9fc36d",
+   "title": "Cineverse Acquires Haunted House Horror Film ‘The Possession at Gladstone Manor’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/cineverse-acquires-the-possession-at-gladstone-manor-1236964591/",
+   "summary": "Cineverse has acquired K. Asher Levin’s haunted house horror movie “The Possession at Gladstone Manor,” Variety can reveal exclusively. The film is set for a VOD release on Feb. 2, 2027. Caylee Cowan (“Hypnotic”) stars alongside Jesse Metcalfe (“John Tucker Must Die”), Charlotte Kirk (“The Reckoning”), Darren Weiss (“Inside Man”), Barbara Crampton (“You’re Next”), William […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-03T19:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5f9dfd933dfe5570",
+   "title": "National Geographic Partners With Oscar-Winning Directors for Whale Rescue Doc ‘Operation Breakthrough’",
+   "link": "https://variety.com/2026/film/news/national-geographic-operation-breakthrough-whale-rescue-1236962363/",
+   "summary": "National Geographic Documentary Films is reuniting with Academy Award-winning directors Dan Lindsay and TJ Martin for its latest documentary “Operation Breakthrough,” which will premiere in 2028. The film follows the rescue story of three young gray whales trapped beneath the shifting ice pack off the coast of Barrow, Alaska, in 1988. To save the whales, […]",
+   "source": "Variety",
+   "author": "Isabelle Farina",
+   "published": "2026-12-03T19:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0bda50d60d0c5634",
+   "title": "Yvette Nicole Brown Joins ‘Bliss,’ Short Exploring Alzheimer’s, as Executive Producer (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/yvette-nicole-brown-joins-bliss-short-film-alzheimers-1236768839/",
+   "summary": "Says the star about the Polish-American drama from Paulina Jaśkiewicz, starring Amy Hargreaves and Małgorzata Potocka: \"It is the most heart-wrenching yet beautiful depiction of Alzheimer’s I’ve seen outside of my own life.\"",
+   "source": "THR",
+   "author": "Georg Szalai",
+   "published": "2026-12-03T18:42:14+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3f23035fb7c113c4",
+   "title": "Roseanne Barr Doc Lands at Netflix",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/roseanne-barr-doc-netflix-1236768845/",
+   "summary": "The actor-comedian has given \"unprecedented access\" for the documentary film, which is currently untitled.",
+   "source": "THR",
+   "author": "Jackie Strause",
+   "published": "2026-12-03T18:37:19+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "abfd37a583618359",
+   "title": "‘Kennedy’: Netflix Series About Iconic American Family Sets Release Date, Drops First Look Photos",
+   "link": "https://variety.com/2026/tv/news/kennedy-netflix-series-release-date-first-look-photos-1236964607/",
+   "summary": "“Kennedy,” Netflix’s upcoming drama series about the Kennedy family, has set its official release date. The series will debut its first eight-episode season on March 25, 2027, at the streamer. Netflix has also unveiled first-look photos from the series, which can be seen above and below. “Kennedy” was originally picked up at Netflix in October […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-03T18:15:47+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "cbe63a803934443a",
+   "title": "Adrian Grenier Attached To Star In Bitcoin Thriller Series ‘Self Custody’ With ‘House Of Lies’ Creator Matthew Carnahan As Showrunner",
+   "link": "https://deadline.com/2026/12/adrian-grenier-cast-bitcoin-thriller-series-self-custody-1237239449/",
+   "summary": "EXCLUSIVE: Adrian Grenier (Entourage) is attached to star in Bitcoin thriller series Self Custody, which has House Of Lies creator Matthew Carnahan aboard as showrunner, director and exec producer. The indie project marks Grenier’s first starring role in a scripted series since Netflix’s Clickbait in 2021. He has been selective about his screen roles in […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-03T18:15:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "67ceb4d2a199f43d",
+   "title": "‘Bob’s Burgers’ Creator Loren Bouchard Sets Animated Series At Hulu; Glenn Close & Ebon Moss-Bachrach Among Voice Cast",
+   "link": "https://deadline.com/2026/12/bobs-burgers-loren-bouchard-animated-hulu-glenn-close-1237239322/",
+   "summary": "Hulu is doubling down on original animation. The streamer has ordered a new animated series from Bob’s Burgers creator Loren Bouchard with stars including Glenn Close and Ebon Moss-Bachrach as part of the voice cast. The greenlight comes ahead the premiere of original holiday episode Bob’s Burgers Holiday Short on December 7. Bouchard’s untitled series […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-03T18:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "99b651633e42d924",
+   "title": "Abby Elliott & Luke Kirby Join ‘Everyone In My Family Has Killed Someone’",
+   "link": "https://deadline.com/2026/12/abby-elliott-cast-everyone-in-my-family-has-killed-someone-1237239568/",
+   "summary": "EXCLUSIVE: Abby Elliott (All Her Fault, The Bear) and Luke Kirby (The Marvelous Mrs. Maisel) have joined the cast of the Prime Video series Everyone In My Family Has Killed Someone from David Hemingson. Elliott will be a series regular, and Kirby will recur. Character descriptions are under wraps. They join the previously announced lead […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-03T18:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0fd28bc623645a34",
+   "title": "‘Bob’s Burgers’ Creator Sets New Animated Series at Hulu Starring Ebon Moss-Bachrach and Glenn Close",
+   "link": "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897/",
+   "summary": "Bob Belcher, meet Atlas Beacon. Atlas is the main character, voiced by Ebon Moss-Bachrach, in a new adult animated series from “Bob’s Burgers” creator Loren Bouchard that has just been ordered to series by Hulu. Glenn Close is also among the stars in the untitled show, which comes from 20th Television Animation and takes on […]",
+   "source": "Variety",
+   "author": "Michael Schneider",
+   "published": "2026-12-03T18:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "91c3cd1c735727cc",
+   "title": "‘Bob’s Burgers’ Creator Loren Bouchard Lands New Animated Series at Hulu",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/bobs-burgers-creator-loren-bouchard-new-show-hulu-1236768758/",
+   "summary": "The show's voice cast includes Ebon Moss-Bachrach, Glenn Close and 'Bob's' regular Kristen Schaal.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-03T18:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "286cf8d02ae651ac",
+   "title": "Cinema Guild Acquires Bingham Bryant’s ‘El Espejismo’",
+   "link": "https://deadline.com/2026/12/cinema-guild-bingham-bryant-el-espejismo-1237239539/",
+   "summary": "EXCLUSIVE: Cinema Guild has acquired North American distribution rights to El Espejismo, the solo feature debut by Bingham Bryant, which premiered earlier this year at FID Marseille. The film was produced by João Matos of Terratreme Filmes (Portugal) and Bryant through his company Endymion Pro (USA), in collaboration with Kristina Konrad of weltfilm (Germany). After […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-03T17:30:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4180458246b6a27d",
+   "title": "Survival Doc ‘Four Down’ From Executive Producers Snoop Dogg and Mark Wahlberg Acquired by Abramorama (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/four-down-documentary-acquired-abramorama-1236961123/",
+   "summary": "Abramorama has acquired North American rights to the rescue-at-sea documentary “Four Down,” Variety can reveal exclusively. Directed by Emmy-winning documentarian Steven Cantor, “Four Down” will debut on Feb. 19 in New York before its nationwide rollout. Cantor, Rick French, Stanley Buchthal, David Koh, Lewis Rapkin and Jamie Schutz serve as producers. Executive producers include Snoop […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-03T17:30:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7e38e7e4ba725b4e",
+   "title": "Roseanne Barr Documentary Lands At Netflix As EverWonder Doubles Down On Pop Culture Projects",
+   "link": "https://deadline.com/2026/12/roseanne-barr-documentary-netflix-everwonder-interview-1237236568/",
+   "summary": "EXCLUSIVE: EverWonder, the nonfiction studio backed by Jeff Zucker’s RedBird IMI, has made documentary projects about the likes of Mike Tyson, Paris Hilton, Wendy Williams and Tyra Banks. The company is now working with an even more colorful character on its next documentary: Roseanne Barr. It has landed a feature doc about the comedian at […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-03T17:29:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "81b82a9bea6cd3ce",
+   "title": "Critical Role Sets Live-Action ‘Exandria’ Movie",
+   "link": "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504/",
+   "summary": "Popular tabletop role-playing game media company Critical Role is developing a live-action movie based on its “Exandria” IP under a new partnership with Fox Creator Studios. Critical Role will executive produce the film and steer the story and creative while Fox Creator Studios (FCS) will finance the movie and Fox Entertainment Studios will produce. The […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-03T17:25:03+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "27f91aa0cf765b59",
+   "title": "‘The Hunting Wives’ Promotes Duo, Adds Christian Clemenson As Series Regular, Confirms More Returning Cast As Season 3 Production Begins",
+   "link": "https://deadline.com/2026/12/the-hunting-wives-season-3-cast-production-begins-1237239338/",
+   "summary": "EXCLUSIVE: Netflix and Lionsgate Television have cast the last of three major new characters that are being introduced in Season 3, which has officially started production in Atlanta. Emmy winner Christian Clemenson (Widow’s Bay, Boston Legal) joined the Season 3 cast as a series regular. Additionally, recurring players Branton Box, who has played Sheriff Jonny […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-03T17:25:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2c0e55de7578adc1",
+   "title": "‘RuPaul’s Drag Race’ Season 19 Cast Photos & Release Date Set At MTV",
+   "link": "https://deadline.com/gallery/rupauls-drag-race-season-19-cast-photos-mtv/",
+   "summary": "The search for America’s Next Drag Superstar is on, as MTV has set the release date for RuPaul’s Drag Race Season 19 for Friday, January 8 at 8 p.m. ET/PT. A new group of queens is ready to take on the Werkroom on their road to win a $200,000 cash prize and a collab with […]",
+   "source": "Deadline",
+   "author": "Armando Tinoco",
+   "published": "2026-12-03T17:15:54+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "76090fe5ff597140",
+   "title": "Queer Romance Series ‘Enigma Variations’ at Netflix Casts ‘Sex Lives of College Girls’ Star Gavin Leatherwood (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/enigma-variations-netflix-gavin-leatherwoo-1236951858/",
+   "summary": "Gavin Leatherwood has joined the cast of Netflix’s upcoming drama “Enigma Variations.” The series is a queer romance drama based on the 2017 novel of the same name by André Aciman, the author of “Call Me By Your Name.” “Enigma Variations” is led by Aaron Taylor Johnson, who plays Paul. According to the official series […]",
+   "source": "Variety",
+   "author": "Selome Hailu",
+   "published": "2026-12-03T17:15:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "02f4e12929e89c87",
+   "title": "Xbox Acquires Methodical Games to Develop New ‘Halo’ Game; Halo Studios to Continue Work on Current Titles",
+   "link": "https://variety.com/2026/gaming/news/halo-new-game-studio-methodical-activision-xbox-1236964249/",
+   "summary": "Activision has revealed its new “Halo” game will be made by Raleigh, North Carolina-based Methodical Games, which Xbox has just acquired. Additionally, Variety has confirmed that Halo Studios, which was moved under Activision leadership earlier this year amid layoffs at Xbox, will continue to support the current “Halo” franchise games and there are no changes […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-03T17:05:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "44237c03c476a604",
+   "title": "Activision Acquires Methodical Games to Develop Next ‘Halo’",
+   "link": "https://www.hollywoodreporter.com/business/business-news/activision-acquires-methodical-games-to-develop-new-halo-1236768621/",
+   "summary": "Ha-lo, new studio.",
+   "source": "THR",
+   "author": "Tony Maglio",
+   "published": "2026-12-03T17:05:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "171cd4325a1fd5e4",
+   "title": "Mark Rober’s ‘Schooled!’ Sets Premiere At Netflix, Unveils First Trailer",
+   "link": "https://deadline.com/2026/12/mark-rober-schooled-premiere-netflix-trailer-1237238803/",
+   "summary": "Mark Rober, the former NASA engineer who has nearly 80M subscribers on YouTube, is blowing up on Netflix, literally. Rober’s kids competition series Schooled! is set to premiere on the streamer on January 1. Netflix also unveiled the first trailer for the show, which features Rober and a group of school children blowing things up […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-03T17:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5856d68c5a38cc61",
+   "title": "Issa Rae’s HBO Pilot Adds Five to Cast as Production Starts (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/issa-rae-hbo-pilot-cast-filming-starts-1236768650/",
+   "summary": "Jamar Gilbert, Geffri Maya, Jenna Nolen, Mark Phillips and Serena Page have boarded the show about a male friendship.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-03T17:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3c2057c2190eb1cc",
+   "title": "Penguin Random House Launches In-House Production Company (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/business/business-news/penguin-random-house-launches-in-house-production-company-exclusive-1236768259/",
+   "summary": "The outfit, which signed with Range Media Partners, will be run by Stephen Christy and Mette Norkjaer and focus on developing film, television, and more from the publishing giant‘s expansive portfolio.",
+   "source": "THR",
+   "author": "Mia Galuppo",
+   "published": "2026-12-03T17:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ca09f301146dc3f4",
+   "title": "Shorthand Studios Sets Slate With Shows From Dylan Carlino, Curly Velasquez & Submit Your Ick Team",
+   "link": "https://deadline.com/2026/12/shorthand-studios-dylan-carlino-curly-velasquez-submit-ick-1237239627/",
+   "summary": "EXCLUSIVE: Underscore Talent’s Shorthand Studios is backing five programs from creators such as comedian Dylan Carlino, Curly Velasquez and the team behind Submit Your Ick. The slate is a mix of greenlights and funded original productions across comedy, unscripted entertainment and live formats. It also includes a comedy with Ian Fidance and an unscripted co-production […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-03T16:52:08+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ebf40da633bfd993",
+   "title": "Chiwetel Ejiofor Joins Joel Edgerton In Netflix’s Action Drama Series ‘Trigger Point’",
+   "link": "https://deadline.com/2026/12/chiwetel-ejiofor-joins-trigger-point-netflix-1237239605/",
+   "summary": "EXCLUSIVE: Fresh off a starring role in Backrooms, one of the year’s biggest horror films and the top-grossing A24 film of all time, Chiwetel Ejiofor has inked a deal to join Joel Edgerton in Trigger Point, Netflix’s new action drama series from Harrison Query and A24. An eight-episode series, Trigger Point follows a group of […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-03T16:45:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3da8cbe3ce97b97c",
+   "title": "Geoff Macnaughton Promoted to TIFF: The Market Head",
+   "link": "https://www.hollywoodreporter.com/business/business-news/geoff-macnaughton-tiff-the-market-head-1236768741/",
+   "summary": "The veteran industry programmer replaces an outgoing Charles Tremblay at the helm of the Toronto Film Festival’s formal market after its inaugural edition.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-03T16:42:27+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b1cf50e484d1cb62",
+   "title": "NAACP Image Awards 2027 Sets Date For Live BET, CBS Simulcast",
+   "link": "https://deadline.com/2026/12/naacp-image-awards-2027-date-live-bet-cbs-simulcast-1237239332/",
+   "summary": "The NAACP Image Awards are back to celebrate Black excellence in film, television, music, podcasting, literature and more, with the 58th annual awards show. On Thursday, the NAACP announced that the 2027 Image Awards will return the Pasadena Civic Auditorium on Saturday, Feb. 20, 2027, set to simulcast at 8pm ET/PT on BET and CBS. […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-03T16:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5f884f84b2b20535",
+   "title": "Former Def Jam CEO Tunji Balogun Joins Warner Records as President of Urban Music",
+   "link": "https://www.hollywoodreporter.com/music/music-industry-news/former-def-jam-ceo-tunji-balogun-joins-warner-records-1236768625/",
+   "summary": "The move comes months after Balogun and several other prominent Universal Music Group executives left the record company amidst wider restructuring.",
+   "source": "THR",
+   "author": "Ethan Millman",
+   "published": "2026-12-03T15:52:28+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6ee953f8499132c0",
+   "title": "Jidenna & Erica Chidi Join Praise Odigie Paige’s Sundance Competition Short ‘Birdie’ As Executive Producers",
+   "link": "https://deadline.com/2026/12/jidenna-erica-chidi-birdie-praise-odigie-paige-1237239509/",
+   "summary": "EXCLUSIVE: Writer-director Praise Odigie Paige’s short Birdie, which played in competition at the 2026 Sundance Film Festival, has picked up two new Executive Producers. Musician Jidenna and Erica Chidi, the influential writer and health educator, have signed on to the project as EPs. Set in 1970s Virginia, the Oscar-qualified short is a coming-of-age film told […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-03T15:35:33+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4b775f2d4df4f68b",
+   "title": "Directors Guild of Canada — Ontario Taps Anonymous Surveys to Protect Directors’ Creative Rights on Set",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/directors-guild-of-canada-ontario-1236764859/",
+   "summary": "The guild has hired U.K.-based Talent Trust to collect confidential data from members at three stages of production, hoping to take hard evidence to the bargaining table.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-03T15:33:13+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fb1dfed72bdd8894",
+   "title": "‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
+   "link": "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
+   "summary": "The Harrigans are getting a formidable new opponent. Stanley Tucci (The Devil Wears Prada, Big Night) has joined the upcoming third season of the hit Paramount+ series MobLand as a series regular. He will star opposite leads Tom Hardy, who plays loyal fixer Harry da Souza, and Pierce Brosnan and Helen Mirren as crime family […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-03T14:55:26+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "467568216eaaa951",
+   "title": "David Jonsson And Paul Dano To Star In Psychological Horror Pic ‘I Am The River’; Jonsson To Also Produce",
+   "link": "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
+   "summary": "EXCLUSIVE: While he is set to shoot the next Black Panther film sometime in 2027, David Jonsson is getting in a passion project beforehand, as sources tell Deadline Jonsson and Paul Dano are set to star in I Am The River, a prestige horror adaptation of the T.E. Grau novel of the same name, with […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-03T14:45:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0bf68318476cb33b",
+   "title": "INDOX Boards Carina NicHaouchine’s ‘Raised By Dragons’ & Natalie Berger And Moira Fett’s ‘Upstream’",
+   "link": "https://deadline.com/2026/12/indox-raised-by-dragons-upstream-1237239435/",
+   "summary": "EXCLUSIVE: UK-based nonfiction agency INDOX has boarded two debut feature documentaries: Carina NicHaouchine’s Raised By Dragons and Upstream by Natalie Berger and Moira Fett. NicHaouchine’s Raised By Dragons is produced by Steven Lake (Phantom Parrot) under his production company, The Examined Game. In the film, brothers Thomas and Sam have found common ground in weekly […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-03T13:51:28+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f68ad95db021bc30",
+   "title": "‘Starstruck’ Exec Gregor Sharp Exiting BBC After 15 Years",
+   "link": "https://deadline.com/2026/12/gregor-sharp-leaving-bbc-two-doors-down-starstruck-1237239424/",
+   "summary": "EXCLUSIVE: Gregor Sharp, the BBC commissioning editor who worked on hits including Starstruck, Mrs Brown’s Boys, This Country and Inside No. 9, is exiting after 15 years. Sharp is leaving the corporation to focus on his writing. Along with his commissioning and producing work, he is the co-creator and writer of Two Doors Down and […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-03T13:06:48+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "037c17856c6e7bb0",
+   "title": "‘November 1963’ Review: John Travolta in a JFK Assassination Thriller That’s Both Sensationalistic and Soporific",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY2hhNWk3RlVuX082a2RuMllaSnM5MTR3SmZBX2E3ck93WjFNQ0NPcGg1TWZXMFdFOE9RUkI0MmVjYm9nWUJvNkItZHgzaXl2OXJlVTZaa3JveWt4T0JwNWw2b3pHQlBkc0N2WWo5LXlhUU5CT0NxQVZmYnAtR3YxelhXYWlaN3BwYmFCZExnWkRKZUt2Ymt2WDNnNjdWLWl3a1g5TmdVYnpaVzhhV2JnYzljRkpFQi1DYXNJ?oc=5",
+   "summary": "‘November 1963’ Review: John Travolta in a JFK Assassination Thriller That’s Both Sensationalistic and Soporific The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-03T13:00:47+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
+  },
+  {
+   "id": "b6b3050f832eb4df",
+   "title": "'November 1963' Review: John Travolta As the Mobster Second Gunman",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFQ2S296ZFdiX1dEeDlJLWN6ZVJ3aGtYaWJoTmx3U3k2ZmtQUzRYTnlaclMtcDdTSVEtSWFzVTRLRVV2LUdWMzV6WWNqaUoyUUVvQk9LSXZHbUowX1pkcmpKMUxIY2FYUVNod3dkd216eU5IUGpkXzlka2tSeDhYX3NmMmJLNmhRTFRQZQ?oc=5",
+   "summary": "'November 1963' Review: John Travolta As the Mobster Second Gunman Variety",
+   "source": "Variety",
+   "author": "",
+   "published": "2026-12-03T13:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
+  },
+  {
+   "id": "c02e7a7905a8cd64",
+   "title": "‘Night Manager’ Creator & ‘Hanna’ Producer Launch Indie Backed By BBC Studios",
+   "link": "https://deadline.com/2026/12/night-manager-david-farr-electric-showroom-bbc-studios-1237239410/",
+   "summary": "The Night Manager creator David Farr is setting up shop and has backing from BBC Studios. Farr is opening Electric Showroom Productions with Hanna producer Tom Coan. The company will make scripted projects both original and adaptations with an emphasis on “bold, writer-led storytelling,” BBC Studios said. BBC Studios will provide infrastructure, strategic support and […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-03T12:12:40+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3b3a23711d07f897",
+   "title": "Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind & Steven Ogg Cast In ‘Letting Go’, Filming Underway",
+   "link": "https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392/",
+   "summary": "Jack Champion (Avatar: The Way of Water), Percy Hynes White (My Old Ass), Isaac Kragten (Ginny & Georgia), Romy Weltman (Revival), Dani Kind (Workin’ Moms) and Steven Ogg (Unabomber) are currently in production in Canada on feature Letting Go. Pic follows “two brothers whose promising futures are shattered by a devastating accident, leaving their family […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-03T11:14:33+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bdf8780abf62b1ae",
+   "title": "Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief",
+   "link": "https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361/",
+   "summary": "EXCLUSIVE: Netflix’s long-serving VP of communications in EMEA has exited. Oliver Rawlins left the streamer last month after more than seven years as Vice President, Communications across the Europe, Middle East and Africa region, which also included a stint overseeing all global comms. Netflix confirmed his exit. Rawlins’ departure is distinct from the 6% layoffs […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-03T10:15:31+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5d078c0081e74d79",
+   "title": "YMU Signs Karen Loderick-Peace, ‘Real Housewives’ Star Behind Wildly Viral Comment",
+   "link": "https://deadline.com/2026/12/ymu-signs-karen-loderick-peace-housewives-star-1237239376/",
+   "summary": "EXCLUSIVE: YMU has signed Karen Loderick-Peace, the Real Housewives star who went viral for her cutting “low-budget vagina” takedown line. Loderick-Peace is a fashion entrepreneur and reality TV star, whose distinctive personality and sharp wit has cut through on Hayu’s series The Real Housewives of London (RHOLDN). YMU will represent her and work on building […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-03T10:04:48+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5ea710ffc236b313",
+   "title": "‘Scrubs’: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore",
+   "link": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/",
+   "summary": "SPOILER ALERT: The story includes details about Episode 209 of ABC’s Scrubs revival, “My Worthless Peon.” For its 200th episode, Scrubs brought back a dozen popular recurring cast members from the original series to pay tribute to beloved alum Sam Lloyd, who died in 2020 at the age of 56. The OG characters returned to […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-03T02:07:32+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bd0039744a9ee697",
+   "title": "‘Abbott Elementary’ At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth",
+   "link": "https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767/",
+   "summary": "It didn’t take long for buzz to spread that the cast of Abbott Elementary was filming inside Disneyland Resort. Videos surfaced online in early October of the beloved Philadelphia school teachers assembled in front of Sleeping Beauty’s castle. They were filming the series’ milestone 100th episode at the park — and that would not be […]",
+   "source": "Deadline",
+   "author": "Katie Campione",
+   "published": "2026-12-03T02:00:00+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5668fabfdaab771e",
+   "title": "Vincent D’Onofrio Signs With Strand Entertainment",
+   "link": "https://deadline.com/2026/12/vincent-donofrio-signs-strand-entertainment-1237238655/",
+   "summary": "EXCLUSIVE: Emmy-nominated actor Vincent D’Onofrio has signed with Strand Entertainment for management. D’Onofrio recently wrapped Netflix’s Vegas drama series The Roman, opposite Oscar Isaac, Alec Baldwin, Betty Gilpin and Kate Mara. He can currently be seen starring as Wilson Fisk in Disney+’s Daredevil: Born Again and was most recently seen on the big screen in […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-02T18:20:07+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "3f77cffa983fb5ac",
    "title": "‘The Hunting Wives’ Season 3 Casts Felicity Huffman",
@@ -429,7 +1152,7 @@
   {
    "id": "3144c4ad210552b4",
    "title": "‘WILDWOOD’: Choosing to Make a Stop-Motion Film Is Like a Quiet Act of Rebellion",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkRfN3FDTmRMUWJDN1JoRUphNWY3SXhLN3ZyY2VpaWRFTV93c0oxenREejF2empna0QzdFNaNUZwTGVTZHZqb0FmeElndDJaTVJkUlFsTl9jYmc2RERqMU16anhRdDViMU5OcjdJckhGYTdfZkZRSkZFRVlQbXNkTkxqaGF2WmV0UkF4M2FBTjVWU25UTzJzNXZ5SlhRWkdSb1ZTbnhfZUc2S2RleWxvUA?oc=5",
+   "link": "https://variety.com/2026/biz/news/wildwood-choosing-to-make-stop-motion-film-quiet-act-of-rebellion-1236958486/",
    "summary": "‘WILDWOOD’: Choosing to Make a Stop-Motion Film Is Like a Quiet Act of Rebellion Variety",
    "source": "Variety",
    "author": "",
@@ -764,6 +1487,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "7fdc1920f94c1810",
+   "title": "Page 225",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8ya2ZTM3hEbmZuU0dtTVFPOVROOTBvVmM5cW9Rb0ZkekR3ck4tNEJUOVFsMS16X1BsNEI2MjNPY3pZTHdnWUcwQlFGYkY2TGRYZEhtR3J2dVJNN3poTjlPX2xnNEhpQTFiVDNWUnpzcFlBdw?oc=5",
+   "summary": "Page 225 The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-02T10:09:14+00:00",
+   "found": "2026-12-03T19:38:08.127928+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Lucas Hedges"
+   ]
   },
   {
    "id": "df9d9ee85e5e17b4",
