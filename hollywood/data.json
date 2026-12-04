@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:19:34.938129+00:00",
+ "updated": "2026-12-04T19:46:47.162300+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 8,
+ "search_cursor": 10,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -365,6 +365,437 @@
  ],
  "items": [
   {
+   "id": "accb5c378fea63b7",
+   "title": "‘Backrooms’ Director Kane Parsons Inks Rich A24 Film, TV Deal",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/backrooms-director-kane-parsons-major-payday-a24-1236769620/",
+   "summary": "The 21-year-old filmmaker, who built an audience on YouTube, turned that following into more than a $400 million theatrical hit and has now signed a lucrative deal with the independent studio.",
+   "source": "THR",
+   "author": "Lexi Carson",
+   "published": "2026-12-04T19:34:46+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1b6ea2ab597ea65e",
+   "title": "Wes Anderson Casts Josh Finan In Next Movie",
+   "link": "https://deadline.com/2026/12/new-wes-anderson-movie-cast-josh-finan-1237240963/",
+   "summary": "EXCLUSIVE: We have an early casting for Wes Anderson’s next movie, as sources tell Deadline that rising British actor Josh Finan is set to join. Reps for Anderson declined comment. As is typical with Anderson, details around his latest are very closely guarded. They tend to emerge in drips and drabs, so we don’t yet […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T19:30:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "355c1d7e10fe94c1",
+   "title": "Ex-Sony, Amazon Production Exec Glenn Gainor’s Producers365 Forges U.K. Alliance With Manchester’s House of Dogstar (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/ex-sony-amazon-exec-glenn-gainor-producers365-dogstar-1236965596/",
+   "summary": "A producers’ network run by former Sony and Amazon production executive Glenn Gainor has teamed with House of Dogstar, Rachel McClelland’s Manchester-based creative collective, as it pushes to link independent filmmakers in the U.K. and the U.S. The alliance between Producers365 and House of Dogstar launches on Friday with a joint Christmas gathering in Manchester. […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-04T19:30:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "82410db7c01701ab",
+   "title": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
+   "link": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972/",
+   "summary": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global. The novel on which it is based […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-04T19:27:45+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "181a43ab1387f50a",
+   "title": "Meghann Fahy to Star in ‘Smokeshow’ Drama in the Works at Netflix",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/meghann-fahy-smokeshow-drama-netflix-1236769715/",
+   "summary": "Writer Kirstie Swain is adapting an upcoming novel by Catriona Stewart, and David E. Kelley is an exec producer.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-04T19:24:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "29362e5fb07f8833",
+   "title": "Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’ Adds Rosanna Arquette, Tony Kushner, Isaac Mizrahi & David Krumholtz To Cast",
+   "link": "https://deadline.com/2026/12/martha-and-muhammad-cast-a24-adds-four-1237239827/",
+   "summary": "EXCLUSIVE: Ramy Youssef has brought on four more for undisclosed roles in his A24 comedy Martha & Muhammad: Rosanna Arquette (Desperately Seeking Susan), The Fabelmans scribe Tony Kushner, fashion designer Isaac Mizrahi (Marty Supreme) and David Krumholtz (Oppenheimer). Youssef stars opposite Sharon Stone. Others in the cast of his feature directorial debut include Amanda Seyfried, […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T19:15:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bef50bee31007a0c",
+   "title": "‘Spider-Man: Brand New Day’ Adds New Scenes Ahead of ‘Doomsday’: Doctor Doom Captures [SPOILER] and an ‘X-Men’ Villain Emerges",
+   "link": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
+   "summary": "SPOILER ALERT: This article contains spoilers for “Spider-Man: (Brand New) Brand New Day,” now playing in theaters. “Spider-Man: Brand New Day” is swinging back into theaters with new footage. Dubbed “Spider-Man: (Brand New) Brand New Day,” the re-release adds several new scenes, including one that ties directly into “Avengers: Doomsday.” Out of the newly added […]",
+   "source": "Variety",
+   "author": "Jordan Moreau",
+   "published": "2026-12-04T19:04:54+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a42d49c8c48745c2",
+   "title": "Roberto Aguirre-Sacasa’s ‘Afterlife With Archie’ Adds 12 To Recurring Cast",
+   "link": "https://deadline.com/2026/12/afterlife-with-archie-cast-12-recurring-1237240910/",
+   "summary": "EXCLUSIVE: The upcoming Disney+ series Afterlife With Archie has added 12 recurring cast members to its growing roster. They are Nolan Almeida as Dilton Doiley, Amarr as Chuck Clayton, Jake Bakirdan as Moose Mason, Haley Gosserand as Josie McCoy, Finnegan James as Reggie Mantle, Ava Jean as Cheryl Blossom, AJ Lister as Jellybean Jones, Ollie […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-04T19:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3ac8b24bf7dcf978",
+   "title": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter",
+   "link": "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/",
+   "summary": "EXCLUSIVE: ABC is developing Premonition, a series based on Sony’s 2007 supernatural thriller starring Sandra Bullock, from writer/executive producer Elizabeth Klaviter. No stranger to IP-based fare, Klaviter previously served as showrunner for CBS’ Clarice, the sequel series to Oscar winner The Silence of the Lambs. Alongside her, Ashok Amritraj and Priya Amritraj will executive produce […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T18:30:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f850fcc0d59b616b",
+   "title": "Alec Baldwin Joins Ramy Youssef’s ‘Martha & Muhammad’",
+   "link": "https://deadline.com/2026/12/alec-baldwin-ramy-youssef-martha-muhammad-1237240823/",
+   "summary": "EXCLUSIVE: Oscar nominee and 3x Emmy winner Alec Baldwin is boarding A24’s Ramy Youssef feature, Martha & Muhammad. In the comedy which reps Youssef’s feature directorial debut, Baldwin joins previously announced Academy Award nominees Sharon Stone and Amanda Seyfried, Emmy winner Jeff Daniels, Sara Boustany, Babou Ceesay, and Laith Nakli. Three-time Emmy nominee Youssef wrote […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-04T18:15:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "15d04fc986dc250f",
+   "title": "Apple Acquires Sci-Fi Spec ‘Freefall’ From Alex Anfanger and Dan Schimpf; Barnstorm and Table 81 Producing (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/apple-freefall-alex-anfanger-dan-schimpf-barnstorm-1236963761/",
+   "summary": "Apple has acquired “Freefall,” an original sci-fi action spec from co-writers Alex Anfanger and Dan Schimpf, Variety can reveal exclusively. Michelle Rejwan is set to produce the project through her Table 81 banner alongside Glen Powell’s Barnstorm. Apple bought the spec unpackaged, and filmmakers will be attached at the beginning of 2027. Anfanger and Schimpf […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-04T18:15:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9811cc3181d3f4fc",
+   "title": "Kyra Sedgwick To EP & Possibly Star In Series Based On “Kate Fox” Mystery Books In Works At Hulu From Melissa Rosenberg & A+E Studios",
+   "link": "https://deadline.com/2026/12/kyra-sedgwick-kate-fox-series-hulu-melissa-rosenberg-1237240296/",
+   "summary": "EXCLUSIVE: A decade and a half after the end of The Closer, Kyra Sedgwick may headline another crime drama. The Emmy winner is executive producing a TV adaptation of Shannon Baker’s “Kate Fox” book series. The untitled project comes from Marvel’s Jessica Jones creator Melissa Rosenberg, A+E Studios, Range Studios, and 20th Television. The series, […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-04T18:07:22+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "69d662fdf4db03b1",
+   "title": "‘Ted Lasso’ & ‘Industry’ Actor Toheeb Jimoh Signs With UTA",
+   "link": "https://deadline.com/2026/12/toheeb-jimoh-signs-uta-agency-1237240810/",
+   "summary": "EXCLUSIVE: United Talent Agency has signed Toheeb Jimoh for representation in all areas. Jimoh broke out as Nigerian footballer Sam Obisanya in Apple TV+’s Ted Lasso, earning a Primetime Emmy nomination for Outstanding Supporting Actor in a Comedy Series. For the role, he also received the Breakthrough Actor Award for Television at the Critics Choice […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-04T18:00:49+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e243f6a7ce1bfa34",
+   "title": "Jeffrey Dean Morgan Joins Denzel Washington In New Thriller From Christopher McQuarrie And United Artists",
+   "link": "https://deadline.com/2026/12/jeffrey-dean-morgan-denzel-washington-christopher-mcquarrie-1237240445/",
+   "summary": "EXCLUSIVE: Jeffrey Dean Morgan is set to round out the ensemble of the Amazon MGM Studios’ and United Artists’ untitled Christopher McQuarrie-helmed thriller alongside previously announced stars Denzel Washington, Teyonah Parris, Miles Caton, John Carroll Lynch, Vanessa Ferlito and Ted Levine. The film, which is penned by Scott Barkan and Gregg Zehentner, will be released […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-04T18:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "13818eebf424cdf5",
+   "title": "Murray Bartlett Latest To Join Netflix’s ‘Trigger Point’",
+   "link": "https://deadline.com/2026/12/trigger-point-netflix-series-cast-murray-bartlett-1237240111/",
+   "summary": "EXCLUSIVE: Murray Bartlett, the Emmy winner from the likes of The White Lotus and The Last of Us, has joined Joel Edgerton in Trigger Point, Netflix’s new action drama series from Harrison Query and A24. He follows Chiwetel Ejiofor, whose casting we announced yesterday. Trigger Point follows a group of former Tier One Special Forces […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T17:30:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "47203d57d2c9599f",
+   "title": "Dark Sky Films Acquires U.S. Distribution Rights To Venezuela’s Oscar Entry ‘Death Has No Master’ Starring Asia Argento",
+   "link": "https://deadline.com/2026/12/dark-sky-films-death-has-no-master-jorge-thielen-armand-1237240603/",
+   "summary": "EXCLUSIVE: Dark Sky Films has picked up U.S. distribution rights to Venezuelan filmmaker Jorge Thielen Armand’s feature Death Has No Master, starring Asia Argento, Dogreika Tovar and Jorge Thielen Hedderich. The film debuted in the Directors’ Fortnight competition at the Cannes Film Festival before screening at Locarno and Fantastic Fest. Dark Sky is planning to […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-04T17:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6ddc5996743dcd0d",
+   "title": "Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In The Olympic Village’",
+   "link": "https://deadline.com/2026/12/bo-bragason-joins-in-the-olympic-village-apple-1237240632/",
+   "summary": "Bo Bragason, the actress from Prime Video’s Sterling Point who will play the title role in Sony and Nintendo’s The Legend of Zelda, has landed a starring role opposite Nick Robinson in In the Olympic Village, Apple’s new romantic comedy from director Marc Webb, based on the short story of the same name by Maggie […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T17:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0a65ea4e9097262e",
+   "title": "‘Legend of Zelda’ Star Bo Bragason Joins Nick Robinson in Apple Rom-Com ‘In the Olympic Village’",
+   "link": "https://variety.com/2026/film/news/legend-of-zelda-bo-bragason-apple-in-the-olympic-village-1236965757/",
+   "summary": "Bo Bragason is set for a lead role in the film “In the Olympic Village” that is currently in the works at Apple. It was previously reported that Nick Robinson would also star in the rom-com, which will be directed by Marc Webb. Michael H. Weber and Scott Neustadter are writing from a script by […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-04T17:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "dd33e7bec7080108",
+   "title": "‘Practical Magic 2’ Sets HBO Max Streaming Release Date",
+   "link": "https://deadline.com/2026/12/practical-magic-2-hbo-max-streaming-release-date-1237240682/",
+   "summary": "Practical Magic 2 will begin streaming on HBO Max on Friday, December 11, three months following its theatrical release. The Warner Bros/Alcon pic will debut next day on HBO linear on Saturday, December 12 at 8 p.m. ET, following the original Practical Magic at 6:15 p.m. ET. The sequel to the 1990s romantic drama earned […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-04T16:52:02+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "49f316d7e3b7c956",
+   "title": "HBO’s ‘The Chain’ Casts Tom Sturridge & Théodore Pellerin",
+   "link": "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
+   "summary": "EXCLUSIVE: HBO has cast two new roles in The Chain, its limited series from Damon Lindelof and Media Res, based on the New York Times bestseller by Adrian McKinty, closing deals with multiple Tony Award nominee Tom Sturridge (The Man I Love) and César Award winner Théodore Pellerin (Nino). The roles in question are being […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T16:30:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4fd7487ae6541f3e",
+   "title": "Celebrity Hair Stylist Chris Appleton Signs With CAA (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/business/business-news/celebrity-hair-stylist-chris-appleton-caa-1236769508/",
+   "summary": "The A-list styling guru is best known for his glass hair looks for Kim Kardashian, Jennifer Lopez and Dua Lipa and will make his acting debut in the upcoming 'Baywatch' reboot.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-04T16:17:48+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "748eec2c68324556",
+   "title": "How Bob Iger Pulled Off the Biggest Deal of His Career: “There Was Some Pretty Weird Sh*t Going on There”",
+   "link": "https://www.hollywoodreporter.com/business/business-news/bob-iger-rupert-murdoch-excerpt-house-of-mouse-1236769506/",
+   "summary": "The “Shakespearean” negotiations — and Murdoch sibling infighting — behind Disney’s 2019 acquisition of 21st Century Fox. “It was very, very important to him to be seen as the guy who turned around Disney.”",
+   "source": "THR",
+   "author": "Robbie Whelan",
+   "published": "2026-12-04T16:14:22+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b7d204f196d5e6b5",
+   "title": "Gia Coppola To Direct Lily Collins In ‘Golightly’ Film About Making Of ‘Breakfast At Tiffany’s’",
+   "link": "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
+   "summary": "The Last Showgirl‘s Gia Coppola has come aboard to direct Lilly Collins in Golightly, the new film from Imagine Entertainment and Case Study Films on Audrey Hepburn and the making of her 1961 romantic comedy classic Breakfast at Tiffany‘s. Golightly is based on Sam Wasson’s book Fifth Avenue, 5 A.M.: Audrey Hepburn, Breakfast at Tiffany’s […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-04T16:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b548ed9e92d817da",
+   "title": "Lily Collins to Star as Audrey Hepburn in Gia Coppola’s ‘Golightly’",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/audrey-hepburn-lily-collins-gia-coppolas-golightly-1236769458/",
+   "summary": "‘Ocean’s 8’ scripter Olivia Milch will pen the 'Breakfast at Tiffany's' making of adaptation based on an initial screenplay by Alena Smith.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-04T16:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1cb8340ca9f53e7b",
+   "title": "TV Academy Tweaks Emmy Rules For Variety Category (Again) & Guest Performer, Raises Caps, Sets 2027 Calendar (Sans Ceremonies)",
+   "link": "https://deadline.com/2026/12/emmy-rules-changes-variety-guest-performer-2027-calendar-1237240601/",
+   "summary": "The TV Academy has released its rule changes for the 2027 Emmy Awards, and the Variety Category is once again being tinkered with. No, it is not being split into Talk and Scripted Series, and that possibility has now all but disappeared. Under the new guidelines, the Talk and Scripted tracks within the Variety category, […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-04T15:47:38+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1f9ec341c9009586",
+   "title": "Hunter S. Thompson Stage Musical Sets Invited Workshop Presentations In NYC",
+   "link": "https://deadline.com/2026/12/hunter-s-thompson-stage-musical-1237240215/",
+   "summary": "The Untitled Unauthorized Hunter S. Thompson Musical with music by Joe Iconis and direction by Come From Away‘s Christopher Ashley will get invited workshop presentations in New York next month, producers announced today. Producers Ariana Sarfarazi and Carmen Quiñones will present the workshops on January 15, 2027. Further details will be announced at a later […]",
+   "source": "Deadline",
+   "author": "Greg Evans",
+   "published": "2026-12-04T14:00:00+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1b45770ef77ebccb",
+   "title": "‘History Of Violence’: First Look At German Adaptation Of Hit French Novel, Casting Revealed",
+   "link": "https://deadline.com/2026/12/history-of-violence-first-look-german-adaptation-cast-1237240537/",
+   "summary": "EXCLUSIVE: Here’s your first look at the German adaptation of Édouard Louis’s acclaimed novel History of Violence, which has wrapped filming. The Igor Plischke-directed feature stars Florian Geißelmann (Sound Of Falling), Maria Dragus (Rose) and Samuel Schneider (Exit Marrakech). Oliver Ziegenbalg’s screenplay is based on the autobiographical novel by Louis. Translated into 25 languages, the […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-04T11:27:19+00:00",
+   "found": "2026-12-04T19:46:47.162300+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "aba3a41063743908",
    "title": "Former Warner Bros. UK Production Chief Kevin Trehy Joins In Plain Sight Group As Partner & CEO",
    "link": "https://deadline.com/2026/12/kevin-trehy-in-plain-sight-group-partner-ceo-1237240519/",
@@ -374,10 +805,10 @@
    "published": "2026-12-04T09:39:45+00:00",
    "found": "2026-12-04T10:19:34.938129+00:00",
    "tags": [
-    "Writers & Directors",
     "Agents & Managers",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
