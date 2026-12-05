@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:11:12.665232+00:00",
+ "updated": "2026-12-05T20:39:07.270678+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 14,
+ "search_cursor": 16,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -361,10 +361,43 @@
   "ca2197a6701fd82c",
   "cc10a16f4e4cdd3e",
   "d353f0957d4a9f56",
+  "e0c746d5d1fa03e5",
   "ecd3b491c726cc92",
   "ef38885fe444bb90"
  ],
  "items": [
+  {
+   "id": "c0d37aab61131ddf",
+   "title": "Viola Davis Exits Paramount+’s Thriller Series ‘Ascent’ Due to Creative Differences",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/viola-davis-exits-paramount-series-ascent-1236770086/",
+   "summary": "The Hollywood Reporter has learned that the EGOT winner's departure was amicable.",
+   "source": "THR",
+   "author": "Lexi Carson",
+   "published": "2026-12-05T18:48:08+00:00",
+   "found": "2026-12-05T20:39:07.270678+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3c6b9d0e1b9508cf",
+   "title": "Viola Davis Exits Paramount+ Series ‘Ascent’",
+   "link": "https://deadline.com/2026/12/viola-davis-drops-out-ascent-paramount-plus-series-exit-1237241410/",
+   "summary": "EXCLUSIVE: This is a shocker: Viola Davis, whose attachment helped secure a series order for Ascent, has dropped out as the lead of Paramount+’s character-driven thriller created by John Logan. The exit, due to creative differences, comes late in the game. Greenlighted in August, Ascent already has assembled its main cast around Davis, which includes […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-05T16:57:35+00:00",
+   "found": "2026-12-05T20:39:07.270678+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "669c115f2ef38050",
    "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary",
@@ -956,6 +989,23 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "e0c746d5d1fa03e5",
+   "title": "‘Heated Rivalry’ Adds Brendan Morgan, David Tomlinson and More to Season 2",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kdHU5REQ4NnFoZ3N4TWlody1qUXhKajVJOXBvWkRVMS1UOUd1bmZsU0N3SDV3U1lWQ3c0dDVTWGhmTjBOU3VpU29sVUNjbzU3ZFltNU1aZGFCb3NDMlJNNGVB?oc=5",
+   "summary": "‘Heated Rivalry’ Adds Brendan Morgan, David Tomlinson and More to Season 2 The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-04T14:36:13+00:00",
+   "found": "2026-12-05T20:39:07.270678+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": [
+    "Jefferson White"
+   ]
   },
   {
    "id": "1f9ec341c9009586",
