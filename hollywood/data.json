@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:30:44.714391+00:00",
+ "updated": "2026-12-05T12:11:12.665232+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 12,
+ "search_cursor": 14,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -365,6 +365,36 @@
   "ef38885fe444bb90"
  ],
  "items": [
+  {
+   "id": "669c115f2ef38050",
+   "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary",
+   "link": "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/",
+   "summary": "President Donald Trump has found his next White House press secretary: Michael Waltz, who currently serves at the U.S. ambassador to the United Nations and previously served as his national security adviser. Trump announced his latest pick for White House press secretary Friday night in a post on Truth Social. According to the president, Waltz […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-05T05:05:23+00:00",
+   "found": "2026-12-05T12:11:12.665232+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "75dcfcf615b653c0",
+   "title": "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
+   "link": "https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/",
+   "summary": "California’s Orange County voted to drop the movie star’s name from its airport on Tuesday.",
+   "source": "THR",
+   "author": "The Associated Press",
+   "published": "2026-12-05T04:51:25+00:00",
+   "found": "2026-12-05T12:11:12.665232+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "65261bc84a52844a",
    "title": "Meghann Fahy To Headline ‘Smokeshow’ Series Adaptation In Works At Netflix; David E. Kelley To Exec Produce",
@@ -401,13 +431,16 @@
   {
    "id": "3c9633f9384d202b",
    "title": "‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXlZZFBjSlVib1YwQzJXUzFGTk1CX21Wa2ZMRUZmNTJ3LW5lcmk1TTQ3a2VnUE9JUVJMMFlHN0xaUWRlX3ZvWmRBYTRRbWswRG5CdEJnMUlFTWxBeEFQQ2h2SVRzd0F5a1hmZV9oZzFMZVJyRzdXQXNHamo2YkNXRk4yRkdzekpKV0N4NWdWUFFLQk83bENYNnJ6OENBU0o4eU15Y1o3LS1KYUlQVTZFbHNJaExscm1CWEowdw?oc=5",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/marshals-season-2-kayce-dutton-romance-showrunner-interview-1236769884/",
    "summary": "‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It” The Hollywood Reporter",
    "source": "THR",
    "author": "",
    "published": "2026-12-04T23:22:07+00:00",
    "found": "2026-12-05T02:30:44.714391+00:00",
-   "tags": [],
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
    "business": false,
    "people": [
     "Jefferson White"
