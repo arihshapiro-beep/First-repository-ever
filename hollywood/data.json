@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:46:47.162300+00:00",
+ "updated": "2026-12-05T02:30:44.714391+00:00",
  "people": [
   {
    "name": "",
@@ -335,12 +335,13 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 10,
+ "search_cursor": 12,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
   "13eb7ff74db5d319",
   "3144c4ad210552b4",
+  "3c9633f9384d202b",
   "3ea9410e1aa8c847",
   "401a58bb8b923743",
   "463682ba56a3cb7c",
@@ -365,6 +366,166 @@
  ],
  "items": [
   {
+   "id": "65261bc84a52844a",
+   "title": "Meghann Fahy To Headline ‘Smokeshow’ Series Adaptation In Works At Netflix; David E. Kelley To Exec Produce",
+   "link": "https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237/",
+   "summary": "In a competitive situation, Netflix has landed the rights to develop Smokeshow, a drama series based on Catriona Stewart’s upcoming novel of the same name, with Meghann Fahy (The White Lotus, Sirens) attached to star. The spy thriller, scheduled for release on July 6, 2027, follows an undercover operative named Rory Campbell (whose real name […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-04T23:59:24+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b3e1081788c50c20",
+   "title": "NBC Sets Midseason Return Dates For ‘Chicago’ & ‘Law & Order’ Shows, Comedies & ‘Line Of Fire’",
+   "link": "https://deadline.com/2026/12/nbc-2027-midseason-return-dates-1237241203/",
+   "summary": "NBC is looking past the holidays at the first few weeks of 2027. The network has set midseason return dates for its drama and comedy series. First on the winter call sheet the comedies St. Denis Medical and which return Monday, January 4, for the second halves of their respective third and second seasons. Later […]",
+   "source": "Deadline",
+   "author": "Erik Pedersen",
+   "published": "2026-12-04T23:51:46+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3c9633f9384d202b",
+   "title": "‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It”",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXlZZFBjSlVib1YwQzJXUzFGTk1CX21Wa2ZMRUZmNTJ3LW5lcmk1TTQ3a2VnUE9JUVJMMFlHN0xaUWRlX3ZvWmRBYTRRbWswRG5CdEJnMUlFTWxBeEFQQ2h2SVRzd0F5a1hmZV9oZzFMZVJyRzdXQXNHamo2YkNXRk4yRkdzekpKV0N4NWdWUFFLQk83bENYNnJ6OENBU0o4eU15Y1o3LS1KYUlQVTZFbHNJaExscm1CWEowdw?oc=5",
+   "summary": "‘Marshals’ Boss Unpacks Kayce Dutton’s Fears, Romance Heading Into Midseason Finale: “We Need to Earn It” The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-04T23:22:07+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
+  },
+  {
+   "id": "5492c3cbb8658d33",
+   "title": "Elizabeth Holmes’ Partner Billy Evans to Emcee Charity Auction at Trump International",
+   "link": "https://www.hollywoodreporter.com/news/general-news/elizabeth-holmes-billy-evans-trump-auction-1236769838/",
+   "summary": "The 'You Can See Everything' star volunteered for the cancer charity fundraiser in West Palm Beach, organizers say.",
+   "source": "THR",
+   "author": "Kevin Dolak",
+   "published": "2026-12-04T21:40:45+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b6f8c86e6a9693e4",
+   "title": "Bernadette Peters Joins ‘NCIS: New York’ As Guest Star",
+   "link": "https://deadline.com/2026/12/bernadette-peters-cast-ncis-new-york-1237241072/",
+   "summary": "Bernadette Peters will join the cast of CBS’ LL Cool J-led series NCIS: New York as a guest star. She will portray Kelly Schaeffer, Special Agent Nick Schaeffer’s (Scott Caan) mom. NCIS: New York airs Tuesdays at 9 PM ET/PT on CBS and was recently renewed for a second season. In NCIS: New York, LL […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-04T21:35:22+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "395765afe8097ada",
+   "title": "Oscar Winner Joshua Seftel Joins Award Winning Short ‘The Tuners’ As Executive Producer",
+   "link": "https://deadline.com/2026/12/the-tuners-executive-producer-joshua-seftel-1237241058/",
+   "summary": "EXCLUSIVE: Filmmaker Joshua Seftel, who won an Academy Award earlier this year for All the Empty Rooms, has signed on to executive produce the award-winning short documentary The Tuners. Seftel joins an impressive roster of EPs — Academy Award-nominated filmmaker Agnieszka Holland, European Film Award-winning actress Joanna Kulig (Cold War), and award-winning Polish filmmakers Weronika […]",
+   "source": "Deadline",
+   "author": "Matthew Carey",
+   "published": "2026-12-04T21:15:38+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e5da8891cff454bf",
+   "title": "‘Behemoth!’, ‘The Gallerist’ Join Sundance Top Doc ‘Nuisance Bear’, Tehran-Set ‘The Friend’s House Is Here’– Specialty Preview",
+   "link": "https://deadline.com/2026/12/indie-films-opening-behemoth-the-gallerist-nuisance-bear-1237240941/",
+   "summary": "Behemoth! bows wide with several acclaimed indies in limited release including Sundance’s top documentary Nuisance Bear. Sony Pictures Classics launches an Academy run for Cannes prize-winning animation Iron Boy by Louis Clichy. Ditto for Mubi, with Andrew Haigh’s Telluride-premiering A Long Winter starring Fred Hechinger, Ebon Moss-Bachrach and Caitriona Balfe. Awards season has exploded as […]",
+   "source": "Deadline",
+   "author": "Jill Goldsmith",
+   "published": "2026-12-04T21:15:00+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bb33add02d30d43c",
+   "title": "Courteney Cox To Star In & Exec Produce Limited Series ‘Dorothea’ In The Works At Netflix From Jenny Bicks, Susan Rovner & Rachel Kaplan",
+   "link": "https://deadline.com/2026/12/courteney-cox-dorothea-puente-netflix-jenny-bicks-1237241024/",
+   "summary": "EXCLUSIVE: Courteney Cox is set to play serial killer and fraudster Dorothea Puente in a new limited drama series. Netflix is developing Dorothea, which comes from Sex and the City exec producer Jenny Bicks, former NBCUniversal TV chief Susan Rovner and Rachel Kaplan. Cox will also exec produce. The limited series comes from Paramount Television […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-04T20:45:00+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e8255ae3fb3613f0",
+   "title": "Paramount Sued by Ex-CBS News Manager Over Alleged Breach of Personal Data on 99,000 Employees",
+   "link": "https://variety.com/2026/tv/news/paramount-sued-data-breach-99000-employees-1236966088/",
+   "summary": "Paramount Skydance, the predecessor company to Skydance prior to its merger with Warner Bros. Discovery, is the target of a proposed class-action lawsuit brought by a former CBS News IT manager alleging the company failed to protect private personal information for thousands of current and former employees. The lead plaintiff, Reynold Supoint, was employed by […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-04T20:32:09+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a462f307742d0503",
+   "title": "ESPN Shuffles Top Exec Ranks, Giving New Titles And Roles To Rosalyn Durant And Burke Magnus",
+   "link": "https://deadline.com/2026/12/espn-executives-rosalyn-durant-burke-magnus-1237240949/",
+   "summary": "ESPN has reshuffled its top executive ranks, giving Burke Magnus and Rosalyn Durant updated roles and responsibilities. Durant, who had been EVP of Programming & Acquisitions, has been named Head of Sports Integration, Optimization, and Innovation. Magnus, who had been overseeing content, has been named President, Head of Global Sports Content, Programming and Rights. Both […]",
+   "source": "Deadline",
+   "author": "Dade Hayes",
+   "published": "2026-12-04T19:59:30+00:00",
+   "found": "2026-12-05T02:30:44.714391+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "accb5c378fea63b7",
    "title": "‘Backrooms’ Director Kane Parsons Inks Rich A24 Film, TV Deal",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/backrooms-director-kane-parsons-major-payday-a24-1236769620/",
@@ -374,8 +535,8 @@
    "published": "2026-12-04T19:34:46+00:00",
    "found": "2026-12-04T19:46:47.162300+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -439,9 +600,9 @@
    "published": "2026-12-04T19:24:00+00:00",
    "found": "2026-12-04T19:46:47.162300+00:00",
    "tags": [
-    "Writers & Directors",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -757,8 +918,8 @@
    "published": "2026-12-04T15:47:38+00:00",
    "found": "2026-12-04T19:46:47.162300+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -788,9 +949,9 @@
    "published": "2026-12-04T11:27:19+00:00",
    "found": "2026-12-04T19:46:47.162300+00:00",
    "tags": [
-    "Writers & Directors",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
