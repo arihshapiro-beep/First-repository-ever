@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:25:25.197518+00:00",
+ "updated": "2026-12-06T12:08:06.351728+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 18,
+ "search_cursor": 20,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -366,6 +366,21 @@
   "ef38885fe444bb90"
  ],
  "items": [
+  {
+   "id": "e018bb3108087e86",
+   "title": "Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players",
+   "link": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/",
+   "summary": "The Out of Time event also marked the largest live event for the video game.",
+   "source": "THR",
+   "author": "McKinley Franklin",
+   "published": "2026-12-06T02:48:40+00:00",
+   "found": "2026-12-06T12:08:06.351728+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "21e5e198da8e4047",
    "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
