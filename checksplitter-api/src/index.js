@@ -39,7 +39,8 @@ const RECEIPT_PROMPT = [
   'Read this restaurant receipt. Several photos may be parts or copies of the same check;',
   'if there are different versions of the check, use the final one that was paid.',
   '',
-  'items: every ordered line item, in order. name = the item name cleaned up into normal readable words',
+  'items: every ordered line item, in order, starting with the very first one right under the header',
+  '(it is easy to skip). Item lines usually start with a quantity. name = the item name cleaned up into normal readable words',
   '(fix misread characters, keep the menu\'s own names, e.g. "Hello Satan", "Persephone Negroni").',
   'quantity = the count printed on the line (1 if none). price = the line\'s total dollars for that quantity,',
   'after any comp or discount that applies to that specific item (leave out an item that was fully comped).',
@@ -74,6 +75,23 @@ function sameText(a, b) {
   return diff === 0;
 }
 
+// Pull the JSON answer out of Claude's reply, or say why there isn't one.
+function readAnswer(response) {
+  if (response.stop_reason === 'refusal') return { error: 'declined', status: 422 };
+  if (response.stop_reason === 'max_tokens') return { error: 'too_long', status: 422 };
+  const textBlock = response.content.find(b => b.type === 'text');
+  if (!textBlock) return { error: 'no_answer', status: 502 };
+  try { return JSON.parse(textBlock.text); } catch { return { error: 'no_answer', status: 502 }; }
+}
+
+// How far the read lines are from the printed total (same math the app uses). null = no total printed.
+export function receiptGap(r) {
+  if (!r || !(r.total > 0)) return null;
+  const sum = (list, key) => (list || []).reduce((t, x) => t + (Number(x[key]) || 0), 0);
+  const lines = sum(r.items, 'price') - sum(r.check_discounts, 'amount') + (r.tax || 0) + sum(r.fees, 'amount') + (r.gratuity || 0);
+  return Math.round((lines - r.total) * 100) / 100;
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
@@ -98,25 +116,41 @@ export default {
     const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
     try {
       // Opus 5.5: about 4 cents per receipt photo. If Claude declines, the API retries on another model.
-      const response = await client.beta.messages.create({
+      const messages = [{
+        role: 'user',
+        content: [
+          ...images.map(data => ({ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data } })),
+          { type: 'text', text: RECEIPT_PROMPT },
+        ],
+      }];
+      const ask = () => client.beta.messages.create({
         model: 'claude-opus-5-5',
         max_tokens: 16000,
         betas: ['server-side-fallback-2026-07-01'],
         fallbacks: 'default',
-        output_config: { effort: 'low', format: { type: 'json_schema', schema: RECEIPT_SCHEMA } },
-        messages: [{
-          role: 'user',
-          content: [
-            ...images.map(data => ({ type: 'image', source: { type: 'base64', media_type: 'image/jpeg', data } })),
-            { type: 'text', text: RECEIPT_PROMPT },
-          ],
-        }],
+        output_config: { effort: 'medium', format: { type: 'json_schema', schema: RECEIPT_SCHEMA } },
+        messages,
       });
-      if (response.stop_reason === 'refusal') return reply(422, { error: 'declined' });
-      if (response.stop_reason === 'max_tokens') return reply(422, { error: 'too_long' });
-      const textBlock = response.content.find(b => b.type === 'text');
-      if (!textBlock) return reply(502, { error: 'no_answer' });
-      return reply(200, { receipt: JSON.parse(textBlock.text) });
+
+      let response = await ask();
+      let receipt = readAnswer(response);
+      if (receipt.error) return reply(receipt.status, { error: receipt.error });
+
+      // Double-check: if the lines don't add up to the printed total, something was skipped or
+      // misread. Send Claude back once with exactly how far off it is (costs one more read).
+      const gap = receiptGap(receipt);
+      if (gap !== null && Math.abs(gap) >= 0.05) {
+        messages.push({ role: 'assistant', content: response.content });
+        messages.push({ role: 'user', content: [{ type: 'text', text:
+          'Your lines add up to $' + (receipt.total + gap).toFixed(2) + ' but the printed total is $' +
+          receipt.total.toFixed(2) + ' (' + (gap < 0 ? 'short' : 'over') + ' by $' + Math.abs(gap).toFixed(2) + '). ' +
+          'Look at the receipt again line by line from the very top, including the first item right under the ' +
+          'header, and fix any missed, doubled or misread line. Return the full corrected answer.' }] });
+        response = await ask();
+        const second = readAnswer(response);
+        if (!second.error) receipt = second;
+      }
+      return reply(200, { receipt });
     } catch (err) {
       if (err instanceof Anthropic.RateLimitError) return reply(429, { error: 'busy' });
       if (err instanceof Anthropic.AuthenticationError) return reply(500, { error: 'server_key_invalid' });

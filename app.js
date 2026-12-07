@@ -176,12 +176,12 @@ if (passcodeInput) {
 }
 syncAiSummary();
 
-// Shrink a photo to a JPEG Claude reads well (long side at most 1568px) and return base64.
+// Shrink a photo to a JPEG Claude reads well (long side at most 2576px, the most Opus 5.5 uses) and return base64.
 function photoToBase64(file) {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.onload = () => {
-      const scale = Math.min(1, 1568 / Math.max(img.width, img.height));
+      const scale = Math.min(1, 2576 / Math.max(img.width, img.height));
       const w = Math.round(img.width * scale), h = Math.round(img.height * scale);
       const canvas = document.createElement('canvas');
       canvas.width = w; canvas.height = h;
