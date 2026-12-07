@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:39:11.566264+00:00",
+ "updated": "2026-12-07T13:44:51.919643+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 24,
+ "search_cursor": 26,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -368,15 +368,220 @@
  ],
  "items": [
   {
+   "id": "c122af8ff6484638",
+   "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million",
+   "link": "https://deadline.com/2026/12/new-york-times-to-acquire-letterboxd-in-cash-deal-1237242463/",
+   "summary": "The New York Times has entered into an agreement to acquire Letterboxd from PE firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027. The site will be free to access with paid subscription options, as it is today, and will continue to operate from Auckland, New […]",
+   "source": "Deadline",
+   "author": "Jill Goldsmith",
+   "published": "2026-12-07T13:30:35+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "04a0d577ea41619e",
+   "title": "‘Obsession’ Breakout Inde Navarrette Nabs Golden Globe Nomination for Female Actor in a Motion Picture Musical or Comedy",
+   "link": "https://variety.com/2026/film/news/obsession-inde-navarrette-golden-globe-nomination-1236966139/",
+   "summary": "After taking over the box office and horror fandom earlier this year, “Obsession” is kicking off its awards season run with the Golden Globes. Director Curry Barker’s horror sensation has been nominated for best motion picture musical or comedy and cinematic and box office achievement at the 2027 Golden Globes. Breakout star Inde Navarrette is […]",
+   "source": "Variety",
+   "author": "Jordan Moreau",
+   "published": "2026-12-07T13:27:11+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0923616292ac18d8",
+   "title": "‘You Can See Everything’ Lands Golden Globe Nomination for Cinematic and Box Office Achievement",
+   "link": "https://variety.com/2026/film/awards/you-can-see-everything-golden-globes-nomination-box-office-1236965968/",
+   "summary": "“You Can See Everything,” the genre-bending Elizabeth Holmes documentary from Nathan Fielder and Lance Oppenheim, has landed a Golden Globe nomination for cinematic and box office achievement. The nod, announced Monday morning, makes the A24 release only the second documentary to crack the category, following “Taylor Swift: The Eras Tour” at the 2024 ceremony, also […]",
+   "source": "Variety",
+   "author": "Clayton Davis",
+   "published": "2026-12-07T13:19:40+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ac10213d32c205c5",
+   "title": "Taylor Swift Lands Golden Globe Nomination for ‘I Knew It, I Knew You’ From ‘Toy Story 5’",
+   "link": "https://variety.com/2026/film/awards/taylor-swift-golden-globe-nomination-toy-story-5-i-knew-it-i-knew-you-1236966559/",
+   "summary": "Taylor Swift has landed a Golden Globe nomination for best original song for “’I Knew It, I Knew You” from “Toy Story 5.“ This marks her sixth nomination. Previously, Swift earned four nominations in the best original song category for “Safe & Sound” from “The Hunger Games,” “Sweeter Than Fiction” from “One Chance,” “Beautiful Ghosts” […]",
+   "source": "Variety",
+   "author": "Jazz Tangcay",
+   "published": "2026-12-07T13:19:15+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "267535c52632b163",
+   "title": "Osas Ighodaro, Ama K. Abebrese & Tony J. Black Among Cast To Join Psychological Thriller ‘The Neighbor’ Filming In South Africa",
+   "link": "https://deadline.com/2026/12/osas-ighodaro-ama-k-abebrese-ravyn-rochelle-join-neighbor-1237242435/",
+   "summary": "EXCLUSIVE: Nigerian-American actress Osas Ighodaro (Man of God), British-Ghanaian actress Ama K. Abebrese (Beasts of No Nation), and U.S. actor Tony J. Black (NCIS: Sydney) are among cast to have joined psychological thriller The Neighbor, which is currently filming in Cape Town, South Africa. Ravyn Rochelle, Natasha Jai, and South African actors Leroy Siyafa, Langley […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-07T11:58:04+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "42c28c65f69c8425",
+   "title": "Taika Waititi, Kal Penn Sign On as Executive Producers of Pranav Bhasin’s Oscar-Qualified Indian Short ‘We Were Here’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/taika-waititi-kal-penn-oscar-qualified-short-we-were-here-1236967475/",
+   "summary": "Oscar-winning filmmaker Taika Waititi and actor-writer-producer Kal Penn have signed on as executive producers of “We Were Here,” Pranav Bhasin’s Oscar-qualified Indian short, as it pushes ahead with its Academy Awards campaign. Waititi comes aboard via Waititi Productions. The two join an executive producer roster that already counts Andrew Scott, Priyanka Chopra Jonas, V (formerly […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-07T11:30:00+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "cb63a27aeec77430",
+   "title": "Latest Season Of ‘Totally Spies!’ Launches On YouTube In The U.S.",
+   "link": "https://deadline.com/2026/12/totally-spies-season-8-youtube-us-launch-1237242416/",
+   "summary": "The latest season of Totally Spies! has launched exclusively on YouTube in the U.S. The show follows the adventures of globe-trotting secret agents Sam, Clover and Alex and is produced by Banijay’s Zodiak Kids & Family France. Totally Spies! ran for six seasons before being rebooted after more than a decade with Seasons 7 and […]",
+   "source": "Deadline",
+   "author": "Stewart Clarke",
+   "published": "2026-12-07T11:02:38+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8c84e477666aab2a",
+   "title": "The Hollywood Reporter Lands 22 First-Place Wins at National Arts & Entertainment Journalism Awards, More Than Any Other Outlet",
+   "link": "https://www.hollywoodreporter.com/news/general-news/hollywood-reporter-wins-naej-awards-2026-1236770430/",
+   "summary": "Steve Zeitchik won print journalist of the year, while THR also won best website and best entertainment blog for THR, Esq.",
+   "source": "THR",
+   "author": "Kimberly Nordyke",
+   "published": "2026-12-07T10:47:58+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2793dca81e6b33e5",
+   "title": "UTA Hires Rebecca Boyce To London Creators Division",
+   "link": "https://deadline.com/2026/12/uta-rebecca-boyce-london-creators-1237242391/",
+   "summary": "EXCLUSIVE: UTA has added to its London creators division with the hire of Rebecca Boyce. Talent agent Boyce joins from Insanity Group and will bolster the growing team’s operation across digital media, TV, brand partnerships, publishing and talent-led IP. At Insanity, she was pivotal in furthering the career of the likes of UK presenter Mollie […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-07T10:00:00+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "12b77532c141bcc5",
+   "title": "Tokyo Grand Prix Winner ‘Sister Brother Manhole Cover’ Lands Japan, India and Brazil Deals for Coccinelle Film Sales (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/sister-brother-manhole-cover-japan-india-brazil-deals-1236967488/",
+   "summary": "“Sister Brother Manhole Cover,” the dark comedy from Venice Golden Lion winner Milcho Manchevski, has landed distribution in Japan, India and Brazil after taking the Grand Prix at the 39th Tokyo International Film Festival. Francesca Breccia’s Coccinelle Film Sales, the Rome-based company handling the film worldwide, closed the deals. In Japan, Only Hearts has picked […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-07T09:02:47+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "df4d67fe5d26752c",
+   "title": "Skydance & Mediawan Strike International TV Production Pact",
+   "link": "https://deadline.com/2026/12/skydance-mediawan-international-tv-production-pact-1237242359/",
+   "summary": "Skydance and Mediawan have struck a multi-year partnership to develop and produce scripted series across Europe and the UK, Mexico and Australia. Under the five-year agreement, Paramount and Warner Bros. parent Skydance will work closely with Mediawan’s portfolio of companies in seven territories: the UK, France, Germany, Italy, Spain, Mexico and Australia. The slate will […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-07T07:48:23+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "15bcfbc9fad4db5d",
+   "title": "Mediawan Boss Pierre-Antoine Capton on Landmark Skydance Deal and Becoming a ‘Natural Partner’ for Hollywood’s International Ambitions",
+   "link": "https://variety.com/2026/film/global/mediawan-boss-pierre-antoine-capton-skydance-deal-1236967172/",
+   "summary": "After kicking off 2026 with the acquisition of Peter Chernin’s North Road, Mediawan is wrapping the year with a major international production deal with Skydance. While the financial terms of the five-year deal were not disclosed by the two companies, it’s worth noting that it’s Skydance’s first major strategic production partnership since completing its acquisition […]",
+   "source": "Variety",
+   "author": "Elsa Keslassy",
+   "published": "2026-12-07T07:00:00+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0ac6b3ec1a34cbab",
+   "title": "Skydance and Mediawan Strike Five-Year International Scripted Production Deal",
+   "link": "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101/",
+   "summary": "Skydance is teaming up with European production powerhouse Mediawan (“Adolescence,” “Slow Horses”) to ramp up its international scripted slate. The two companies have struck a five-year deal to develop and produce series across seven markets, in the U.K., France, Germany, Italy, Spain, Mexico and Australia. Skydance will work with Mediawan’s roster of production companies in […]",
+   "source": "Variety",
+   "author": "Elsa Keslassy",
+   "published": "2026-12-07T05:00:00+00:00",
+   "found": "2026-12-07T13:44:51.919643+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "a6d89c20899cfe69",
    "title": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him”",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT21sb1JsSGNkNTFkbVFfZ3ZqR0VWT2hLQjV5OEFJaldPd0UyNzMzdUw1SzhpQW9mTTBqbHF4NWRuQTNmMGlXRzZ1VGQ1ZlE5NEVPejVoZkN5QVVRUDNVbnpBb1NqWHJLX3N2OVNTZzdUd05QVzhCbWZxQWF0TmJnUEpXUVBLbUdSc29xQjRmbzdsLVMwQ0Z5YzFJS2dZOXRseUE5dXk4ZmNGVmJ4SGhSdkN1N2tQRzFX?oc=5",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461/",
    "summary": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him” The Hollywood Reporter",
    "source": "THR",
    "author": "",
    "published": "2026-12-07T02:00:01+00:00",
    "found": "2026-12-07T02:39:11.566264+00:00",
-   "tags": [],
+   "tags": [
+    "Writers & Directors"
+   ],
    "business": false,
    "people": [
     "Jefferson White"
