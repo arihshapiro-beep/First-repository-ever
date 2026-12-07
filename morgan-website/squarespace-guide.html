@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morgan's Website Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Lora:ital,wght@0,400;0,600;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly, patient checklist from a friend — calm, nothing techy-looking.
+   IDEA: a recipe card / handwritten to-do list taped to the laptop.
+   PICTURE: big numbered steps with tick boxes; the copy boxes are the "ingredients".
+   COLOUR and TYPE: same sand, sea ink and hibiscus pink as the new site; pen headings, Lora body, typewriter for things to click.
+   LAYOUT: one reading column, short section links at top, every copy box has a Copy button. */
+:root{color-scheme:light dark;--bg:light-dark(#f8efe4,#171513);--card:light-dark(#fffaf3,#211d1a);--ink:light-dark(#20333a,#f3e9de);--soft:light-dark(#55656a,#c4b8ab);--pink:light-dark(#c8406e,#f07aa0);--line:light-dark(#ead9c5,#3a332d);--code:light-dark(#13211f,#0c1413)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Lora,Georgia,serif;overflow-x:clip}
+.wrap{max-width:780px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1,h2{font-family:"Nothing You Could Do",cursive;font-weight:400;line-height:1.25;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,56px)}h2{font-size:clamp(30px,4.4vw,40px);margin-top:1.6em}
+h3{font-size:19px;margin:1.4em 0 .3em}
+p{margin:0 0 .9em}
+.lead{font-size:19px;color:var(--soft)}
+.who{display:inline-block;font:700 14px "Courier Prime",monospace;padding:4px 12px;border-radius:999px;background:var(--pink);color:#fff;margin-bottom:.6em}
+.who.me{background:var(--ink);color:var(--bg)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:1.4em 0 0}
+.toc a{font:700 14px "Courier Prime",monospace;text-decoration:none;color:var(--ink);background:var(--card);padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.card{background:var(--card);border-radius:16px;padding:20px 22px;margin:14px 0}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps>li{counter-increment:s;position:relative;padding:16px 0 16px 58px;border-top:1px solid var(--line)}
+ol.steps>li:first-child{border-top:0}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:14px;width:40px;height:40px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font:700 17px "Courier Prime",monospace}
+label.tick{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+label.tick input{width:22px;height:22px;margin-top:4px;accent-color:var(--pink);flex:none}
+.click{font:700 15px "Courier Prime",monospace;background:light-dark(#efe0cd,#2d2722);padding:1px 7px;border-radius:6px;white-space:nowrap}
+.copybox{position:relative;margin:10px 0}
+.copybox pre{background:var(--code);color:#f3e9de;border-radius:12px;padding:16px 16px 16px;margin:0;font:14px/1.55 "Courier Prime",monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto}
+.copybox button{position:absolute;top:8px;right:8px;font:700 14px "Courier Prime",monospace;background:var(--pink);color:#fff;border:0;border-radius:999px;padding:0 16px;min-height:40px;cursor:pointer}
+.copybox button:focus-visible,.toc a:focus-visible{outline:3px solid #f2b24a;outline-offset:2px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+.sw{border-radius:12px;overflow:hidden;background:var(--card);font:14px "Courier Prime",monospace}
+.sw i{display:block;height:54px}
+.sw span{display:block;padding:8px 10px}
+.honest{border-left:4px solid var(--pink);padding:4px 0 4px 16px;color:var(--soft)}
+footer{color:var(--soft);font-size:15px;margin-top:3em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="who">For Morgan</span>
+  <h1>Your new website: notes, then Squarespace</h1>
+  <p class="lead">Two parts. First, look at the new design and send your notes. Then, once it's how you want it, follow the steps to put the look onto your own Squarespace site. You keep editing it yourself, just like now.</p>
+  <nav class="toc" aria-label="Sections">
+    <a href="#notes">Part 1: Give notes (10 min)</a>
+    <a href="#squarespace">Part 2: Squarespace (about 1 hour)</a>
+    <a href="#stuck">If you get stuck</a>
+  </nav>
+
+  <h2 id="notes">Part 1: Give your notes</h2>
+  <ol class="steps">
+    <li><label class="tick"><input type="checkbox"><span>Open the preview link Ari sent you, on your laptop if you can, then on your phone too.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Click through every page in the top menu: <span class="click">Home</span> <span class="click">Gallery</span> <span class="click">About</span> <span class="click">Offerings</span> <span class="click">Contact</span>. On Gallery, click a photo to make it big and use the arrows.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Copy the form below into a text or email to Ari, fill it in, and send it. Write it however you'd say it. "The pink is too bright" is perfect.</span></label></li>
+  </ol>
+  <div class="copybox"><button data-copy>Copy</button><pre>MY WEBSITE NOTES
+
+Quick ones (yes / no / change it):
+1. The handwriting font for titles:
+2. The colours (sand, dark green, pink):
+3. My photo on the homepage:
+4. The "Welcome to Morgan" title:
+5. The gallery (dark background, click to make photos big):
+6. The menu across the top:
+
+Page: (Home / Gallery / About / Offerings / Contact)
+What I see:
+What I want instead:
+
+Page:
+What I see:
+What I want instead:
+
+Anything to add, remove, or reword:
+</pre></div>
+  <p>Ari passes your notes along and the preview gets updated. Go back and forth until you love it, then do Part 2.</p>
+
+  <h2 id="squarespace">Part 2: Put it on your Squarespace</h2>
+  <p>You're not rebuilding your site from scratch. Your photos and words are already there. You're changing the colours, fonts and layout so it looks like the preview.</p>
+
+  <h3>Before you start</h3>
+  <ol class="steps">
+    <li><label class="tick"><input type="checkbox"><span>Log in at squarespace.com and open your website.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span><b>Make a safe copy of your homepage.</b> In the left menu click <span class="click">Pages</span>, hover over your homepage, click the <span class="click">⋯</span> (or the gear), and choose <span class="click">Duplicate</span>. Drag the copy down into the <span class="click">Not Linked</span> area. You'll build the new homepage on the copy, and visitors keep seeing your current one until you swap them in step 15.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Keep the preview link open in another tab so you can compare.</span></label></li>
+  </ol>
+
+  <h3>Colours</h3>
+  <ol class="steps" start="4" style="counter-reset:s 3">
+    <li><label class="tick"><input type="checkbox"><span>Open any page in the editor, click the <span class="click">paintbrush</span> icon (<span class="click">Site Styles</span>) in the top right, then <span class="click">Colors</span>, then <span class="click">Edit palette</span> (or click the palette).</span></label>
+      <p style="margin-top:.6em">Type these codes in, one per colour, going from lightest to darkest:</p>
+      <div class="swatches">
+        <div class="sw"><i style="background:#f8efe4"></i><span>Lightest<br>#F8EFE4</span></div>
+        <div class="sw"><i style="background:#f1e1cf"></i><span>Light<br>#F1E1CF</span></div>
+        <div class="sw"><i style="background:#c8406e"></i><span>Accent<br>#C8406E</span></div>
+        <div class="sw"><i style="background:#20333a"></i><span>Dark<br>#20333A</span></div>
+        <div class="sw"><i style="background:#13211f"></i><span>Darkest<br>#13211F</span></div>
+      </div>
+      <div class="copybox"><button data-copy>Copy</button><pre>F8EFE4
+F1E1CF
+C8406E
+20333A
+13211F</pre></div>
+    </li>
+    <li><label class="tick"><input type="checkbox"><span>Click <span class="click">Save</span>.</span></label></li>
+  </ol>
+
+  <h3>Fonts, and removing the thin lines</h3>
+  <ol class="steps" start="6" style="counter-reset:s 5">
+    <li><label class="tick"><input type="checkbox"><span>In the left menu, click <span class="click">Website</span>, scroll to the bottom, and open <span class="click">Website Tools</span> (on some accounts it's <span class="click">Custom Code</span>). Then click <span class="click">Custom CSS</span>. If you can't find it, search "Custom CSS" in Squarespace's help.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Click <span class="click">Copy</span> on the box below, paste it into the Custom CSS box (below anything that's already there), and click <span class="click">Save</span>. This adds the handwriting titles, the book-style paragraphs, the typewriter menu and buttons, and hides the thin divider lines.</span></label>
+      <div class="copybox"><button data-copy>Copy</button><pre>@import url('https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;family=Courier+Prime:wght@400;700&amp;display=swap');
+
+/* Handwritten titles and site name */
+h1, h2, h3, h4,
+.header-title-text,
+.header-title-text a {
+  font-family: 'Nothing You Could Do', cursive !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.01em !important;
+  line-height: 1.25 !important;
+  text-transform: none !important;
+}
+
+/* Soft book-style paragraphs */
+p, li, blockquote {
+  font-family: 'Lora', Georgia, serif !important;
+}
+
+/* Typewriter menu and buttons */
+.header-nav-item a,
+.header-menu-nav-item a,
+.sqs-block-button-element,
+.sqs-button-element--primary,
+.sqs-button-element--secondary,
+.sqs-button-element--tertiary {
+  font-family: 'Courier Prime', 'Courier New', monospace !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+/* No more thin white lines */
+.sqs-block-horizontalrule,
+hr {
+  display: none !important;
+}
+
+/* Slightly rounded gallery photos */
+.gallery-masonry-item img,
+.gallery-grid-item img {
+  border-radius: 4px;
+}</pre></div>
+    </li>
+    <li><label class="tick"><input type="checkbox"><span>Go through each page. If you still see a line between sections, click it. If it's a <span class="click">Line</span> block, delete it. If it's the edge of a section, click <span class="click">Edit Section</span> and turn off any <span class="click">Divider</span>.</span></label></li>
+  </ol>
+
+  <h3>Menu at the top</h3>
+  <ol class="steps" start="9" style="counter-reset:s 8">
+    <li><label class="tick"><input type="checkbox"><span>Hover over the top of your site and click <span class="click">Edit Site Header</span>, then <span class="click">Layout</span>. Pick the layout with your name on the left and the menu on the right. On a laptop, all the menu links then show at once.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>In <span class="click">Pages</span>, make sure the <span class="click">Main Navigation</span> list reads, in order: Gallery, About, Offerings, Contact. Drag them to reorder if needed.</span></label>
+      <p class="honest" style="margin-top:.6em">Heads up: on phones, Squarespace always shows the three-line menu button. You can't turn that off in its settings. Laptops and iPads show the full menu.</p></li>
+  </ol>
+
+  <h3>The new homepage (on your safe copy)</h3>
+  <ol class="steps" start="11" style="counter-reset:s 10">
+    <li><label class="tick"><input type="checkbox"><span><b>Welcome section.</b> Open the copy of your homepage and click <span class="click">Edit</span>. Click <span class="click">Add Section</span> at the top and choose an <span class="click">Images</span> / <span class="click">About</span> layout with one photo next to text. Use the photo of you smiling on the beach with the book (file <span class="click">000069640022.jpg</span>, already on your current homepage). Replace the text with:</span></label>
+      <div class="copybox"><button data-copy>Copy</button><pre>Hey, hi, hello
+
+Welcome to Morgan
+
+I believe one of the bravest acts of courage is to share aliveness and purpose with others. Through this overflow of alignment, I honor and serve the collective; this includes pivotal growth intersections, inconveniences turned into divine invitations, joyful beauty painted in the mundane, and the gift of receiving unconditional love that is constant, pure, and powerful.
+
+Let your heart be open to expansion. Be a vessel of light and love.
+
+xx, M</pre></div>
+      <p>Make "Welcome to Morgan" a <b>Heading 1</b>. Add two buttons: <span class="click">See the film gallery</span> linking to <span class="click">/gallery</span>, and <span class="click">About Morgan</span> linking to <span class="click">/about</span>.</p></li>
+    <li><label class="tick"><input type="checkbox"><span><b>Breathe section.</b> Add a plain text section below it. Click <span class="click">Edit Section</span> → <span class="click">Colors</span> and pick the theme with the slightly darker sand background. Centre this text:</span></label>
+      <div class="copybox"><button data-copy>Copy</button><pre>A place to be and breathe
+
+It is already in you.</pre></div>
+      <p>Make both lines <b>Heading 2</b>. Add a button <span class="click">Living in Coherence: 1:1 sessions</span> linking to <span class="click">/offerings</span>.</p></li>
+    <li><label class="tick"><input type="checkbox"><span><b>Photo peek section.</b> Add a <span class="click">Gallery</span> section, choose <span class="click">Grid</span>, and add 6 favourite film photos. Under <span class="click">Edit Section</span> → <span class="click">Colors</span>, pick the darkest theme. Add a title and a <span class="click">View all photos</span> button linking to <span class="click">/gallery</span>:</span></label>
+      <div class="copybox"><button data-copy>Copy</button><pre>To capture life
+
+Witnessing light and love in everything I do. Shot on 35mm film.</pre></div></li>
+    <li><label class="tick"><input type="checkbox"><span><b>Pink closing section.</b> Add one more text section. Under <span class="click">Edit Section</span> → <span class="click">Colors</span>, pick the pink (accent) theme. Centre:</span></label>
+      <div class="copybox"><button data-copy>Copy</button><pre>Do what makes your soul shine
+
+Love what you love. Do what you love.</pre></div></li>
+    <li><label class="tick"><input type="checkbox"><span><b>Swap it in.</b> Check the new homepage on your phone using the phone icon in the top right of the editor. When you're happy, go to <span class="click">Pages</span>, hover over the new homepage, click <span class="click">⋯</span>, and choose <span class="click">Set as Homepage</span>. Keep the old one in Not Linked for a while, just in case.</span></label></li>
+  </ol>
+
+  <h3>The gallery page</h3>
+  <ol class="steps" start="16" style="counter-reset:s 15">
+    <li><label class="tick"><input type="checkbox"><span>Open your <span class="click">Gallery</span> page and click <span class="click">Edit</span>. Hover over the photos and click <span class="click">Edit Section</span> → <span class="click">Design</span>.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Set these: Layout <span class="click">Masonry</span> (keeps tall and wide photos their real shape) · Images per row <span class="click">4</span> · Spacing small (about <span class="click">10</span>) · <span class="click">Lightbox</span> turned <b>on</b> (this makes photos open big when clicked).</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Under <span class="click">Colors</span>, pick the darkest theme so the photos glow against the dark background. Click <span class="click">Save</span>.</span></label></li>
+    <li><label class="tick"><input type="checkbox"><span>Change the title text above the gallery to:</span></label>
+      <div class="copybox"><button data-copy>Copy</button><pre>To capture life
+
+Witnessing light and love in everything I do. Tap any photo to see it bigger.</pre></div></li>
+  </ol>
+
+  <h3>Last check</h3>
+  <ol class="steps" start="20" style="counter-reset:s 19">
+    <li><label class="tick"><input type="checkbox"><span>Visit morgannewmiller.com on your phone and laptop. Click every menu link and a few photos.</span></label></li>
+  </ol>
+
+  <h2 id="stuck">If you get stuck</h2>
+  <div class="card">
+    <p><b>A button or menu name is different on your screen?</b> Squarespace renames things now and then. Look for the closest match, or search the step name in Squarespace's help.</p>
+    <p><b>The fonts look wrong after pasting the code?</b> Go back to Custom CSS, delete what you pasted, and click Save. Your site goes back to exactly how it was.</p>
+    <p><b>Anything else:</b> take a screenshot and send it to Ari with the step number.</p>
+  </div>
+  <footer>All words and photographs on the site belong to Morgan Newmiller.</footer>
+</div>
+<script>
+{
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const t = b.parentElement.querySelector('pre').textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = 'Copied!'; }
+    catch { const r = document.createRange(); r.selectNodeContents(b.parentElement.querySelector('pre')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected: press Ctrl/⌘ C'; }
+    setTimeout(() => b.textContent = 'Copy', 2500);
+  }));
+  try {
+    const key = 'morgan-guide-ticks', saved = JSON.parse(localStorage.getItem(key) || '[]');
+    const boxes = [...document.querySelectorAll('label.tick input')];
+    boxes.forEach((c, i) => { c.checked = !!saved[i]; c.addEventListener('change', () => localStorage.setItem(key, JSON.stringify(boxes.map(x => x.checked)))); });
+  } catch {}
+}
+</script>
+</body>
+</html>

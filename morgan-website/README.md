@@ -7,3 +7,6 @@ Open `index.html` in a browser. Pages: Home, Gallery, About, Offerings, Contact 
 - To add a gallery photo: save it as the next number (e.g. `g58.jpg`) in BOTH folders, then change `const N = 57;` in `index.html` to the new total.
 
 All text and photographs belong to Morgan Newmiller (taken from morgannewmiller.com).
+
+## For Morgan
+`squarespace-guide.html`: step-by-step instructions for giving notes and for applying this design to her Squarespace site.
