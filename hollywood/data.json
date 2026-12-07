@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:40:16.930889+00:00",
+ "updated": "2026-12-07T02:39:11.566264+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 22,
+ "search_cursor": 24,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -355,6 +355,7 @@
   "759d86b1a1353798",
   "7fdbd765b5ad52f7",
   "7fdc1920f94c1810",
+  "a6d89c20899cfe69",
   "b006f9bb33131433",
   "b67f73a10caf85c0",
   "b6b3050f832eb4df",
@@ -366,6 +367,36 @@
   "ef38885fe444bb90"
  ],
  "items": [
+  {
+   "id": "a6d89c20899cfe69",
+   "title": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him”",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT21sb1JsSGNkNTFkbVFfZ3ZqR0VWT2hLQjV5OEFJaldPd0UyNzMzdUw1SzhpQW9mTTBqbHF4NWRuQTNmMGlXRzZ1VGQ1ZlE5NEVPejVoZkN5QVVRUDNVbnpBb1NqWHJLX3N2OVNTZzdUd05QVzhCbWZxQWF0TmJnUEpXUVBLbUdSc29xQjRmbzdsLVMwQ0Z5YzFJS2dZOXRseUE5dXk4ZmNGVmJ4SGhSdkN1N2tQRzFX?oc=5",
+   "summary": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him” The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-07T02:00:01+00:00",
+   "found": "2026-12-07T02:39:11.566264+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
+  },
+  {
+   "id": "479cf440d6be7e43",
+   "title": "LAFCA Award Winners: ‘Possible Love’ Named Best Picture of the Year",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/",
+   "summary": "'You Can See Everything' was the runner-up for the top prize and also won best documentary/nonfiction.",
+   "source": "THR",
+   "author": "Carly Thomas",
+   "published": "2026-12-06T23:51:00+00:00",
+   "found": "2026-12-07T02:39:11.566264+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "e018bb3108087e86",
    "title": "Drake Fortnite Concert Sets Global Digital Concert Record With 19 Million Players",
