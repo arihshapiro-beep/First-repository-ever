@@ -1,4 +1,4 @@
-# Morgan Newmiller — website redesign
+# 🌅 Morgan Newmiller — website redesign
 
 Open `index.html` in a browser. Pages: Home, Gallery, About, Offerings, Contact (menu always visible at the top).
 

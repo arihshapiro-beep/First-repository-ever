@@ -1,12 +1,13 @@
 # My apps
 
-Three separate phone apps live in this one repository. Each has its own folder and its own link:
+Three separate phone apps, plus a website for my friend Morgan, live in this one repository. Each has its own folder and its own link:
 
 | App | Open it | Folder |
 |---|---|---|
 | 🧾 Check Splitter | https://arihshapiro-beep.github.io/First-repository-ever/ | files in the top level |
 | 🥗 Calorie Counter | https://arihshapiro-beep.github.io/First-repository-ever/calorie-counter/ | `calorie-counter/` |
 | 🎬 Trades Tracker | https://arihshapiro-beep.github.io/First-repository-ever/hollywood/ | `hollywood/` (+ `scripts/`, `.github/workflows/`) |
+| 🌅 Morgan's website (for Morgan Newmiller) | https://arihshapiro-beep.github.io/First-repository-ever/morgan-website/ (live once merged into main) | `morgan-website/`, totally separate from the apps above |
 
 The Trades Tracker's list of people is the **PEOPLE_LIST** secret under Settings → Secrets and variables → Actions.
 Secrets belong to the whole repository, not to one app, so it's in the right place even though the repo is named for the Check Splitter.
