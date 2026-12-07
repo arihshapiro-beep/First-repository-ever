@@ -23,14 +23,14 @@ Built as a single-page web app — no accounts, no server. Everything runs in yo
 
 ## What it does
 
-1. **Scan the receipt** — take/upload a photo. On-device OCR (Tesseract.js) reads the text and auto-fills the line items.
+1. **Scan the receipt** — take/upload a photo (or several). With your Anthropic API key saved under "Read receipts with Claude", Claude reads items, names, food vs. alcohol, comps, tax, fees and included tip, and checks they add up to the printed total. Without a key, on-device OCR (Tesseract.js) reads the text instead.
 2. **Items & categories** — review the auto-filled list, fix anything, and tag each item **Food / Alcohol / Other**. Tax is applied per category.
 3. **People** — add everyone splitting the check.
 4. **Assign** — tap who ordered each item. Shared items split evenly among everyone tapped.
 5. **Tax, tip & fees**
-   - Per-category tax rates with presets (Evanston, IL is the default).
+   - Tax as a **percent** (per-category rates with presets; Evanston, IL is the default) or the **exact $** printed on the receipt.
    - Tip as a %, computed on the **pre-tax subtotal** or the **taxed total** — your choice.
-   - Credit-card / service fee as a **percent** or **flat dollar** amount.
+   - Credit-card / service fee as a **percent** or **flat dollar** amount, charged either **before tax** (like a restaurant's "Employee Health 3%" — added to the items and taxed) or **after tax & tip**.
 6. **Per-person breakdown** — each person's items, tax, tip, and fee share, plus the grand total. One tap to copy a text summary.
 
 ## Tax by location — you don't look rates up, the app does

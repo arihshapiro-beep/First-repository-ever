@@ -164,7 +164,13 @@
   <section class="card">
     <h2><span class="step">1</span> Scan the receipt</h2>
     <label>Take a photo or choose one from your library</label>
-    <input type="file" id="fileInput" accept="image/*" />
+    <input type="file" id="fileInput" accept="image/*" multiple />
+    <details id="aiWrap" class="raw-wrap">
+      <summary id="aiSummary">✨ Read receipts with Claude (much more accurate)</summary>
+      <label for="passcodeInput" style="margin-top:8px">Passcode</label>
+      <input type="password" id="passcodeInput" autocomplete="off" placeholder="Ask Ari for it" />
+      <p class="hint">With the passcode, Claude reads the photo: every item, real names, food vs. drink, comps, tax and fees, and checks it all adds up. You only type it once on this phone. Without it, the free (less accurate) reader is used. You can pick several photos if the receipt is long.</p>
+    </details>
     <div class="progress" id="progress"><div id="progressBar"></div></div>
     <div class="ocr-status" id="ocrStatus"></div>
     <img id="preview" class="preview" alt="receipt preview" />
@@ -207,6 +213,17 @@
   <section class="card">
     <h2><span class="step">5</span> Tax, tip &amp; fees</h2>
 
+    <label>Tax</label>
+    <div class="row">
+      <div class="toggle-group" style="flex:1.3">
+        <button data-taxmode="percent" class="on">Percent %</button>
+        <button data-taxmode="flat">Exact $</button>
+      </div>
+      <input type="number" id="taxExact" step="0.01" inputmode="decimal" placeholder="Tax $ from receipt" />
+    </div>
+    <p class="hint" id="taxExactHint">Type the tax dollars printed on the receipt. The app matches it to the penny and splits it by who ordered what.</p>
+
+    <div id="taxPercentBox" style="margin-top:12px">
     <label>Where are you? (city, ZIP, or state — we fill in the tax)</label>
     <div class="row">
       <input type="text" id="locationInput" list="citySuggest" placeholder="e.g. Evanston, IL or 60201" autocomplete="off" />
@@ -230,11 +247,6 @@
       </div>
     </div>
     <p class="hint">Type a location above and we auto-fill the rates. Exact for cities with known rules (e.g. Evanston's higher alcohol tax); a typical statewide estimate elsewhere. Always editable — verify before you rely on it.</p>
-
-    <div style="margin-top:14px">
-      <label>Exact tax from receipt (optional)</label>
-      <input type="number" id="taxExact" step="0.01" inputmode="decimal" placeholder="e.g. 10.35 — leave blank to estimate" />
-      <p class="hint">Receipt prints a tax total? Enter it here and the app matches it to the penny, still splitting it by who ordered what. Leave blank to estimate from the rates above.</p>
     </div>
 
     <div style="margin-top:16px">
@@ -264,7 +276,13 @@
         </div>
         <input type="number" id="feeValue" step="0.01" inputmode="decimal" value="0" />
       </div>
-      <p class="hint">Applied to the grand total (items + tax + tip), then split proportionally.</p>
+      <div class="row" style="margin-top:8px">
+        <div class="toggle-group">
+          <button data-feebase="subtotal">Before tax (like restaurants)</button>
+          <button data-feebase="total" class="on">After tax &amp; tip</button>
+        </div>
+      </div>
+      <p class="hint" id="feeHint">Applied to the grand total (items + tax + tip), then split proportionally.</p>
     </div>
   </section>
 

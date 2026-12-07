@@ -6,10 +6,11 @@ const state = {
   people: [],       // {id, name}
   assignments: {},  // itemId -> [personId, ...]
   tax: { food: 10.25, alcohol: 16.25, other: 10.25 },
-  taxOverride: null,                      // exact tax $ from receipt; null = estimate from rates
+  taxOverride: null,                      // exact tax $ from receipt (used when taxMode is 'flat')
+  taxMode: 'percent',                     // 'percent' = estimate from rates | 'flat' = exact $ from receipt
   location: '',
   tip: { mode: 'percent', percent: 20, base: 'subtotal', flat: 0 }, // mode: 'percent' | 'flat'
-  fee: { mode: 'percent', value: 0 },     // mode: 'percent' | 'flat'
+  fee: { mode: 'percent', value: 0, base: 'total' }, // mode: 'percent' | 'flat'; base: 'total' (after tax+tip) | 'subtotal' (before tax, taxed like an item)
 };
 
 const CATS = ['food', 'alcohol', 'other'];
@@ -32,8 +33,9 @@ function load() {
       items: d.items || [], people: d.people || [], assignments: d.assignments || {},
       tax: d.tax || state.tax, location: d.location || '',
       taxOverride: (d.taxOverride != null ? d.taxOverride : null),
+      taxMode: d.taxMode || (d.taxOverride != null ? 'flat' : 'percent'),
       tip: Object.assign({ mode: 'percent', percent: 20, base: 'subtotal', flat: 0 }, d.tip || {}),
-      fee: d.fee || state.fee,
+      fee: Object.assign({ mode: 'percent', value: 0, base: 'total' }, d.fee || {}),
     });
     idSeq = d.idSeq || 1;
   } catch (e) {}
@@ -44,9 +46,17 @@ const ALCOHOL_WORDS = ['beer','ipa','lager','ale','pilsner','stout','wine','vino
   'cocktail','margarita','martini','mojito','vodka','whiskey','whisky','bourbon','tequila','rum','gin','sake',
   'cider','champagne','prosecco','sangria','negroni','manhattan','spritz','shot','draft','pint','pinot','cab',
   'merlot','chardonnay','malbec','seltzer','mule','daiquiri','old fashioned','bloody mary','mimosa','brandy','cognac'];
+ALCOHOL_WORDS.push('lager','pale ale','sour','tonic','highball','paloma','aperol','campari','mezcal','rye','scotch',
+  'amaro','vermouth','riesling','sauvignon','cabernet','rioja','chianti','zinfandel','syrah','grenache','sancerre',
+  'cava','lambrusco','bellini','sidecar','gimlet','julep','sazerac','toddy','spritzer','michelada','soju','baijiu',
+  'glass of','btl','bottle','carafe','flight','beers','wines','cocktails','shots','pints','drafts');
+// Whole-word match, so "fried" isn't wine ("red"), "kale" isn't beer ("ale"), "ginger" isn't gin.
+const ALCOHOL_RE = new RegExp('\\b(' + ALCOHOL_WORDS
+  .map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')\\b', 'i');
 function guessCategory(name) {
   const n = (name || '').toLowerCase();
-  if (ALCOHOL_WORDS.some(w => n.includes(w))) return 'alcohol';
+  if (/\b(non[- ]?alc|n\/a|mocktail|virgin|zero[- ]proof|ginger ale|ginger beer|root beer)\b/.test(n)) return 'food';
+  if (ALCOHOL_RE.test(n)) return 'alcohol';
   return 'food';
 }
 
@@ -145,12 +155,130 @@ const rawWrap = document.getElementById('rawWrap');
 const rawText = document.getElementById('rawText');
 const reparseBtn = document.getElementById('reparseBtn');
 
+// ---------- Reading receipts with Claude (through the Check Splitter reader server) ----------
+// The server holds the Anthropic key; people just type the passcode once.
+const READER_URL = 'https://checksplitter-api.arihshapiro.workers.dev';
+const PASSCODE_STORAGE = 'checkSplitter.passcode';
+const passcodeInput = document.getElementById('passcodeInput');
+const aiSummary = document.getElementById('aiSummary');
+function getPasscode() { try { return (localStorage.getItem(PASSCODE_STORAGE) || '').trim(); } catch (e) { return ''; } }
+function syncAiSummary() {
+  if (aiSummary) aiSummary.textContent = getPasscode()
+    ? '✨ Reading receipts with Claude — passcode saved'
+    : '✨ Read receipts with Claude (much more accurate)';
+}
+if (passcodeInput) {
+  passcodeInput.value = getPasscode();
+  passcodeInput.addEventListener('input', () => {
+    try { localStorage.setItem(PASSCODE_STORAGE, passcodeInput.value.trim()); } catch (e) {}
+    syncAiSummary();
+  });
+}
+syncAiSummary();
+
+// Shrink a photo to a JPEG Claude reads well (long side at most 1568px) and return base64.
+function photoToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const scale = Math.min(1, 1568 / Math.max(img.width, img.height));
+      const w = Math.round(img.width * scale), h = Math.round(img.height * scale);
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+      URL.revokeObjectURL(img.src);
+      resolve(canvas.toDataURL('image/jpeg', 0.9).split(',')[1]);
+    };
+    img.onerror = () => { URL.revokeObjectURL(img.src); reject(new Error('could not open that photo')); };
+    img.src = URL.createObjectURL(file);
+  });
+}
+
+const READER_ERRORS = {
+  wrong_passcode: 'That passcode didn\'t work. Check it under “Read receipts with Claude”.',
+  busy: 'Claude is busy right now. Try again in a minute.',
+  declined: 'Claude declined to read this photo.',
+  too_long: 'The receipt was too long to read in one go. Try fewer photos.',
+  bad_images: 'Use 1–5 photos.',
+  server_key_invalid: 'The reader isn\'t set up right yet. Tell Ari.',
+  not_set_up: 'The reader isn\'t set up right yet. Tell Ari.',
+};
+
+async function readReceiptWithClaude(files, passcode) {
+  const images = [];
+  for (const f of files.slice(0, 5)) images.push(await photoToBase64(f));
+  let res;
+  try {
+    res = await fetch(READER_URL + '/read', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ passcode, images }),
+    });
+  } catch (e) {
+    throw new Error('Couldn\'t reach the reader. Check your internet connection.');
+  }
+  let data = {};
+  try { data = await res.json(); } catch (e) {}
+  if (!res.ok) throw new Error(READER_ERRORS[data.error] || ('Claude couldn\'t read it (' + (data.error || res.status) + '). Add items by hand.'));
+  return data.receipt;
+}
+
+function applyClaudeReceipt(r) {
+  const items = (r.items || []).filter(it => it.name && it.price).map(it => ({
+    id: uid(),
+    name: (it.quantity > 1 ? it.quantity + ' ' : '') + it.name,
+    price: Math.round(it.price * 100) / 100,
+    category: CATS.includes(it.category) ? it.category : 'food',
+  }));
+  for (const d of (r.check_discounts || [])) {
+    if (d.amount) items.push({ id: uid(), name: d.name || 'Discount', price: -Math.abs(d.amount), category: 'food' });
+  }
+  state.items = state.items.concat(items);
+  if (r.tax > 0) { state.taxMode = 'flat'; state.taxOverride = r.tax; }
+  const feeTotal = (r.fees || []).reduce((s, f) => s + (f.amount || 0), 0);
+  if (feeTotal > 0) state.fee = { mode: 'flat', value: Math.round(feeTotal * 100) / 100, base: 'subtotal' };
+  if (r.gratuity > 0) state.tip = Object.assign({}, state.tip, { mode: 'flat', flat: r.gratuity });
+  syncTipFeeInputs();
+  renderAll(); save();
+
+  const ours = items.reduce((s, it) => s + it.price, 0) + (r.tax || 0) + feeTotal + (r.gratuity || 0);
+  let msg = '✅ Claude found ' + items.length + ' item' + (items.length === 1 ? '' : 's');
+  if (r.tax > 0) msg += ', the tax';
+  if (feeTotal > 0) msg += ', fees';
+  if (r.gratuity > 0) msg += ', the included tip';
+  msg += '. Check them in Step 2.';
+  if (r.total > 0) {
+    msg += Math.abs(ours - r.total) < 0.05
+      ? ' Adds up to the receipt\'s $' + r.total.toFixed(2) + ' ✔︎'
+      : ' ⚠️ These add up to $' + ours.toFixed(2) + ' but the receipt says $' + r.total.toFixed(2) + ' — something was misread.';
+  }
+  return msg;
+}
+
 fileInput.addEventListener('change', async (e) => {
-  const file = e.target.files && e.target.files[0];
+  const files = [...(e.target.files || [])];
+  const file = files[0];
   if (!file) return;
 
   preview.src = URL.createObjectURL(file);
   preview.style.display = 'block';
+
+  const passcode = getPasscode();
+  if (passcode) {
+    progress.style.display = 'block';
+    progressBar.style.width = '40%';
+    ocrStatus.textContent = 'Claude is reading ' + (files.length > 1 ? 'your ' + files.length + ' photos' : 'the receipt') + '…';
+    try {
+      const r = await readReceiptWithClaude(files, passcode);
+      ocrStatus.textContent = applyClaudeReceipt(r);
+    } catch (err) {
+      ocrStatus.textContent = '⚠️ ' + ((err && err.message) || 'Claude couldn\'t read it. Add items by hand.');
+    } finally {
+      progress.style.display = 'none';
+      fileInput.value = '';
+    }
+    return;
+  }
 
   if (typeof Tesseract === 'undefined') {
     ocrStatus.textContent = '⚠️ Text reader failed to load (need internet). Add items by hand below.';
@@ -421,7 +549,16 @@ bindTax(taxFood, 'food');
 bindTax(taxAlcohol, 'alcohol');
 bindTax(taxOther, 'other');
 
-// Exact tax from receipt (blank = estimate from rates)
+// Tax mode: percent (rates) or exact $ from the receipt
+document.querySelectorAll('[data-taxmode]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    state.taxMode = btn.dataset.taxmode;
+    syncTipFeeInputs();
+    renderSummary(); save();
+  });
+});
+
+// Exact tax from receipt
 taxExact.addEventListener('input', () => {
   const v = taxExact.value.trim();
   state.taxOverride = v === '' ? null : (parseFloat(v) || 0);
@@ -459,6 +596,14 @@ document.querySelectorAll('[data-feemode]').forEach(btn => {
     renderSummary(); save();
   });
 });
+document.querySelectorAll('[data-feebase]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    state.fee.base = btn.dataset.feebase;
+    syncTipFeeInputs();
+    renderSummary(); save();
+  });
+});
+
 feeValue.addEventListener('input', () => {
   state.fee.value = parseFloat(feeValue.value) || 0;
   renderSummary(); save();
@@ -468,9 +613,21 @@ function syncTipFeeInputs() {
   tipValue.value = state.tip.mode === 'flat' ? state.tip.flat : state.tip.percent;
   feeValue.value = state.fee.value;
   taxExact.value = state.taxOverride != null ? state.taxOverride : '';
+  const exactTax = state.taxMode === 'flat';
+  document.querySelectorAll('[data-taxmode]').forEach(b => b.classList.toggle('on', b.dataset.taxmode === state.taxMode));
+  taxExact.style.display = exactTax ? '' : 'none';
+  const taxExactHint = document.getElementById('taxExactHint');
+  if (taxExactHint) taxExactHint.style.display = exactTax ? '' : 'none';
+  const taxPercentBox = document.getElementById('taxPercentBox');
+  if (taxPercentBox) taxPercentBox.style.display = exactTax ? 'none' : '';
   document.querySelectorAll('[data-tipmode]').forEach(b => b.classList.toggle('on', b.dataset.tipmode === state.tip.mode));
   document.querySelectorAll('[data-tipbase]').forEach(b => b.classList.toggle('on', b.dataset.tipbase === state.tip.base));
   document.querySelectorAll('[data-feemode]').forEach(b => b.classList.toggle('on', b.dataset.feemode === state.fee.mode));
+  document.querySelectorAll('[data-feebase]').forEach(b => b.classList.toggle('on', b.dataset.feebase === (state.fee.base || 'total')));
+  const feeHint = document.getElementById('feeHint');
+  if (feeHint) feeHint.textContent = state.fee.base === 'subtotal'
+    ? 'Added to the items before tax, the way restaurants do it (e.g. "Employee Health 3%"). It gets taxed, and each person pays it in proportion to their items.'
+    : 'Applied to the grand total (items + tax + tip), then split proportionally.';
   // The base toggle only matters for a percentage tip
   if (tipBaseRow) tipBaseRow.style.display = state.tip.mode === 'flat' ? 'none' : '';
 }
@@ -498,16 +655,27 @@ function compute() {
     }
   }
 
-  // Exact-tax override: rescale the estimated per-person tax to hit the receipt total exactly,
-  // keeping each person's share weighted by what they ordered (alcohol taxed higher, etc.).
-  if (state.taxOverride != null && state.taxOverride >= 0) {
-    if (totalTax > 0) {
-      const f = state.taxOverride / totalTax;
-      for (const p of state.people) per[p.id].tax *= f;
-    } else {
-      const subAll = state.people.reduce((s, p) => s + per[p.id].sub, 0);
-      for (const p of state.people) per[p.id].tax = subAll > 0 ? (per[p.id].sub / subAll) * state.taxOverride : 0;
+  // Before-tax fee (e.g. a restaurant's "Employee Health 3%"): charged on the items,
+  // split by each person's items, and taxed like an item at the "other" rate.
+  const feeBeforeTax = state.fee.base === 'subtotal';
+  let totalFee = 0;
+  if (feeBeforeTax) {
+    totalFee = state.fee.mode === 'percent' ? totalSub * ((state.fee.value || 0) / 100) : (state.fee.value || 0);
+    const feeRate = (state.tax.other || 0) / 100;
+    for (const p of state.people) {
+      const rec = per[p.id];
+      rec.fee = totalSub > 0 ? (rec.sub / totalSub) * totalFee : 0;
+      rec.tax += rec.fee * feeRate;
     }
+    totalTax += totalFee * feeRate;
+  }
+
+  // Exact tax $ from the receipt: split in proportion to what each person was taxed on
+  // (their items, plus their share of a before-tax fee).
+  if (state.taxMode === 'flat' && state.taxOverride != null && state.taxOverride >= 0) {
+    const taxedOn = (rec) => rec.sub + (feeBeforeTax ? rec.fee : 0);
+    const all = state.people.reduce((s, p) => s + taxedOn(per[p.id]), 0);
+    for (const p of state.people) per[p.id].tax = all > 0 ? (taxedOn(per[p.id]) / all) * state.taxOverride : 0;
     totalTax = state.taxOverride;
   }
 
@@ -521,16 +689,22 @@ function compute() {
     per[p.id].tip = totalTipBase > 0 ? (baseFor(per[p.id]) / totalTipBase) * totalTip : 0;
   }
 
-  // Fee — on grand total (sub+tax+tip), allocated proportionally to that pre-fee total
-  const preFeeTotalAll = totalSub + totalTax + totalTip;
-  let totalFee = 0;
-  if (state.fee.mode === 'percent') totalFee = preFeeTotalAll * ((state.fee.value || 0) / 100);
-  else totalFee = state.fee.value || 0;
+  if (feeBeforeTax) {
+    for (const p of state.people) {
+      const rec = per[p.id];
+      rec.total = rec.sub + rec.fee + rec.tax + rec.tip;
+    }
+  } else {
+    // Fee — on grand total (sub+tax+tip), allocated proportionally to that pre-fee total
+    const preFeeTotalAll = totalSub + totalTax + totalTip;
+    if (state.fee.mode === 'percent') totalFee = preFeeTotalAll * ((state.fee.value || 0) / 100);
+    else totalFee = state.fee.value || 0;
 
-  for (const p of state.people) {
-    const preFee = per[p.id].sub + per[p.id].tax + per[p.id].tip;
-    per[p.id].fee = preFeeTotalAll > 0 ? (preFee / preFeeTotalAll) * totalFee : 0;
-    per[p.id].total = preFee + per[p.id].fee;
+    for (const p of state.people) {
+      const preFee = per[p.id].sub + per[p.id].tax + per[p.id].tip;
+      per[p.id].fee = preFeeTotalAll > 0 ? (preFee / preFeeTotalAll) * totalFee : 0;
+      per[p.id].total = preFee + per[p.id].fee;
+    }
   }
 
   return { per, totalSub, totalTax, totalTip, totalFee,
@@ -609,9 +783,10 @@ function clearAll() {
   // Reset tax / tip / fee back to defaults
   state.tax = { food: 10.25, alcohol: 16.25, other: 10.25 };
   state.taxOverride = null;
+  state.taxMode = 'percent';
   state.location = '';
   state.tip = { mode: 'percent', percent: 20, base: 'subtotal', flat: 0 };
-  state.fee = { mode: 'percent', value: 0 };
+  state.fee = { mode: 'percent', value: 0, base: 'total' };
   // Forget the saved copy
   localStorage.removeItem(STORAGE_KEY);
   // Reset all the on-screen controls

@@ -1,0 +1,11 @@
+{
+  // Check Splitter receipt reader. Secrets ANTHROPIC_API_KEY and PASSCODE are set with
+  // `npx wrangler secret put <NAME>` and never stored in this repo.
+  "name": "checksplitter-api",
+  // Ari's personal Cloudflare account — deploys can never go to the course or tutoring account
+  "account_id": "a4000cbd11bc60df4bb9ee8dff1d4862",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true }
+}
