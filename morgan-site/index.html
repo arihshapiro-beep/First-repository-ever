@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morgan Newmiller</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, warm, unhurried — a friend's photo album, not a template.
+   IDEA: a sunlit film contact sheet — prints laid edge to edge, no white rules.
+   PICTURE: Morgan's own 35mm frames; the gallery is a dark lightbox table.
+   COLOUR and TYPE: sun-warmed sand, deep sea ink, hibiscus pink accent; Gloock + Figtree, Caveat for her sign-off.
+   LAYOUT: full menu always visible on top; sections bleed into each other with colour, never lines. */
+:root{color-scheme:light dark;
+  --sand:light-dark(#f8efe4,#1a1714);--sand2:light-dark(#f1e1cf,#231e1a);
+  --ink:light-dark(#20333a,#f3e9de);--soft:light-dark(#4f5f63,#cbbfb2);
+  --pink:light-dark(#c8406e,#f07aa0);--sun:#f2b24a;--sea:#13211f;}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(40px,6.4vw,76px)}h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:62ch}
+.band{padding:clamp(40px,6vw,96px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+.sig{font-family:Caveat,cursive;font-size:30px;color:var(--pink);line-height:1.2}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--sand);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--pink)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--sand)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* ---- top menu: everything visible, no hamburger ---- */
+header{position:sticky;top:0;z-index:20;background:var(--sand);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:14px max(5vw,18px)}
+.logo{font-family:Gloock,serif;font-size:24px;text-decoration:none;white-space:nowrap}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{text-decoration:none;font-weight:500;font-size:16px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--sand2)}
+nav a[aria-current=page]{background:var(--ink);color:var(--sand)}
+@media(max-width:600px){header{justify-content:center;padding-bottom:8px}nav{justify-content:center}nav a{padding:8px 9px;font-size:14.5px}nav{gap:0;flex-wrap:nowrap}}
+
+.page{display:none}.page.on{display:block;animation:rise .5s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){.page.on{animation:none}html{scroll-behavior:auto}}
+
+/* ---- home ---- */
+.welcome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:center}
+.welcome .hi{font-size:18px;font-weight:600;color:var(--pink);margin-bottom:.4em}
+.portrait{position:relative}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 18px 18px;box-shadow:0 30px 60px -30px rgba(32,51,58,.55)}
+.portrait .tag{position:absolute;left:-14px;bottom:28px;background:var(--sun);color:#20333a;padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4em}
+.breathe{background:var(--sand2);text-align:center}
+.breathe p{margin-inline:auto}
+.breathe .big{font-family:Gloock,serif;font-size:clamp(30px,4vw,46px);line-height:1.15;margin:.2em auto .6em;max-width:20ch}
+.peek{background:var(--sea);color:#f3e9de}
+.peek-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.peek-head p{color:#cbbfb2;margin:0}
+.peek .btn{background:#f3e9de;color:var(--sea)}.peek .btn:hover{background:var(--sun)}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.strip button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .5s}
+.strip button:hover img{transform:scale(1.06)}
+@media(max-width:800px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.shine{text-align:center;background:var(--pink);color:#fff}
+.shine h2{color:#fff;margin:0 auto .3em;max-width:16ch}
+.shine p{margin:0 auto;color:#fff}
+
+/* ---- gallery: dark lightbox table, film frames edge to edge ---- */
+.gal{background:var(--sea);color:#f3e9de;min-height:80vh}
+.gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:30px}
+.gal-head p{color:#cbbfb2;margin:0}
+.grid{columns:4 260px;column-gap:10px}
+.grid button{display:block;width:100%;margin:0 0 10px;padding:0;border:0;background:#0c1514;cursor:zoom-in;border-radius:4px;overflow:hidden;break-inside:avoid;position:relative}
+.grid img{width:100%;height:auto;transition:transform .6s,filter .6s}
+.grid button:hover img{transform:scale(1.04);filter:brightness(1.08)}
+.grid button::after{content:attr(data-n);position:absolute;right:8px;bottom:6px;font-size:13px;color:#fff;opacity:0;transition:opacity .3s;text-shadow:0 1px 4px #000}
+.grid button:hover::after{opacity:.85}
+@media(max-width:600px){.grid{columns:2;column-gap:6px}.grid button{margin-bottom:6px}}
+
+/* ---- lightbox ---- */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,13,12,.96);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:min(92vw,1600px);max-height:86vh;object-fit:contain;border-radius:3px;box-shadow:0 20px 80px rgba(0,0,0,.6)}
+.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.22)}
+.lb .x{top:16px;right:16px}.lb .pv{left:16px;top:50%;translate:0 -50%}.lb .nx{right:16px;top:50%;translate:0 -50%}
+.lb .ct{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#cbbfb2;font-size:14px}
+@media(max-width:600px){.lb .pv,.lb .nx{top:auto;bottom:8px;translate:none}.lb .ct{bottom:24px}}
+
+/* ---- about ---- */
+.about-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.film{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:var(--sea);padding:8px;border-radius:8px}
+.film img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px}
+.about-body{background:var(--sand2)}
+.about-body .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.list{list-style:none;padding:0;margin:0 0 1.2em;font-family:Gloock,serif;font-size:22px;line-height:1.5}
+.list li::before{content:"✿ ";color:var(--pink);font-size:16px}
+.closing{text-align:center}.closing p{margin-inline:auto}
+.closing .big{font-family:Gloock,serif;font-size:clamp(28px,3.6vw,40px);line-height:1.2;max-width:24ch}
+
+/* ---- offerings + contact ---- */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.split .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;position:sticky;top:96px}
+.kicker{font-weight:600;color:var(--pink);margin-bottom:.4em}
+.note{background:var(--sand2);border-radius:18px;padding:22px 24px;margin-top:1.6em}
+.note p{margin:0 0 .6em}
+.mail{font-family:Gloock,serif;font-size:clamp(22px,3vw,30px);word-break:break-word}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.copied{font-size:14px;color:var(--pink);min-height:1.2em}
+
+footer{background:var(--sea);color:#cbbfb2;padding:48px max(5vw,18px) 36px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+footer b{display:block;color:#f3e9de;font-family:Gloock,serif;font-weight:400;font-size:20px;margin-bottom:6px}
+footer a{color:#f3e9de}
+footer p{margin:0 0 .3em}
+.legal{max-width:1240px;margin:30px auto 0;font-size:13px;color:#8f9a96}
+@media(max-width:760px){.welcome,.about-top,.about-body .cols,.split{grid-template-columns:1fr}.portrait{max-width:420px;margin:0 auto}.split .ph img{position:static;aspect-ratio:3/2}.portrait .tag{left:8px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Morgan Newmiller</a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#offerings">Offerings</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="page" id="p-home">
+  <div class="band"><div class="wrap welcome">
+    <div class="portrait">
+      <img src="photos/full/h04.jpg" alt="Morgan smiling on the beach, holding a book">
+      <span class="tag">San Diego, California</span>
+    </div>
+    <div>
+      <p class="hi">Hey, hi, hello</p>
+      <h1>Welcome to Morgan</h1>
+      <p>I believe one of the bravest acts of courage is to share aliveness and purpose with others. Through this overflow of alignment, I honor and serve the collective; this includes pivotal growth intersections, inconveniences turned into divine invitations, joyful beauty painted in the mundane, and the gift of receiving unconditional love that is constant, pure, and powerful.</p>
+      <p>Let your heart be open to expansion. Be a vessel of light and love.</p>
+      <div class="sig">xx, M</div>
+      <div class="cta"><a class="btn" href="#gallery">See the film gallery</a><a class="btn ghost" href="#about">About Morgan</a></div>
+    </div>
+  </div></div>
+
+  <div class="band breathe"><div class="wrap">
+    <h2>A place to be and breathe</h2>
+    <p class="big">It is already in you.</p>
+    <a class="btn ghost" href="#offerings">Living in Coherence: 1:1 sessions</a>
+  </div></div>
+
+  <div class="band peek"><div class="wrap">
+    <div class="peek-head">
+      <div><h2>To capture life</h2><p>Witnessing light and love in everything I do. Shot on 35mm film.</p></div>
+      <a class="btn" href="#gallery">View all photos</a>
+    </div>
+    <div class="strip" id="strip"></div>
+  </div></div>
+
+  <div class="band shine"><div class="wrap">
+    <h2>Do what makes your soul shine</h2>
+    <p>Love what you love. Do what you love.</p>
+  </div></div>
+</section>
+
+<!-- GALLERY -->
+<section class="page" id="p-gallery">
+  <div class="band gal"><div class="wrap">
+    <div class="gal-head">
+      <div><h1>To capture life</h1><p>Witnessing light and love in everything I do. Tap any photo to see it bigger.</p></div>
+      <p>Captured on a long lens or point and shoot 35mm film camera</p>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="page" id="p-about">
+  <div class="band"><div class="wrap about-top">
+    <div>
+      <p class="kicker">Hey, hi, hello</p>
+      <h1>My name is Morgan Holly, and I love life—every inch of it.</h1>
+      <p>Every inch of <em>me</em>. Everyone and everything in it.</p>
+      <p>Beauty is everywhere. Joy blesses creation. Love is alive.</p>
+    </div>
+    <div class="film">
+      <img src="photos/thumb/a01.jpg" alt="Morgan dancing with arms raised in a room with string lights">
+      <img src="photos/thumb/a02.jpg" alt="Morgan lying on a couch, laughing">
+      <img src="photos/thumb/a03.jpg" alt="Morgan with her feet up on a couch">
+    </div>
+  </div></div>
+
+  <div class="band about-body"><div class="wrap cols">
+    <div>
+      <p>I have lived in many places, walking alongside communities as an occupational therapist, learning what it truly means to be human in everyday life. What we do with our time matters. What we give our attention to matters. Devotion shapes our days—and our days shape our lives.</p>
+      <p>Through my work and my own lived experience, I have learned how to observe. Observation has led me inward, into reflection, contemplation, and a deep trust in the wisdom of the body. Again and again, I am reminded of the light and love I carry—and how it is mirrored back to me everywhere:</p>
+      <ul class="list">
+        <li>in a passionfruit flower,</li><li>a gentle hummingbird,</li><li>a divine encounter in the community,</li><li>a nourishing meal,</li><li>a glowing, vibrant sunset by the sea.</li>
+      </ul>
+    </div>
+    <div>
+      <p>Everything I do is rooted in intention, choice, and devotion.</p>
+      <p>How do I spend my days, my months, my years—devoted to light and love.</p>
+      <p>Life is not made of grand moments alone, but of small, sacred ones—created and crafted for you to enjoy and be nourished by. Sustaining life is a series of moments fully lived.</p>
+      <p>Freedom is living your unique purpose without striving, shaming, or proving.</p>
+      <p>When we witness life and allow it to move through us, life becomes art—and we become the living masterpiece. Not because we add anything, but because we finally remember:</p>
+    </div>
+  </div></div>
+
+  <div class="band closing"><div class="wrap">
+    <p class="big">It is already in you.</p>
+    <p>Love what you love.<br>Do what you love.<br>Love what makes your soul shine—every day, every moment.</p>
+    <div class="sig">xx, M</div>
+  </div></div>
+</section>
+
+<!-- OFFERINGS -->
+<section class="page" id="p-offerings">
+  <div class="band"><div class="wrap split">
+    <div class="ph"><img src="photos/full/o01.jpg" alt="A mountain peak above a dark line of pine trees at dusk"></div>
+    <div>
+      <p class="kicker">1:1 Lifestyle // Human Design Session with Morgan Newmiller</p>
+      <h1>Living in Coherence</h1>
+      <p>These sessions blend my background as an occupational therapist with Human Design as a <em>reflective framework</em> to support quality of life, self-trust, and meaningful living.</p>
+      <p>Together, we explore your unique energy, gifts, and rhythms—how you make decisions, move through the world, and care for yourself in a way that feels aligned and sustainable. This is an invitation to explore how you move, create, rest, and decide to support aliveness. Using your Human Design chart as a guide, while grounding in occupational therapy principles, we will reflect on your natural gifts and experiment with ways to live in harmony.</p>
+      <p>Human Design is used as a supportive tool for self-exploration, helping you reconnect with your body’s wisdom and innate intelligence. From this understanding, we gently translate insight into daily life—routines, environments, creativity, rest, and ways of being that allow you to feel more alive, grounded, and expressed.</p>
+      <p>The overarching intention is not to change who you are, but to remember who you’ve always been—and to live from that place with clarity, devotion, and trust.</p>
+      <p>These 1:1 sessions support individuals seeking greater alignment, self-trust, and a deeper connection to their unique gifts.</p>
+      <div class="note">
+        <p>Please email to connect:</p>
+        <p class="mail">morgannewmiller@gmail.com</p>
+        <div class="row"><a class="btn" href="mailto:morgannewmiller@gmail.com">Email Morgan</a><button class="btn ghost" data-copy>Copy email</button><span class="copied" aria-live="polite"></span></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact">
+  <div class="band"><div class="wrap split">
+    <div>
+      <h1>Let’s connect</h1>
+      <p>I am so excited and honored that you’re here.</p>
+      <div class="note">
+        <p>Email</p>
+        <p class="mail">morgannewmiller@gmail.com</p>
+        <div class="row"><a class="btn" href="mailto:morgannewmiller@gmail.com">Email Morgan</a><button class="btn ghost" data-copy>Copy email</button><span class="copied" aria-live="polite"></span></div>
+      </div>
+      <div class="note">
+        <p>Instagram</p>
+        <p class="mail">@morgan.newmiller</p>
+        <a class="btn ghost" href="https://www.instagram.com/morgan.newmiller/" target="_blank" rel="noopener">Open Instagram</a>
+      </div>
+    </div>
+    <div class="ph"><img src="photos/full/c01.jpg" alt="Wildflowers against a blue sky with white clouds"></div>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Morgan Holly Newmiller</b><p>San Diego, California</p></div>
+    <div><b>Photography</b><p>All photography is owned by me.</p><p>Captured on a long lens or point and shoot 35mm film camera.</p></div>
+    <div><b>Say hello</b><p>morgannewmiller@gmail.com</p><p><a href="https://www.instagram.com/morgan.newmiller/" target="_blank" rel="noopener">Instagram @morgan.newmiller</a></p></div>
+  </div>
+  <p class="legal">© Morgan Newmiller. All photographs belong to Morgan Newmiller.</p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbImg" alt="">
+  <button class="x" aria-label="Close">✕</button>
+  <button class="pv" aria-label="Previous photo">‹</button>
+  <button class="nx" aria-label="Next photo">›</button>
+  <div class="ct" id="lbCt"></div>
+</div>
+
+<script>
+{
+  const N = 57;
+  const photos = Array.from({length: N}, (_, i) => 'g' + String(i + 1).padStart(2, '0') + '.jpg');
+  const grid = document.getElementById('grid');
+  grid.innerHTML = photos.map((f, i) =>
+    `<button data-i="${i}" data-n="${i + 1} / ${N}" aria-label="Open photo ${i + 1}"><img src="photos/thumb/${f}" loading="lazy" alt="Film photograph ${i + 1} by Morgan Newmiller"></button>`).join('');
+  const picks = [0, 5, 13, 11, 17, 14];
+  document.getElementById('strip').innerHTML = picks.map(i =>
+    `<button data-i="${i}" aria-label="Open photo ${i + 1}"><img src="photos/thumb/${photos[i]}" loading="lazy" alt="Film photograph ${i + 1} by Morgan Newmiller"></button>`).join('');
+
+  // pages (hash routing, menu always visible)
+  const pages = ['home', 'gallery', 'about', 'offerings', 'contact'];
+  const show = () => {
+    const h = location.hash.slice(1);
+    const cur = pages.includes(h) ? h : 'home';
+    pages.forEach(p => document.getElementById('p-' + p).classList.toggle('on', p === cur));
+    document.querySelectorAll('nav a').forEach(a => {
+      if (a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    window.scrollTo(0, 0);
+  };
+  window.addEventListener('hashchange', show);
+  show();
+
+  // lightbox
+  const lb = document.getElementById('lb'), img = document.getElementById('lbImg'), ct = document.getElementById('lbCt');
+  let at = 0, last = null;
+  const open = i => {
+    at = (i + N) % N;
+    img.src = 'photos/full/' + photos[at];
+    img.alt = 'Film photograph ' + (at + 1) + ' by Morgan Newmiller';
+    ct.textContent = (at + 1) + ' of ' + N;
+    new Image().src = 'photos/full/' + photos[(at + 1) % N];
+    if (!lb.classList.contains('on')) { last = document.activeElement; lb.classList.add('on'); document.body.style.overflow = 'hidden'; lb.querySelector('.x').focus(); }
+  };
+  const close = () => { lb.classList.remove('on'); document.body.style.overflow = ''; if (last) last.focus(); };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-i]');
+    if (b) open(+b.dataset.i);
+  });
+  lb.querySelector('.x').onclick = close;
+  lb.querySelector('.pv').onclick = () => open(at - 1);
+  lb.querySelector('.nx').onclick = () => open(at + 1);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight') open(at + 1);
+    if (e.key === 'ArrowLeft') open(at - 1);
+  });
+  let sx = null;
+  lb.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, {passive: true});
+  lb.addEventListener('touchend', e => {
+    if (sx === null) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 50) open(at + (dx < 0 ? 1 : -1));
+    sx = null;
+  });
+
+  // copy email
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const out = b.parentElement.querySelector('.copied');
+    try { await navigator.clipboard.writeText('morgannewmiller@gmail.com'); out.textContent = 'Copied!'; }
+    catch { out.textContent = 'Email: morgannewmiller@gmail.com'; }
+  }));
+}
+</script>
+</body>
+</html>
