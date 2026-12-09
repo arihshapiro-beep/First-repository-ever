@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:38:23.744649+00:00",
+ "updated": "2026-12-09T01:55:04.934655+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 30,
+ "search_cursor": 32,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -364,9 +364,564 @@
   "d353f0957d4a9f56",
   "e0c746d5d1fa03e5",
   "ecd3b491c726cc92",
-  "ef38885fe444bb90"
+  "ef38885fe444bb90",
+  "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "7edad3548e42fd20",
+   "title": "‘You Can See Everything’s Nathan Fielder Named Time’s 2026 Entertainer Of The Year",
+   "link": "https://deadline.com/2026/12/nathan-fielder-time-entertainer-of-the-year-2026-1237245049/",
+   "summary": "Nathan Fielder is closing out 2026 as Time magazine’s Entertainer of the Year after releasing his buzzy documentary, You Can See Everything. The Canadian writer, producer, and comedian co-directed the doc alongside Lance Oppenheim, following Elizabeth Holmes in the days leading up to serving her 11-year prison sentence. Fielder’s 2026 honor follows Leonardo DiCaprio (2025), […]",
+   "source": "Deadline",
+   "author": "Armando Tinoco",
+   "published": "2026-12-09T01:48:40+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "d72d0c54bf9b450f",
+   "title": "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom",
+   "link": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
+   "summary": "EXCLUSIVE: Paramount+ will have the streaming window for Ketchup Entertainment’s save of Warner Bros’ Coyote Vs. Acme. The Dave Green-directed, Chris DeFaria-produced movie will debut on December 18 in U.S., Canada, UK, Ireland, Australia, France and Italy. The news comes in the wake of Coyote Vs. Acme landing a Golden Globe nomination in Best Featured […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-09T00:01:42+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7cac9f65dd94484b",
+   "title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/",
+   "summary": "Prepare for more “Scream” — production on the next installment of the billion-grossing slasher franchise is kicking into high gear with Vanessa and Joseph Winter (“Deadstream,” “V/H/S/99”) tapped to direct “Scream 8.” Isabel May will return as Sidney Prescott’s daughter, Tatum, and the story will continue her journey as she, presumably, faces off against more […]",
+   "source": "Variety",
+   "author": "Angelique Jackson",
+   "published": "2026-12-09T00:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8fe3b8a02aabb43b",
+   "title": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
+   "link": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
+   "summary": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner. The production company, which Reeves runs with partner Lynn Harris, has a separate television deal with Warner Bros. Television, which was renewed in September. […]",
+   "source": "Variety",
+   "author": "Angelique Jackson",
+   "published": "2026-12-08T23:24:31+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a590d0dc5618a102",
+   "title": "Warner Bros Inks Multi-Year First-Look Deal With ‘The Batman’ Director Matt Reeves And 6th & Idaho",
+   "link": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
+   "summary": "Warner Bros is keeping their Batman franchise filmmaker Matt Reeves in the family as he and his studio 6th & Idaho ink a multi-year first-look deal with the studio. The three-year deal commences on Jan. 1, 2027 for Reeves and his producing partner Lynn Harris. They previously had a deal at Warners which ended in […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-08T23:21:55+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a1603f72fe025668",
+   "title": "Jesse Eisenberg Says Lex Luthor Casting Led to ‘Death Threats’ Online: ‘I Don’t Like Those People’ and ‘I’m Not Gonna’ Talk About It",
+   "link": "https://variety.com/2026/film/news/jesse-eisenberg-lex-luthor-death-threats-1236969347/",
+   "summary": "Jesse Eisenberg is done talking about his role as Lex Luthor in Zack Snyder’s DC Universe — at least for now. Joined by Spider-Man actor and his “The Social Network” co-star Andrew Garfield for an interview as part of Variety and CNN’s “Actors on Actors,” Eisenberg declined the chance to talk about the duo’s superhero […]",
+   "source": "Variety",
+   "author": "Zack Sharf",
+   "published": "2026-12-08T23:13:43+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "00813f77a85b6826",
+   "title": "‘Avengers: Doomsday’ Cast In London Photos: Pedro Pascal, Vanessa Kirby, Anthony Mackie & More",
+   "link": "https://deadline.com/gallery/avengers-doomsday-cast-photos-london-marvel/",
+   "summary": "The cast of Avengers: Doomsday continues their globe-trotting tour to promote the upcoming release of the latest Marvel Cinematic Universe installment. Winston Duke, Sebastian Stan, Hannah John-Kamen, Letitia Wright, Paul Rudd, Florence Pugh, Robert Downey Jr., Pedro Pascal, Anthony Mackie, Vanessa Kirby, Simu Liu, Kathryn Newton, and Channing Tatum came together at London’s Corinthia Hotel. Aveng",
+   "source": "Deadline",
+   "author": "Armando Tinoco",
+   "published": "2026-12-08T23:09:10+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9e4d2ee080769755",
+   "title": "‘The Batman’ Filmmaker Matt Reeves Signs Multi-Year First-Look Deal With Warner Bros. Pictures (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/",
+   "summary": "It's a return to Warners for 6th & Idaho, which Reeves runs with Lynn Harris, and one of the first deals made by the studio under its new Skydance ownership.",
+   "source": "THR",
+   "author": "Borys Kit",
+   "published": "2026-12-08T23:02:59+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b4ac888c635a0a6d",
+   "title": "Netflix Comedy ‘Non-Refundable’ Adds Six To Cast",
+   "link": "https://deadline.com/2026/12/non-refundable-netflix-adds-six-cast-1237243709/",
+   "summary": "EXCLUSIVE: Netflix has added six to the cast of its new comedy, Non-Refundable: SNL alums John Higgins and Melissa Villaseñor, as well as Ayden Mayeri (Bad Day), Avantika (Not Suitable for Work), Nicholas Duvernay (The White Lotus) and Academy Award nominee Demián Bichir (A Better Life). Character details are being kept under wraps. Millie Bobby […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-08T21:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2f628634ebdbc4e7",
+   "title": "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion",
+   "link": "https://deadline.com/2026/12/gta-6-nba-adam-silver-lakers-gambling-1237244460/",
+   "summary": "Grand Theft Auto VI could point the way for how viewers experience an NBA game on TV, league commissioner Adam Silver believes. The video game’s blockbuster debut last month, which netted $4 billion on opening day alone, disrupted a range of activities and businesses across many parts of society. Appearing at the Paley Center for […]",
+   "source": "Deadline",
+   "author": "Dade Hayes",
+   "published": "2026-12-08T20:53:09+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "63ed073286c5c9a5",
+   "title": "‘Poser’: YA Drama Series Sets Netflix Release Date, Unveils Trailer",
+   "link": "https://deadline.com/2026/12/poser-ya-drama-series-release-date-netflix-trailer-photos-1237244500/",
+   "summary": "Netflix has set January 7 for the premiere of Poser, its upcoming YA psychological thriller series starring Sadie Stanley, Daisy Jelley and Annie Murphy. The streamer also released the first trailer, which you can see above. From On My Block creator Lauren Iungerich, the eight-episode limited series explores toxic female friendship through a sexy, high-stakes […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-08T20:34:31+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6c41a214c65a1e7a",
+   "title": "‘Spider-Man: Beyond The Spider-Verse’ Trailer Sets All-Time Record For Animated Pic With 272M+ Views In First 24 Hours",
+   "link": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-record-1237244519/",
+   "summary": "Don’t believe what distribution says when they say there isn’t a correlation between record trailer views and opening weekend box office. It’s pretty clear Sony Pictures has another massive hit on their hands with Spider-Man: Beyond the Spider-Verse which saw its first trailer clock 272.5M global views in its first 24-hours, a new record for […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-08T20:30:11+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9ed5aa632f38991b",
+   "title": "The Black List 2026 Agency & Management Scorecard",
+   "link": "https://deadline.com/2026/12/the-black-list-2026-scorecard-agencies-management-1237243572/",
+   "summary": "CAA led all agencies and Untitled Entertainment all management companies in number of clients on The Black List 2026, the annual compendium of the year’s best unproduced screenplays that was revealed Tuesday. CAA scored a leading 10 mentions on this year’s list, which totaled 72 screenplays ranked by mention in secret ballots submitted by executives […]",
+   "source": "Deadline",
+   "author": "Dominic Patten",
+   "published": "2026-12-08T20:16:16+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fc4ca9b83298f3ba",
+   "title": "‘Harry Potter’ TV Series Due To Hit HBO Christmas 2026: Everything We Know About The Cast, Who’s Creating It, What J.K. Rowling Says & More",
+   "link": "https://deadline.com/2026/12/harry-potter-tv-series-max-release-date-cast-1235323284/",
+   "summary": "There will be another season of HBO Max’s Harry Potter TV series. The new Harry, Ron and Hermione have received their Hogwarts admission letters, as have the newest additions — four out of Ron’s six siblings. Since those magical owl deliveries, the Ginny Weasley role will be recast for Season 2 due to Gracie Cochrane’s […]",
+   "source": "Deadline",
+   "author": "Tom Tapp",
+   "published": "2026-12-08T20:01:43+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fe9676ae4694bbd2",
+   "title": "Black List 2026: Ian Shorr’s Vampire Tale ‘71 Minutes To Sunrise’ Is Top Unproduced Screenplay",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU3p4R05oXzNZVUFvV08zRkpPekEzTTV3SGZ1eF90V0F6eHd5Mko2REhCTDZzZjRQY2xfUXBDRWdtM0JUQzdBeGJHU25aV3ZIMjlVVjFVbXJVRDJxMmtCMVhxcE14RGxZNmdEZ1FWLXJuZ3FWT0dwbFlyMW5URGJRWVh4WTljdw?oc=5",
+   "summary": "Black List 2026: Ian Shorr’s Vampire Tale ‘71 Minutes To Sunrise’ Is Top Unproduced Screenplay Deadline",
+   "source": "Deadline",
+   "author": "",
+   "published": "2026-12-08T20:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Harry Lengsfield"
+   ]
+  },
+  {
+   "id": "7f01a2a506bb13e1",
+   "title": "Patrick Wilson Joins Denzel Washington in Crime Thriller at Amazon MGM, United Artists (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/",
+   "summary": "Christopher McQuarrie is directing the feature that will be granted a theatrical release in 2027.",
+   "source": "THR",
+   "author": "Borys Kit",
+   "published": "2026-12-08T19:45:51+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c0d4023dcba31aa4",
+   "title": "New App Promises To Give Actors Feedback On Their Work From Casting Directors",
+   "link": "https://deadline.com/2026/12/new-app-give-actors-feedback-from-casting-directors-1237244358/",
+   "summary": "A new mobile app is promising a solution for actors hungry for feedback from casting directors in the this age of self-tapes and limited human interaction. Founded by Jay Boyer, Castability allows subscribers who pay $35 a month to film original scenes on their phone that will be reviewed by casting directors who are on […]",
+   "source": "Deadline",
+   "author": "Lynette Rice",
+   "published": "2026-12-08T19:25:19+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ee909d1352e921ea",
+   "title": "Sarah Goldberg To Star In Supernatural Horror Film ‘Contact’ From ‘Obsession’ Producers",
+   "link": "https://deadline.com/2026/12/sarah-goldberg-to-star-contact-obsession-producers-1237243669/",
+   "summary": "EXCLUSIVE: Sarah Goldberg, the Emmy-nominated star of HBO’s Barry, has signed on to star in Contact, a new supernatural horror film from the producers who brought you Obsession. Marking the feature directorial debut of Ethan Evans, who co-wrote the script with his Terror Arcade partner Jess Bartlett, Contact is billed as an audio-driven, liminal-space nightmare. […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-08T19:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ffc74c28e93e7aae",
+   "title": "Jean-Michel Basquiat Biopic ‘Samo Lives’ Lands at Neon",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/jean-michel-basquiat-biopic-samo-lives-neon-1236772108/",
+   "summary": "Julius Onah’s film captures the famed painter, played by Kelvin Harrison Jr., rising through the 1980s New York City art scene from street artist to global fame.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-08T18:50:33+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1f13913eee2bf6b8",
+   "title": "Stephanie Hsu Joins Blumhouse Atomic & Universal New Year’s Horror Pic ‘Resolution’",
+   "link": "https://deadline.com/2026/12/stephanie-hsu-resolution-1237244350/",
+   "summary": "EXCLUSIVE: That Christopher Landon-directed New Year’s horror movie, Resolution, which we told you about Monday, has added Everything Everywhere All at Once Oscar nominee Stephanie Hsu. Hsu joins Dave Franco, Alison Brie and Jessica Rothe in the Blumhouse Atomic and Universal feature, which looks to slay in theaters on January 28, 2028. The Landon-written screenplay […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-08T18:47:27+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7cc16d5da04b4df9",
+   "title": "Alden Ehrenreich Joins Meryl Streep, Kevin Kline in ‘The Corrections’ at Netflix",
+   "link": "https://variety.com/2026/tv/news/alden-ehrenreich-the-corrections-netflix-1236969009/",
+   "summary": "Alden Ehrenreich has joined the cast of the upcoming Netflix series adaptation of “The Corrections.” Ehrenreich will star opposite previously announced leads Meryl Streep and Kevin Kline. Based on the novel of the same name by Jonathan Franzen, the series was originally announced with Streep attached back in April. The logline describes the show as […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-08T18:36:49+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f1260dd545c71d6e",
+   "title": "Prologue Entertainment Lands YA Romance Spec ‘Cadets’ By Jordana Lewis Jaffe",
+   "link": "https://deadline.com/2026/12/prologue-ya-romance-spec-cadets-jordana-lewis-jaffe-1237243716/",
+   "summary": "EXCLUSIVE: Jordana Lewis Jaffe has written and co-exec produced series including High Potential, CSI: Vegas and NCIS: Los Angeles. The former New York Times journalist is now hoping to create her own television universe after scoring a spec deal for her YA romance script Cadets. In a highly competitive situation, Prologue Entertainment, the company behind […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-08T18:30:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3bd012da7be60b89",
+   "title": "Alden Ehrenreich Joins Meryl Streep In ‘The Corrections’ At Netflix",
+   "link": "https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831/",
+   "summary": "EXCLUSIVE: Alden Ehrenreich is joining the Netflix series The Corrections, Netflix’s series adaptation of Jonathan Franzen’s National Book Award winner from Paramount Television Studios. He joins previously announced cast members Meryl Streep and Kevin Kline. The Corrections is a comic portrait of a Midwestern family whose three unmoored adult siblings desperately resist their mother’s wish […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-08T18:30:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3b286f92a212f25b",
+   "title": "Neon Acquires Julius Onah’s Jean-Michel Basquiat Biopic ‘Samo Lives’",
+   "link": "https://variety.com/2026/film/news/neon-acquires-jean-michel-basquiat-biopic-samo-lives-1236968951/",
+   "summary": "Neon has acquired worldwide rights to Julius Onah’s “Samo Lives,” which chronicles the life and career of artist Jean-Michel Basquiat. Onah directed the film and co-wrote the script with Peter Glanz. According to an official logline, “’Samo Lives’ is a celebration of Basquiat’s extraordinary journey from unknown street artist to global fame, revisiting the friendships, […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-08T18:15:04+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a9bc0763cab97909",
+   "title": "‘The Cycle’s Jordan Downey To Direct ‘99 Nights In The Forest’ For 20th Century Studios",
+   "link": "https://deadline.com/2026/12/jordan-downey-directing-99-nights-in-the-forest-1237244176/",
+   "summary": "EXCLUSIVE: Jordan Downey, the filmmaker behind the recent Shudder buzz title The Cycle, has been hired by 20th to direct 99 Nights in the Forest, the studio’s adaptation of the hit Roblox game. Sources said the deal came together quickly; already, Downey is in New Zealand in prep. In 99 Nights in the Forest, an […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-08T18:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1c86be6ae4efccbf",
+   "title": "‘One Tree Hill’ Cast to Reunite at ATX TV Festival",
+   "link": "https://variety.com/2026/tv/news/one-tree-hill-reunion-atx-tv-festival-1236968145/",
+   "summary": "For the first time since the “One Tree Hill” finale aired on The CW in 2012 after nine seasons, the cast will be back together on stage for a retrospective panel at the ATX TV Festival. Marking the 15th anniversary of the series finale, the reunion will include cast members Sophia Bush, Bethany Joy Lenz, […]",
+   "source": "Variety",
+   "author": "Emily Longeretta",
+   "published": "2026-12-08T18:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8eea93c28657bb31",
+   "title": "Marisela Zumbado Sets Pivotal Recurring Role On ‘Matlock’ Season 3; Gina Rodriguez Returning",
+   "link": "https://deadline.com/2026/12/matlock-cast-marisela-zumbado-gina-rodriguez-season-3-1237241108/",
+   "summary": "EXCLUSIVE: When CBS’ Matlock returns with its upcoming third season on January 21, Marisela Zumbado (Margot’s Got Money Troubles) will join the cast in a pivotal recurring role. Further details regarding her character are under wraps. Additionally, Gina Rodriguez will return for multiple episodes reprising her character from the Season 2 finale, Agent Lida Gutierrez. […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-08T17:30:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1d42860d3a9c4abf",
+   "title": "Fashion Creator Julia Mervis Signs With CAA (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/business/business-news/julia-mervis-signs-caa-1236771848/",
+   "summary": "The influencer recently has been Cosmopolitan magazine’s first-ever social-only columnist.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-08T17:24:56+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "655baa6db5249f61",
+   "title": "‘Joseph of Egypt’ Limited Series From ‘The Chosen’ Team Sets Amazon Release Date",
+   "link": "https://variety.com/2026/tv/news/joseph-of-egypt-limited-series-amazon-release-date-1236968878/",
+   "summary": "The limited series “Joseph of Egypt” has set its official premiere date on Amazon Prime Video. The Biblical epic will debut on May 23, 2027 with all eight-episodes. The series was originally picked up at the streamer in August 2025, while Variety exclusively reported it was in development earlier that year. The logline for the […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-08T17:17:10+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "94ecf1aaf8016535",
+   "title": "‘Dad’s House’ Adult Animated Series Sets Netflix Release Date, Unveils Trailer",
+   "link": "https://deadline.com/2026/12/dads-house-animated-series-release-date-netflix-trailer-1237243840/",
+   "summary": "EXCLUSIVE: Netflix has set January 8 for the premiere of Dad’s House, its upcoming adult animated comedy series from Michael Cusack (Smiling Friends, Koala Man), Dario Russo (The Fox, Danger 5) and David Ashby (Danger 5, Koala Man). You can watch the first trailer above. Produced by Fox Entertainment’s Bento Box Entertainment and Princess Pictures, […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-08T17:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "15879c3013bcad53",
+   "title": "Disney+ Launches Original Content From Popular ‘Disney Dreamlight Valley,’ ‘Fortnite’ and ‘Marvel Rivals’ Gamers (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/disney-plus-dreamlight-valley-fortnite-marvel-rivals-content-1236968639/",
+   "summary": "Disney+ has launched a new suite of content targeted at the “Disney Dreamlight Valley,” “Marvel Rivals” and Fortnite fan communities. Debuting Tuesday on the Disney-owned streamer in the U.S., this collection of programs are made in collaboration with popular content creators who are known for their ties to the gaming fandoms behind these Disney-related titles. […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-08T17:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e0988811821783c1",
+   "title": "Elisabeth Röhm & Mario Van Peebles Join Jason Louder In Indie Feature ‘The Jesus Broker’",
+   "link": "https://deadline.com/2026/12/elisabeth-rohm-mario-van-peebles-cast-the-jesus-broker-1237244063/",
+   "summary": "EXCLUSIVE: Elisabeth Röhm (American Hustle) and Mario Van Peebles (New Jack City) have joined Jason Louder (BMF) in the cast of indie feature The Jesus Broker, written and directed by Kevin D. Sepe. The film is currently shooting in Memphis, Tennessee. The Jesus Broker “follows a newly acquitted man who, following a criminal charge involving […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-08T16:40:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "29a628d8ca94728e",
+   "title": "‘Allegiance’ Season 4: CBC’s Cops Face Fresh Challenges As Marci T. House Joins Show As Task Force Chief",
+   "link": "https://deadline.com/2026/12/allegiance-season-4-cbc-marci-t-house-joins-1237244186/",
+   "summary": "EXCLUSIVE: There’s a “heavy hitter from Toronto” incoming to shake up the British Columbia cops in the trailer for Season 4 of CBC drama Allegiance. Despite Sabrina Sohal (Supinder Wraich) and her team coming off of a major victory over ACOC (Assistant Commissioner Oliver Campbell) in Season 2, the minute-long trailer shows new threats and […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-08T16:38:16+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7b5c71edc425e93a",
+   "title": "Jon Rudnitsky Lands Netflix Launch For Hybrid Documentary/Comedy Special ‘Special Boy’; John Mulaney, Mike Birbiglia Among EPs",
+   "link": "https://deadline.com/2026/12/jon-rudnitsky-netflix-special-premiere-date-special-boy-1237243663/",
+   "summary": "EXCLUSIVE: What is it like to achieve the impossible — to land a spot in the cast of Saturday Night Live — and lose it within one year? And what is the warts-and-all reality for road comics, in the day-to-day? Comedian Jon Rudnitsky answers these questions in Jon Rudnitsky: Special Boy, a hybrid documentary/comedy special […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-08T16:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "096749e62e1a542b",
+   "title": "BuzzFeed Studios Inks New Microdrama Deal With GammaTime (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/business/business-news/buzzfeed-studios-new-microdrama-deal-gammatime-1236771025/",
+   "summary": "The first project coming out of the collaboration will be a series called ‘Woke Up as the Quarterback’s Wife.’",
+   "source": "THR",
+   "author": "Katie Kilkenny",
+   "published": "2026-12-08T16:00:00+00:00",
+   "found": "2026-12-09T01:55:04.934655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "00116aadaae8ffb8",
    "title": "RuPaul’s DragCon Officially Returns to the U.K. in 2027 With ‘All Stars’ Live Cast Reveal",
