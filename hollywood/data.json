@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:59:52.492997+00:00",
+ "updated": "2026-12-11T12:06:59.725556+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 38,
+ "search_cursor": 40,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -371,6 +371,269 @@
  ],
  "items": [
   {
+   "id": "2b423cc57b88eb9c",
+   "title": "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer",
+   "link": "https://deadline.com/2026/12/the-traitors-bbc-season-5-premiere-date-trailer-1237248085/",
+   "summary": "Claudia Winkleman will soon return to Ardross Castle with a new crop of traitors and faithfuls. The BBC has announced that Season 5 of The Traitors will premiere on January 1, with the second episode following on January 2. The original civilian version of Studio Lambert’s show will follow a group of contestants as they […]",
+   "source": "Deadline",
+   "author": "Jake Kanter",
+   "published": "2026-12-11T11:59:24+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f2cf5fa67483273b",
+   "title": "‘UnMarry’ Director Jeffrey Jeturian Appointed Head Of Puregold CinePanalo Film Festival In The Philippines",
+   "link": "https://deadline.com/2026/12/puregold-cinepanalo-unmarry-jeffrey-jeturian-philippines-1237247925/",
+   "summary": "EXCLUSIVE: Puregold CinePanalo Film Festival in the Philippines has appointed local filmmaker Jeffrey Jeturian as festival director as it gears up for its 2027 edition. Established in 2024, the festival aims to support the growth of the Philippine film industry by providing production opportunities for emerging and established filmmakers and by handing out grants to […]",
+   "source": "Deadline",
+   "author": "Liz Shackleton",
+   "published": "2026-12-11T07:20:57+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "76a583b6ecdeef60",
+   "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+   "link": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+   "summary": "Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-11T05:53:23+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ea34985ca726bd09",
+   "title": "Shay Mitchell Borrows Dress for ‘Baywatch’ Premiere From OG Cast Member Carmen Electra",
+   "link": "https://www.hollywoodreporter.com/lifestyle/style/shay-mitchell-carmen-electra-baywatch-premiere-red-carpet-1236774618/",
+   "summary": "\"You can't step into 'Baywatch' without paying homage to the one and only,\" the BEIS founder told THR of wearing a Robert Cavalli design from the his fall/winter collection sent down the runway in 1999.",
+   "source": "THR",
+   "author": "Chris Gardner",
+   "published": "2026-12-11T05:51:33+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fc8e246419adaa1a",
+   "title": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+   "link": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/",
+   "summary": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-11T03:51:46+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fd75b2e422760050",
+   "title": "Steve Carell, Jenna Fischer, John Krasinski and ‘The Office’ Cast Reunite at NBC Anniversary Event",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/the-office-reunion-steve-carell-jenna-fischer-john-krasinski-1236774575/",
+   "summary": "Fischer, Angela Kinsey and Phyllis Smith led the reunion that saw the show's ensemble assemble for the first time in over a decade.",
+   "source": "THR",
+   "author": "McKinley Franklin",
+   "published": "2026-12-11T03:25:51+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5e6cde75c569cea8",
+   "title": "‘Family Ties’ Cast Reunites Onstage During ‘NBC100’ Special: “Thank You For Bringing Us All Back Together”",
+   "link": "https://deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593/",
+   "summary": "Family Ties stars Michael Gross, Tina Yothers, Justine Bateman and Tracy Pollan, who played Alex P. Keaton’s girlfriend, gathered onstage around Michael J. Fox tonight for a reunion during the NBC100 Live Celebration special. “It’s great seeing the kids,” began Gross, who played family patriarch Steve Keaton. “Unfortunately Meredith [Baxter, who played Elyse Keaton] can’t […]",
+   "source": "Deadline",
+   "author": "Tom Tapp",
+   "published": "2026-12-11T02:51:52+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8edabbe972ab6eed",
+   "title": "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
+   "link": "https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635/",
+   "summary": "The cast of “Family Ties” reunited on Thursday as part of NBC’s massive 100-year celebration. Michael J. Fox (Alex P. Keaton) Michael Gross (Steve Keaton), Justine Bateman (Mallory Keaton), Tina Yothers (Jennifer Keaton) and Tracey Pollan (Ellen Reed) came out on stage “NBC100: The Live Celebration,” which took place at the Dolby Theater in Los […]",
+   "source": "Variety",
+   "author": "Emily Longeretta",
+   "published": "2026-12-11T02:37:59+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e8ea1c86d0a34410",
+   "title": "‘Parks and Recreation’ Cast Reunites With Li’l Sebastian for NBC’s 100th Anniversary: ‘The Greatest Star in NBC History’",
+   "link": "https://variety.com/2026/tv/news/parks-and-recreation-cast-reunites-nbc-100-lil-sebastian-1236969319/",
+   "summary": "Pawnee’s most famous miniature horse, Li’l Sebastian, joined the stars of “Parks and Recreation” at NBC100, the live 100th anniversary special on Thursday night. Amy Poehler, Chris Pratt, Rob Lowe, Retta and Jim O’Heir took the stage during the telecast and paid tribute to some of the famous animals that have graced NBC TV shows, […]",
+   "source": "Variety",
+   "author": "Jordan Moreau",
+   "published": "2026-12-11T01:56:24+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f20de5f082bb68c1",
+   "title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100",
+   "link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
+   "summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the three-hour, live TV special celebrating NBC’s 100-year anniversary. Jenna Fischer, Angela Kinsey and Phyllis Smith appeared on stage as “the Party […]",
+   "source": "Variety",
+   "author": "Ethan Shanfeld",
+   "published": "2026-12-11T01:43:13+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ee394e76d249963b",
+   "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
+   "link": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
+   "summary": "Lady Gaga has been cast as a voice and motion-capture actor for CD Projekt Red’s highly anticipated “The Witcher 4” video game. In a new trailer for the game, which debuted Thursday during The Game Awards, we’re introduced to Gaga’s character, the bloodthirsty Aurelia. She’s featured briefly in the final moments of the video, when […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-11T01:23:13+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5e37578b35c7e3a9",
+   "title": "‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028",
+   "link": "https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/",
+   "summary": "Big news for “BioShock” fans as developer 2K has announced a ground-up remake of the original “BioShock” and unveiled the first teaser for the fourth “BioShock” game, which has been titled “BioShock Memento Mori.” Per 2K’s description for the new game, “The next definitive chapter in the ‘BioShock’ universe will force players to confront the […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-11T01:19:15+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fe3f46a6bebcb839",
+   "title": "FilmQuest’s Inaugural Marché du Cthulhu Market Lands Four Deals Ahead of 2027 Return (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/filmquest-inaugural-marche-du-cthulhu-market-four-deals-1236971801/",
+   "summary": "FilmQuest’s Marché du Cthulhu film market has landed four film deals following its inaugural iteration, with active sales discussions underway for several additional titles. The film market, named for H.P. Lovecraft’s beast, launched alongside the festival’s 13th edition this year in Provo, Utah. The inaugural Marché ran Oct. 27-29, concurrent with the festival, in a […]",
+   "source": "Variety",
+   "author": "Mya Copeland",
+   "published": "2026-12-10T23:58:21+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "015706f53e8b15bf",
+   "title": "Robert Pattinson Found Out About James Bond Casting “20 Minutes” Before It Was Announced: “Oh Ok, It’s Happening”",
+   "link": "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
+   "summary": "After landing the coveted role of 007, Robert Pattinson didn’t have to worry about blowing his cover. The newly Golden Globe-nominated actor recently noted that he only learned about his casting as James Bond “20 minutes” before the news broke, so he didn’t have to keep it a secret for long. “I mean, I only […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-10T23:52:40+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "713a9906791ad99d",
+   "title": "TelevisaUnivision Shake Up: Juan Pablo Newman Named New CEO as Daniel Alegre Exits",
+   "link": "https://www.hollywoodreporter.com/business/business-news/televisaunivision-juan-pablo-newman-new-ceo-1236774452/",
+   "summary": "The current chief is exiting after \"following a loss in his family\" a few weeks ago.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-10T23:44:08+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c0b35fd7773990f9",
+   "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
+   "link": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952/",
+   "summary": "Spanish-language giant TelevisaUnivision said its current chief financial officer,. Juan Pablo Newman, would take the reins of the company as CEO, succeeding Daniel Alegre, who will step down to “dedicate time to his family following a loss in his family two weeks ago.” The executive shuffle will likely raise eyebrows as Alegre, a former chief […]",
+   "source": "Variety",
+   "author": "Brian Steinberg",
+   "published": "2026-12-10T23:33:11+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "07fb35148447c111",
+   "title": "‘The Murder of JonBenet Ramsey’ Cast Guide: Who’s Who in Netflix’s True Crime Series",
+   "link": "https://variety.com/lists/murder-of-jonbenet-ramsey-cast-guide-netflix-true-crime/",
+   "summary": "The death of six-year-old JonBenét Ramsey is one of the most discussed, debated and closely followed unsolved murders of the late ’90s. On Christmas night 1996, Ramsey was found murdered in her family’s home in Boulder, Colo. She had an 8.5 inch fracture on the side of her head, and a garrote was tied around […]",
+   "source": "Variety",
+   "author": "Isabelle Farina",
+   "published": "2026-12-10T23:30:00+00:00",
+   "found": "2026-12-11T12:06:59.725556+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "2790d40819d87d27",
    "title": "Sydney Sweeney, Belmont Cameli’s ‘Hollow’ Lands 2028 Release From Sony",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329/",
@@ -380,8 +643,8 @@
    "published": "2026-12-10T22:12:18+00:00",
    "found": "2026-12-10T22:59:52.492997+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -396,9 +659,9 @@
    "published": "2026-12-10T22:08:39+00:00",
    "found": "2026-12-10T22:59:52.492997+00:00",
    "tags": [
-    "Writers & Directors",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -836,8 +1099,8 @@
    "published": "2026-12-10T17:30:00+00:00",
    "found": "2026-12-10T22:59:52.492997+00:00",
    "tags": [
-    "Writers & Directors",
-    "Casting"
+    "Casting",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
