@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:06:59.725556+00:00",
+ "updated": "2026-12-12T05:56:46.900603+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 40,
+ "search_cursor": 42,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -371,6 +371,378 @@
  ],
  "items": [
   {
+   "id": "ae202c0aca2cb55e",
+   "title": "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/",
+   "summary": "\"I could throw rocks all day and I'm not going to get a Jim Brown. I'm not going to get a Charles Bronson. I'm not going to get them,\" the Oscar winner said.",
+   "source": "THR",
+   "author": "McKinley Franklin",
+   "published": "2026-12-12T04:29:22+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "489e6d11098eb08a",
+   "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
+   "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
+   "summary": "Trailmark Games and Nickelodeon announced a new life-simulation game, “Nickelodeon Cozy Adventures.” Featuring beloved characters like SpongeBob, Katara and Garfield, players are tasked with rebuilding campgrounds after “Rugrats’” Reptar destroys the grand opening. The game invites players to explore islands, complete quests and play minigames. “Nickelodeon Cozy Adventures” is set to launch on con",
+   "source": "Variety",
+   "author": "Tanya Fedak",
+   "published": "2026-12-12T03:41:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "99c5ae0932cda2b4",
+   "title": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
+   "link": "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/",
+   "summary": "Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety. “Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert […]",
+   "source": "Variety",
+   "author": "Clayton Davis",
+   "published": "2026-12-12T00:25:15+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2c538842169c1667",
+   "title": "Devon Sawa, Rico Nasty Join ‘Gasoline’ From ‘SLC Punk!’ Director James Merendino (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/devon-sawa-rico-nasty-gasoline-weezer-fishbone-merendino-1236775205/",
+   "summary": "Weezer's Brian Bell and Fishbone's Angelo Moore will also have roles in the feature that is set in the 1990s punk rock scene and stars Tanner Buchanan and Peyton Elizabeth Lee.",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-11T23:47:11+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3c443da5bc3823c6",
+   "title": "Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”",
+   "link": "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
+   "summary": "After his version of blind justice came back from cancelation once, Charlie Cox isn’t too concerned about what Marvel decides to do with Daredevil next. Following the Disney+ cancellation of Daredevil: Born Again after the upcoming third season, the actor behind Matt Murdock/Daredevil admitted he “would have put money on the fact that it was […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-11T22:12:40+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4241ac0d2e8e3508",
+   "title": "Lego Owner Acquires Theme Park Company Merlin, Operator of Legoland",
+   "link": "https://www.hollywoodreporter.com/business/business-news/lego-owner-buys-legoland-owner-merlin-entertainment-1236775157/",
+   "summary": "Financial terms of the deal between Lego owner KIRKBI A/S and Merlin owner Blackstone were not disclosed.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-11T21:51:52+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c4ff5fc2e28493de",
+   "title": "Did the ‘Heated Rivalry’ Cast Shack Up at This Mexican Resort?",
+   "link": "https://variety.com/2026/shopping/news/heated-rivalry-mexico-hotel-w-punta-de-mita-puerto-vallarta-1236972006/",
+   "summary": "It’s getting heated in Mexico. The official “Heated Rivalry” Instagram account posted a video of the show’s cast and crew posing together on a beach this week as they wrapped filming on the second and third seasons of the hit Crave television series. Stars Connor Storrie and Hudson Williams were both spotted in the video, […]",
+   "source": "Variety",
+   "author": "Tim Chan",
+   "published": "2026-12-11T21:40:32+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c02d1d13ca254ce4",
+   "title": "Cinetic Signs ‘The Spiral’ Co-Writer Salvatore De Chirico",
+   "link": "https://deadline.com/2026/12/the-spiral-salvatore-de-chirico-signs-cinetic-1237248528/",
+   "summary": "EXCLUSIVE: Salvatore de Chirico, the 36-year-old Italian director and screenwriter who co-wrote Italy’s 2027 Oscars submission The Spiral (L’Estranea) with director Paolo Strippoli, has signed with Cinetic for management. Premiering premiered in competition at the 83rd Venice Film Festival, where it won the Arca CinemaGiovani Award for best Italian film, The Spiral is a horror […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-11T19:03:16+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "934aa4ff1ed84bc9",
+   "title": "‘Percy Jackson & The Olympians’ Season 3 Ending Explained: All Signs Point To A Certain Mythological Maze",
+   "link": "https://deadline.com/2026/12/percy-jackson-the-olympians-season-3-ending-explained-recap-1237247111/",
+   "summary": "SPOILER ALERT: This post spoils the finale of Percy Jackson and the Olympians Season 3. Disney+’s Percy Jackson and the Olympians Season 3 has ended with a darker cliffhanger note involving the titular hero (Walker Scobell). The penultimate and finale episodes have arrived on the streamer just ten days before the Winter Solstice, a key […]",
+   "source": "Deadline",
+   "author": "Dessi Gomez",
+   "published": "2026-12-11T18:33:48+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e0566effd89be834",
+   "title": "‘ToeJam & Earl’ Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry and Story Kitchen (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/toejam-and-earl-movie-rudy-mancuso-direct-amazon-1236972621/",
+   "summary": "Amazon’s film adaptation of Sega’s popular “ToeJam & Earl” video game franchise has found its writer/director in “Música” filmmaker and star Rudy Mancuso. Mancuso will direct the movie, which is currently in the works at Amazon MGM Studios with Story Kitchen (the media company behind the “Sonic the Hedgehog” films) and Stephen Curry’s Unanimous Media, […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-11T18:15:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "d77d64b6ea445d32",
+   "title": "Himesh Patel Joins Ari Aster’s ‘Scapegoat’ At A24",
+   "link": "https://deadline.com/2026/12/himesh-patel-joins-scapegoat-a24-1237247461/",
+   "summary": "EXCLUSIVE: Emmy-nominated British actor Himesh Patel (The Odyssey) is the latest addition to the cast of Scapegoat, Ari Aster’s new film for his Square Peg banner and A24. Character details are being kept under wraps but we understand that Patel took over the role of Pluribus breakout Samba Schutte, who exited due to scheduling issues. […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-11T18:00:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "61787c56dfce32cc",
+   "title": "Netflix Scores U.S. Media Rights for 2030 and ’34 Men’s World Cup",
+   "link": "https://www.hollywoodreporter.com/business/business-news/netflix-us-media-rights-2030-2034-mens-world-cup-1236774868/",
+   "summary": "The world's biggest soccer tournament will now be a streaming event for both the men's and women's competitions.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-11T17:57:11+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8161c30d144fc239",
+   "title": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
+   "link": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/",
+   "summary": "Netflix is closing in on securing rights to the 2030 and 2034 FIFA World Cup soccer tournaments, according to a statement Friday from rival bidder Fox Sports. Neither FIFA nor Netflix could confirm a deal when contacted by Deadline, with Netflix declining to comment. Even so, strongly worded statements from Fox and industry trade group […]",
+   "source": "Deadline",
+   "author": "Dade Hayes",
+   "published": "2026-12-11T17:46:52+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "97444d040e8d25be",
+   "title": "Kingsley Ben-Adir To Star In Josh Giuliano’s Next Pic ‘Occupant’ From Focus Features & Blumhouse Atomic",
+   "link": "https://deadline.com/2026/12/kingsley-ben-adir-occupant-blumhouse-movie-1237248170/",
+   "summary": "EXCLUSIVE: Bob Marley: One Love and One Night in Miami actor Kingsley Ben-Adir is set to star in Josh Giuliano’s next horror movie, Occupant, from Focus Features, Blumhouse Atomic, Divide/Conquer and Spooky Pictures. The news comes in the wake of Universal and Blumhouse scooping up Giuliano’s River from IFC for $10M, that siblings-stranded-on-a-boat movie fast-tracked […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-11T17:30:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "db553881a84e651f",
+   "title": "Stephan James to Star in ‘Molepeople’ From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161/",
+   "summary": "Emmy and Golden Globe nominee Stephan James has signed on as the new star of “Molepeople,” the upcoming horror-thriller from Paramount Primal and Blumhouse Atomic. James will star opposite Emmy winner Ben Mendelsohn in the horror movie about a man who descends into the abandoned tunnels beneath New York City, where he discovers a “twisted […]",
+   "source": "Variety",
+   "author": "Angelique Jackson",
+   "published": "2026-12-11T17:30:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9d837eb0b9bd550c",
+   "title": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion",
+   "link": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/",
+   "summary": "Netflix has nabbed U.S. media rights for the men’s FIFA World Cup soccer tournaments in 2030 and 2034, according to several media reports — outbidding Fox and marking the streamer’s biggest foray yet into live sports. Netflix is paying nearly $4 billion for the pair of soccer events, a source told Variety, confirming a Bloomberg […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-11T17:27:08+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "73c21134ca2e3d82",
+   "title": "Elevate Entertainment Signs Filmmaker Gregory Kasunich",
+   "link": "https://deadline.com/2026/12/gregory-kasunich-signs-elevate-entertainment-1237248175/",
+   "summary": "EXCLUSIVE: Writer-director Gregory Kasunich has signed with Elevate Entertainment for representation in all areas. Kasunich is currently eyeing an Oscars shortlist slot for his short film Meeting Your Maker, which Jason Segel has boarded as EP. The short is a dark comedy centered on Otis, a beloved children’s-show puppet who has an existential crisis after […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-11T16:46:31+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5dcb3fefecbba67c",
+   "title": "Skyh Black, Shannon Thornton & Jason London Lead Cast In ‘The Door Beneath The House’",
+   "link": "https://deadline.com/2026/12/skyh-black-shannon-thornton-jason-london-door-beneath-house-1237248167/",
+   "summary": "EXCLUSIVE: Skyh Black (All the Queen’s Men), Shannon Thornton (P-Valley) and Jason London (Dazed and Confused) are set to star in The Door Beneath the House, an independent psychological thriller written and directed by LazRael Lison for Summer House Pictures. The film recently wrapped principal photography in Simi Valley, California and marks a reunion for […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-11T16:40:04+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4c346332ff75c1dc",
+   "title": "Comedian Jonnie W. Sets December Release For Honest Fox Special ‘Right Where You Belong’",
+   "link": "https://deadline.com/2026/12/jonnie-w-comedy-special-youtube-premiere-date-1237247580/",
+   "summary": "EXCLUSIVE: Comedian Jonnie W. is set to release a new hour, Right Where You Belong, on YouTube at 8 a.m. ET on December 17. Jonnie comes home to Knoxville, Tennessee for his latest special, filmed at the Bijou Theatre in August, wherein he tackles the important issues: Being a chubby kid in the ’80s, scooter […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-11T16:31:58+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "60c7ce5139677a7a",
+   "title": "Gavin Newsom Appoints Exec Who Built $1.8 Billion AI-Led Startup to California Film Commission",
+   "link": "https://www.hollywoodreporter.com/business/business-news/gavin-newsom-california-film-commission-1236774799/",
+   "summary": "The outgoing governor added Medvi CEO Matthew Gallagher along with former HBO executive Michael Lombardo to the advisory board.",
+   "source": "THR",
+   "author": "Erik Hayden",
+   "published": "2026-12-11T15:47:51+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "586682d78a916ce2",
+   "title": "Lego’s Parent Company Acquires Theme Park Group Merlin Entertainments",
+   "link": "https://variety.com/2026/biz/global/lego-acquires-merlin-entertainments-1236972402/",
+   "summary": "Lego’s ultimate parent company Kirkbi has acquired theme park operator Merlin Entertainments. Kirkbi is a Danish trust owned by the family of Kirk Kristiansen, who founded the Lego Group in 1932. The company already owned a minority stake in Merlin but has now acquired the remaining 52.5% of the company from shareholders including Blackstone. The […]",
+   "source": "Variety",
+   "author": "K.J. Yossman",
+   "published": "2026-12-11T15:40:03+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e10ba060ce99026b",
+   "title": "Netflix Sets ‘Malbaie’ As First French-Canadian Scripted Series",
+   "link": "https://deadline.com/2026/12/netflix-malbaie-first-french-canadian-scripted-series-1237246595/",
+   "summary": "EXCLUSIVE: Netflix has given the greenlight to its first French-language scripted series out of Canada, we can reveal. Malbaie will be a seven-part series shooting in the Charlevoix region and Montreal, Quebec, and comes from creators and writers Michel Brouillette and Stéphanie Perreault, who are known as writing partners on the likes of Un an […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-11T14:00:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ef99591662bd827c",
+   "title": "Former Lionsgate Exec Susan Hummel Joins Elevation Pictures as Distribution Head (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/business/business-news/susan-hummel-joins-elevation-pictures-1236774742/",
+   "summary": "Hummel will drive post-theatrical distribution strategy under president Noah Segal at the indie Canadian banner with key backing from Teddy Schwarzman’s Black Bear.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-11T14:00:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f49f4b67567c7e2e",
+   "title": "Ex-Spotify & Sony Exec Annabel Wilcken Among Trio Of BBC Studios Audio Hires",
+   "link": "https://deadline.com/2026/12/bbc-studios-audio-hires-1237248086/",
+   "summary": "EXCLUSIVE: BBC Studios Audio is building out the ranks. In recent weeks, the podcast arm of BBC Studios added to its team with the hires of Annabel Wilcken, Hannah Talbot and Jack Claramunt, as the audio sectors continues to evolve towards video podcasting. The two-year-old BBC Studios Audio has produced more than 600 hours of […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-11T12:50:00+00:00",
+   "found": "2026-12-12T05:56:46.900603+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "2b423cc57b88eb9c",
    "title": "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer",
    "link": "https://deadline.com/2026/12/the-traitors-bbc-season-5-premiere-date-trailer-1237248085/",
@@ -395,8 +767,8 @@
    "published": "2026-12-11T07:20:57+00:00",
    "found": "2026-12-11T12:06:59.725556+00:00",
    "tags": [
-    "Writers & Directors",
-    "Agents & Managers"
+    "Agents & Managers",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -9240,23 +9612,6 @@
    "tags": [
     "Writers & Directors",
     "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "66bfb0bb283bdd91",
-   "title": "Jill Scott, Grammy Award-Winning Singer & Actress, Signs With Independent Artist Group",
-   "link": "https://deadline.com/2026/11/jill-scott-independent-artist-group-agency-1237230457/",
-   "summary": "EXCLUSIVE: Three-time Grammy Award-winning singer, songwriter, actress, and producer Jill Scott has signed with Independent Artist Group for representation across film and TV, branding, literary, and international touring. The news arrives in the same week that Scott received five nominations for the 2027 Grammy Awards, recognizing her sixth studio album, “To Whom This May Concern.” […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-11-20T20:46:24+00:00",
-   "found": "2026-11-23T16:01:44.207665+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
