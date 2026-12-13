@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:24:57.608848+00:00",
+ "updated": "2026-12-13T10:02:32.798965+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 44,
+ "search_cursor": 46,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -371,6 +371,37 @@
  ],
  "items": [
   {
+   "id": "a4f281959eb46ed2",
+   "title": "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”",
+   "link": "https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/",
+   "summary": "J.K. Rowling has said her views on transgender rights aren’t why she is skipping the world premiere of HBO series Harry Potter and the Philosopher’s Stone. In a series of posts on X/Twitter, the author explained why she will not be attending the Leicester Square premiere on December 16 after Deadline first reported that she […]",
+   "source": "Deadline",
+   "author": "Jake Kanter",
+   "published": "2026-12-13T09:18:53+00:00",
+   "found": "2026-12-13T10:02:32.798965+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8645daaeb95c71ff",
+   "title": "Mick Jagger Joins Robert De Niro on ‘SNL’ for Virgin Mary Sketch",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/mick-jagger-robert-de-niro-snl-virgin-mary-sketch-1236775535/",
+   "summary": "The Grammy winner portrayed Mary's mother.",
+   "source": "THR",
+   "author": "McKinley Franklin",
+   "published": "2026-12-13T06:25:48+00:00",
+   "found": "2026-12-13T10:02:32.798965+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "4f56ed5a1e701f72",
    "title": "James Cameron Slams Article Alleging “Bad Blood” With Disney After Inking Skydance Deal",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-denies-bad-blood-disney-skydance-deal-1236775423/",
@@ -380,8 +411,8 @@
    "published": "2026-12-12T21:05:12+00:00",
    "found": "2026-12-12T22:24:57.608848+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
