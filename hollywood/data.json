@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:02:32.798965+00:00",
+ "updated": "2026-12-14T01:59:17.285545+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 46,
+ "search_cursor": 48,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -370,6 +370,66 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "e371e64489d94d98",
+   "title": "One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death",
+   "link": "https://deadline.com/2026/12/jake-reiner-on-the-night-rob-michelle-reiner-died-1237249264/",
+   "summary": "Rob and Michelle Reiner’s oldest son, Jake, has spoken out in the lead up to to the one-year anniversary of their death. The celebrity couple were found brutally killed in their own home on December 14, 2025. Their youngest son Nick Reiner was later arrested for the murders. In the new interview, Jake disputed one […]",
+   "source": "Deadline",
+   "author": "Tom Tapp",
+   "published": "2026-12-14T01:22:04+00:00",
+   "found": "2026-12-14T01:59:17.285545+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e015667c12b8dd30",
+   "title": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
+   "link": "https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/",
+   "summary": "After Heated Rivalry had a 2002 bop running through our heads again, The Body had to come up with another regionals-worthy track. The cast of the Netflix series recently confirmed that they originally performed the dance team’s routine to t.A.T.u.’s “All the Things She Said” before the aughts anthem was thrust back into the charts […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-13T19:03:52+00:00",
+   "found": "2026-12-14T01:59:17.285545+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "30cc3b0d60ad1d61",
+   "title": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
+   "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531/",
+   "summary": "Turns out, Christina Ricci isn’t the biggest fan of James Bond. The “Yellowjackets” actress attributed her indifference to the franchise to its “misogyny,” though she’s still thrilled for Robert Pattinson, who’ll take over as 007 in Denis Villeneuve’s forthcoming film. On a recent episode of the “Shut Up Evan” podcast, host Evan Ross Katz asked […]",
+   "source": "Variety",
+   "author": "Payton Turkeltaub",
+   "published": "2026-12-13T18:49:17+00:00",
+   "found": "2026-12-14T01:59:17.285545+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8ab7c8de60c25b00",
+   "title": "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
+   "link": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/",
+   "summary": "BBC director-general Matt Brittin has said he is “desperate” for government answers about how the UK’s national broadcaster will be funded beyond next year. Brittin appeared on BBC politics show Sunday with Laura Kuenssberg to make the case for the corporation ahead of a Labour government decision about reforming the £180 ($233) licence fee as […]",
+   "source": "Deadline",
+   "author": "Jake Kanter",
+   "published": "2026-12-13T11:19:05+00:00",
+   "found": "2026-12-14T01:59:17.285545+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "a4f281959eb46ed2",
    "title": "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”",
@@ -9658,21 +9718,6 @@
    "found": "2026-11-23T16:01:44.207665+00:00",
    "tags": [
     "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2dbe126b5fd622a6",
-   "title": "Mahershala Ali Says Having 2 Oscars “Doesn’t Matter” When Getting Cast: “It Doesn’t Translate To Anything Real”",
-   "link": "https://deadline.com/2026/11/mahershala-ali-2-oscars-doesnt-matter-getting-cast-1237231259/",
-   "summary": "With several acclaimed roles under his belt, Mahershala Ali still finds himself on equal footing in many casting rooms. The 2x Academy Award winner recently explained that having the Oscar statuettes “doesn’t matter” in casting conversations, explaining that the coveted acting honor is “kind of just talk” and “doesn’t translate to anything real.” “It’s a […]",
-   "source": "Deadline",
-   "author": "Glenn Garner",
-   "published": "2026-11-22T23:01:58+00:00",
-   "found": "2026-11-23T16:01:44.207665+00:00",
-   "tags": [
-    "Casting"
    ],
    "business": true,
    "people": []
