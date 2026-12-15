@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:38:10.805736+00:00",
+ "updated": "2026-12-15T14:06:21.908423+00:00",
  "people": [
   {
    "name": "",
@@ -335,12 +335,13 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 50,
+ "search_cursor": 52,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
   "13eb7ff74db5d319",
   "176c2d51593f3b73",
+  "17aa8f682cdc0eca",
   "3144c4ad210552b4",
   "3c9633f9384d202b",
   "3ea9410e1aa8c847",
@@ -357,6 +358,7 @@
   "759d86b1a1353798",
   "7fdbd765b5ad52f7",
   "7fdc1920f94c1810",
+  "9eecb8444d87dfc6",
   "a6d89c20899cfe69",
   "b006f9bb33131433",
   "b67f73a10caf85c0",
@@ -370,6 +372,523 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "27b6f07bd4368feb",
+   "title": "Eric Roberts Joins Social Media Stars Nina And Randa Nelson, Jeff Seid & Ana Saia For Latest Microdrama Project ‘The Enchanted Estate’",
+   "link": "https://deadline.com/2026/12/eric-roberts-microdrama-enchanted-estate-with-nina-nelson-1237250489/",
+   "summary": "EXCLUSIVE: Oscar-nominee Eric Roberts has been cast in another microdrama project, a romantic fantasy alongside influencer/actors Jeff Seid and Ana Saia. Nina and Randa Nelson, social media stars and authors of The Clear Skin Diet, have created The Enchanted Estate and will also star. The microdrama follows estranged twin sisters and former pop stars who […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-15T14:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9161358219ab4f5b",
+   "title": "‘Summer of Three’ Writer & Director Carlitos Ruiz-Ruiz Signs With Time Train",
+   "link": "https://deadline.com/2026/12/carlitos-ruiz-ruiz-time-train-1237250511/",
+   "summary": "EXCLUSIVE: Puerto Rican writer, director and producer Carlitos Ruiz-Ruiz has signed with Adam Rejwan’s management and production company Time Train for representation. Ruiz-Ruiz’s latest feature, Summer Of Three, won Best Screenplay and Best Performance at the 2026 Tribeca Festival, followed by Best Director at the 2026 SCAD Savannah Film Festival. Co-written by Ruiz-Ruiz, Marcel Ruiz […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-15T14:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a3ae38152c45f29d",
+   "title": "‘On the Job’ Star Joel Torre Boards Canada-Philippines Zombie Comedy ‘Curse of Undead’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/joel-torre-canada-philippines-zombie-comedy-curse-undead-1236974952/",
+   "summary": "Joel Torre, the veteran Filipino actor known for “On the Job” and “Oro, Plata, Mata,” has joined the cast of “Curse of Undead,” a Canada-Philippines horror-comedy from Canadian Screen Award-winning filmmaker Quentin Lee. Filipino actor-producer Richard Juan and British Canadian actor Mark James are also new to the lead cast, which already included eight-time Canadian […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-15T14:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9eecb8444d87dfc6",
+   "title": "Goya Awards Nominations: ‘La Bola Negra’ Equals All-Time Record With 20 Nods",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFNuMEdXT1IwbFZ3RUt2X1VieThmV1pKaVpsbzZwZGdEeDRYd3IxZzVhemJyWlN3MU1BM0ZOQjd2Q1lhNHhKOUQySzRocUowT013aGtNUXk5dFZ2V3MzVFRDUU16eEdTRUJXc0MwRDk0aDdDTmVQQWFLem9NdERkNlZKTWVxdC12UkZOZS1ma0NZQWRWbjBN?oc=5",
+   "summary": "Goya Awards Nominations: ‘La Bola Negra’ Equals All-Time Record With 20 Nods Variety",
+   "source": "Variety",
+   "author": "",
+   "published": "2026-12-15T13:04:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Alejandro Hernandez"
+   ]
+  },
+  {
+   "id": "6bde431f18ae8419",
+   "title": "Autentic’s Rescue Of Gedeon Continues With 440Hz Music Catalog Deal",
+   "link": "https://deadline.com/2026/12/autentic-gedeon-440hz-music-catalog-deal-1237250504/",
+   "summary": "EXCLUSIVE: Soon after Germany’s Autentic bought the assets of France’s Gedeon Media Group (GMG), there’s another player investing. Music rights management firm 440Hz has acquired 50% of the GMG music publishing rights and will oversee music rights administration for the newly-established Gedeon Studios. Autentic will buy the other 50%, and will now co-publish a catalog […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-15T10:32:56+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "516d7369e4e35b5e",
+   "title": "Independent Talent Group Adds Several Agents & Ups Revenue 15% In Year Of Sienna Private Equity Deal",
+   "link": "https://deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478/",
+   "summary": "EXCLUSIVE: Independent Talent Group (ITG) upped its number of agents and saw revenue shoot up 15% in the year it landed big investment from Sienna Private Equity (SPE). Profits were down, however, at the storied British agency that reps the likes of Daniel Craig, Jodie Comer, Sophie Turner and Anthony Hopkins. For the year to […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-15T10:10:10+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "18bb65140c4d7bb5",
+   "title": "Paradise City Boards Norwegian Christmas Comedy ‘Small Talk’ Starring Inga Ibsdotter Lilleas",
+   "link": "https://deadline.com/2026/12/paradise-city-christmas-small-talk-inga-ibsdotter-lilleas-1237250475/",
+   "summary": "EXCLUSIVE: Paradise City Sales has boarded worldwide sales on Norwegian filmmaker Even Hafnor’s debut feature Small Talk. Expanding on Hafnor’s 2015 short of the same name, the deadpan tragicomedy stars Sentimental Value breakout Oscar nominee Inga Ibsdotter Lilleas as Elisabeth, an Oslo-based psychologist who travels to the coastal resort town of Kristiansand to spend time […]",
+   "source": "Deadline",
+   "author": "Melanie Goodfellow",
+   "published": "2026-12-15T08:52:54+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b4cb8e599cc0c7c3",
+   "title": "Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down",
+   "link": "https://variety.com/2026/tv/news/lakers-los-angeles-spectrum-sportsnet-tv-rights-1236974690/",
+   "summary": "It’s no longer showtime for the Los Angeles Lakers on Charter’s Los Angeles-based regional sports network Spectrum SportsNet. The cable system owner has informed the NBA franchise in a letter to the team that its longtime local TV outlet Spectrum SportsNet will be shuttering — and that the $200 million rights fee it would have […]",
+   "source": "Variety",
+   "author": "Michael Schneider",
+   "published": "2026-12-15T02:08:35+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "df30cccfb9ebfd03",
+   "title": "L.A. Lakers Face TV Crisis As Charter’s Spectrum SportsNet Halts $200M Annual Rights Payments",
+   "link": "https://deadline.com/2026/12/los-angeles-lakers-tv-crisis-charter-spectrum-sportsnet-local-sports-rights-1237250173/",
+   "summary": "The collapse of the regional sports network business, years in the making, is finally hitting home with the Los Angeles Lakers. The NBA franchise, which is in the process of being bought by former Disney CEO Bob Iger and investor Josh Kushner for a record $12.5 billion, has one of the industry’s most lucrative RSN […]",
+   "source": "Deadline",
+   "author": "Dade Hayes",
+   "published": "2026-12-15T01:59:45+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ff594adb5cf083c7",
+   "title": "Snoop Dogg & Roc Nation’s Lenny S. Join South Florida-Set Hip-Hop Feature ‘Savage Lands’ As Executive Producers",
+   "link": "https://deadline.com/2026/12/snoop-dogg-lenny-s-savage-lands-executive-producers-1237249690/",
+   "summary": "EXCLUSIVE: Snoop Dogg and Roc Nation executive Lenny “Lenny S.” Santiago have joined Savage Lands, a South Florida-set feature about hip-hop culture, as executive producers. The film’s synopsis reads: Savage Lands follows a volatile young rapper and an aspiring filmmaker as they force their way through South Florida’s underground music scene, disrupting the reign of […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-14T22:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "44997fba53b28866",
+   "title": "‘The Gilded Age’s Kelley Curran Signs With Paradigm",
+   "link": "https://deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899/",
+   "summary": "EXCLUSIVE: Kelley Curran has signed with Paradigm for representation. She gained recognition for her portrayal of Enid Turner, later Mrs. Winterton, and now Enid van Rhijn on the hit HBO period drama The Gilded Age, currently airing its fourth season on Sunday nights. She made her debut as Turner, the ambitious lady’s maid to Bertha […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-14T21:50:55+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "fe8d7a50d09c4692",
+   "title": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3",
+   "link": "https://deadline.com/2026/12/high-potential-season-3-judy-greer-esai-morales-tone-bell-1237249920/",
+   "summary": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. High Potential follows a single mom with an exceptional mind (Olson), whose […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-14T21:42:32+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7f6e75858cc3dfd0",
+   "title": "Alex Okuliar Named Skydance’s Head of Litigation",
+   "link": "https://www.hollywoodreporter.com/business/business-news/alex-okuliar-named-skydances-head-litigation-1236776278/",
+   "summary": "The lawyer worked with Skydance legal chief Makan Delrahim at the Justice Department.",
+   "source": "THR",
+   "author": "Winston Cho",
+   "published": "2026-12-14T21:15:23+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b0232cf8ea9b3c02",
+   "title": "‘Star Trek’ Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
+   "link": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/",
+   "summary": "Alex Kurtzman is exiting his longtime home at CBS Studios and his position as the head of the “Star Trek” franchise on TV, Variety has learned. Kurtzman and his Secret Hideout production banner’s current overall deal with CBS Studios runs until the end of 2026. Upon the conclusion of the deal, he will be free […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-14T21:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8e191a3b1f6d01d9",
+   "title": "Tammy Golihew Exits as Amazon MGM Studios’ Head of Corporate and Series Communications",
+   "link": "https://variety.com/2026/biz/news/tammy-golihew-amazon-mgm-studios-communications-exit-1236954394/",
+   "summary": "Tammy Golihew has exited her role as head of global content and communications for Amazon MGM Studios. Golihew has been on medical leave for the past few months, and her departure had been expected. It was confirmed Monday by Dan Berger, Amazon’s PR chief. “Tammy has been an invaluable resource and partner for me since […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-14T20:57:45+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "94cc2817275a5707",
+   "title": "Alex Okuliar To Join Skydance As Head Of Litigation",
+   "link": "https://deadline.com/2026/12/alex-okuliar-skydance-litigation-1237249881/",
+   "summary": "Alex Okuliar has been named the EVP, deputy general counsel and head of litigation for Skydance Corp., where he will oversee litigation, including that involving intellectual property, employment law and competition. Okuliar previously served under Skydance’s chief legal officer, Makan Delrahim, when Delrahim led the Justice Department’s Antitrust Division in President Donald Trump’s first term. [",
+   "source": "Deadline",
+   "author": "Ted Johnson",
+   "published": "2026-12-14T20:32:04+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "dab7fdc802148240",
+   "title": "‘Spider-Verse’ Star Shameik Moore Signs with IAG, Untitled (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/spider-verse-star-shameik-moore-signs-with-iag-untitled-1236776220/",
+   "summary": "He'll wrap the role of Mile Morales with next year's 'Beyond the Spider-Verse.'",
+   "source": "THR",
+   "author": "Borys Kit",
+   "published": "2026-12-14T20:31:49+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "854f65e105e0a6b8",
+   "title": "Artists Equity Partners With Luis Gerardo And Gerardo Gatica’s Cine Vaquero To Develop Two Original Films",
+   "link": "https://deadline.com/2026/12/artists-equity-partnership-cine-vaquero-films-1237249821/",
+   "summary": "EXCLUSIVE: Ben Affleck and Matt Damon’s independent studio Artists Equity has partnered with Cine Vaquero — the production company led by Mexican actor, director and producer Luis Gerardo Méndez and Mexican producer Gerardo Gatica — to develop two original films. The films are an Untitled Project to be written and directed by Gaz Alazraki (Father […]",
+   "source": "Deadline",
+   "author": "Dessi Gomez",
+   "published": "2026-12-14T20:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "445600e6fb5b63d9",
+   "title": "‘High Potential’ Sets Judy Greer, Duff Goldman, Esai Morales and More as Season 3 Guest Stars",
+   "link": "https://variety.com/2026/tv/news/high-potential-judy-greer-duff-goldman-esai-morales-1236974108/",
+   "summary": "“High Potential” has added 10 guest stars to the cast of its third season: Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill. Kaitlin Olson stars in “High Potential” as Morgan Gillory, “a single mom with an exceptional mind, whose unconventional knack for […]",
+   "source": "Variety",
+   "author": "Selome Hailu",
+   "published": "2026-12-14T20:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0dcb4e0a3a6bb418",
+   "title": "Skydance Hires Alex Okuliar, Morrison Foerster’s Antitrust Co-Chair and Former Trump DOJ Official, as Head of Litigation",
+   "link": "https://variety.com/2026/biz/news/skydance-alex-okuliar-head-of-litigation-1236974184/",
+   "summary": "Skydance, formed through the merger of Paramount and Warner Bros. Discovery, named Alex Okuliar executive vice president, deputy general counsel and head of litigation. Okuliar reports to Makan Delrahim, Skydance’s chief legal officer. In the role, Okuliar will oversee the company’s global litigation, including matters involving intellectual property, employment law and competition. Okuliar joins ",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-14T19:49:53+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3e96fcad9308a246",
+   "title": "Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount",
+   "link": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
+   "summary": "EXCLUSIVE: We can tell you that Oscar winner Gore Verbinski is attached to direct an entirely new take on The Saint for Paramount, based on a pitch the Rango and Pirates of the Caribbean filmmaker brought to the studio. Patrick Aison, who wrote Prey and Predator: Badlands, will pen the screenplay. Producers are Lorenzo di […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-14T18:47:13+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "59921272761828cb",
+   "title": "Versant Expands Golf Reservation Business With Topgolf Deal",
+   "link": "https://www.hollywoodreporter.com/business/business-news/how-to-reserve-topgolf-bay-time-golfnow-verant-partnership-1236776006/",
+   "summary": "The company's tee-time marketplace GolfNow inked a deal to book bays at indoor golf venues operated by TopGolf.",
+   "source": "THR",
+   "author": "Tony Maglio",
+   "published": "2026-12-14T18:32:05+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1a1f2799cc4a2f9c",
+   "title": "CAA Signs ‘Baylen Out Loud’s Baylen Dupree-Dooley",
+   "link": "https://deadline.com/2026/12/baylen-dupree-dooley-signs-caa-1237248779/",
+   "summary": "EXCLUSIVE: CAA has signed Baylen Dupree-Dooley, the star of TLC’s hit unscripted series Baylen Out Loud, for representation. A television personality, digital creator and disability advocate, Dupree-Dooley’s series chronicles her life as a young woman living with Tourette syndrome as she navigates adulthood, relationships and independence. The show was TLC’s highest-rated freshman cable series in ",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-14T18:30:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "50c8a4492ff76162",
+   "title": "Paramount Renews Multiyear First-Look Deal With Lorenzo Di Bonaventura",
+   "link": "https://deadline.com/2026/12/paramount-lorenzo-di-bonaventura-transformers-deal-1237249703/",
+   "summary": "EXCLUSIVE: Paramount Pictures has re-upped its first-look deal with longtime Transformers and G.I. Joe producer Lorenzo di Bonaventura. Those franchises have grossed a combined $6.1 billion worldwide. When Paramount co-chairs Dana Goldberg and Josh Greenstein arrived on the lot, they made reinvigorating the studio’s marquee franchises a strategic priority, and di Bonaventura was always a […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-14T18:30:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "cd7c66524b845254",
+   "title": "Troy Aikman Reunites With Former Agent Josh Pyatt as His TV Future Remains Unclear",
+   "link": "https://www.hollywoodreporter.com/business/business-news/troy-aikman-new-agent-win-sports-josh-pyatt-caa-1236776055/",
+   "summary": "Aikman will be co-represented by Pyatt's WIN and CAA moving forward, with the apparent end of his ESPN career looming after the Super Bowl.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-14T18:17:07+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b8d98c1b1f2ad56a",
+   "title": "AMC’s Dan McDermott Reveals 3 New ‘The Walking Dead’ Series & Eric McCormack Acorn TV Show, Talks Netflix Deal & Being “Studio-Driven” Company",
+   "link": "https://deadline.com/2026/12/amc-dan-mcdermott-the-walking-dead-new-shows-interview-1237241789/",
+   "summary": "EXCLUSIVE: This year marks the 20th anniversary since AMC entered the original scripted space with the 2006 limited series Broken Trail. AMC was not the first basic cable network to do so but it was the quickest learner, launching two of the most acclaimed series of the last two decades within its first two years […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-14T18:15:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ec8cd2d78d5f97f8",
+   "title": "‘The Walking Dead’: AMC Orders Anime Series, Eyes Negan Spinoff With Jeffrey Dean Morgan & Gen-Z Offshoot As ‘Dead City’ Ends After 3 Seasons",
+   "link": "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/",
+   "summary": "EXCLUSIVE: The Walking Dead franchise is tripling down on a fan favorite from the original series while expanding the universe into a new genre, a new continent, and a new generation. The three projects — an anime series, currently in production with a two-season order, a Nagan spinoff and a Gen-Z sequel, both in development, […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-14T18:15:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c0cc67d26ce9be86",
+   "title": "Jim Gaffigan Co-Writes, Will Star In Youth Baseball Comedy ‘Cooperstown’",
+   "link": "https://deadline.com/2026/12/jim-gaffigan-to-star-cooperstown-comedy-1237249712/",
+   "summary": "EXCLUSIVE: Comedian Jim Gaffigan has co-written and will star in Cooperstown, a youth baseball comedy being packaged by Revue Studios. Cooperstown follows a reluctant dad who must take his 12-year-old son to a weeklong baseball tournament and finds himself trapped among overzealous team parents, only to discover that connecting with his growing son might require […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-14T18:00:44+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "74d469443a968c06",
+   "title": "Ms. Pat Sets Second Netflix Stand-Up Special ‘Matriarch’",
+   "link": "https://deadline.com/2026/12/ms-pat-new-netflix-special-matriarch-premiering-january-1237248790/",
+   "summary": "EXCLUSIVE: After taking to Netflix in 2022 to debut her first hour stand-up special, Y’all Wanna Hear Something Crazy, comedian Patricia “Ms. Pat” Williams-Lee is set to return to the streamer with her second hour, Matriarch, exec produced by fellow stand-up Ali Siddiq, on January 19. A former inner-city drug dealer turned successful comedian, producer […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-14T18:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "02d6177c03885151",
+   "title": "Chelsey Summey Joins Universal Film As SVP Global Communications",
+   "link": "https://deadline.com/2026/12/universal-chelsey-summey-1237249671/",
+   "summary": "Universal has hired Chelsey Summey as their new SVP of Global Communications. In her new role, Summey will serve as a key strategic advisor to Universal Film’s longstanding leadership team. Summey will report directly to Cindy Gardner, EVP of NBCUniversal West Coast, and she will lead the external comms strategy while shaping and advancing the […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-14T18:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c8b5e4c24c1fb7eb",
+   "title": "Willa Fitzgerald To Star In ‘River’ Director Josh Giuliano’s Next Film ‘Occupant’ For Focus Features And Blumhouse Atomic",
+   "link": "https://deadline.com/2026/12/willa-fitzgerald-river-director-josh-giulianos-occupant-1237248996/",
+   "summary": "EXCLUSIVE: Willa Fitzgerald is set to star in Occupant, director Josh Giuliano’s feature film for Focus Features, Blumhouse Atomic, Divide/Conquer and Spooky Pictures. She joins Kingsley Ben-Adir in the pic. Universal and Blumhouse scooped up Giuliano’s River from IFC for $10 million. The pic bows on January 15, 2027. Mum’s the word on Occupant‘s storyline. […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-14T18:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "90180c8f93d2f6d7",
+   "title": "‘The Retrievals’: Netflix Drama Series Rounds Out Cast With 7",
+   "link": "https://deadline.com/2026/12/the-retrievals-cast-netflix-drama-series-emily-meade-1237249516/",
+   "summary": "Netflix has rounded out cast for The Retrievals, with Hettienne Park (The Last of Us, Disclosure Day), Emily Meade (Tell Me Lies, The Deuce), Shaunette Renée Wilson (The 99ers, Indiana Jones and the Dial of Destiny), Nana Mensah (The Diplomat, Presumed Innocent), Ben Shenkman (Love Story, Billions), Nora Zehetner (Grosse Pointe Garden Society, The Right […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-14T18:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4879db97b6965b11",
+   "title": "Universal Names Chelsey Summey SVP of Global Communications",
+   "link": "https://www.hollywoodreporter.com/business/business-news/universal-chelsey-sumney-svp-communications-1236776022/",
+   "summary": "Summey joins Uni from Warner Bros.",
+   "source": "THR",
+   "author": "Mia Galuppo",
+   "published": "2026-12-14T18:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "4b7561c083abdd44",
    "title": "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
@@ -714,8 +1233,8 @@
    "published": "2026-12-14T11:25:15+00:00",
    "found": "2026-12-14T17:38:10.805736+00:00",
    "tags": [
-    "Writers & Directors",
-    "Agents & Managers"
+    "Agents & Managers",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -2836,6 +3355,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "17aa8f682cdc0eca",
+   "title": "Sundance 2027 Lineup: Full List Of Movies At Festival",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMeWZ4V01kT3lRQzZXY0EtcDNyeFM2RlBsTklFQXdOU19URjltX2dBWlRRc0dHVTNsTzZkT3BuWFJ4NFhuUklyZG1CNW1oQ2VJLW5MdkNKY3hmcDE3OElVRVNxY2l6dzRVTGZ3U1dwYkdzR3Y4dDRV?oc=5",
+   "summary": "Sundance 2027 Lineup: Full List Of Movies At Festival Deadline",
+   "source": "Deadline",
+   "author": "",
+   "published": "2026-12-09T17:00:00+00:00",
+   "found": "2026-12-15T14:06:21.908423+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Chris Manley"
+   ]
   },
   {
    "id": "b71ce87addaa51c5",
@@ -9254,527 +9788,6 @@
    "found": "2026-11-24T17:54:23.942691+00:00",
    "tags": [
     "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d6983cc6d4f89486",
-   "title": "Sasha Velour’s ‘Travesty’ Sets Off-Broadway Debut (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/lifestyle/arts/sasha-velour-travesty-off-broadway-debut-1236760638/",
-   "summary": "Marking the 'RuPaul's Drag Race' winner's first off-Broadway showing, Feb. 28 will be opening night.",
-   "source": "THR",
-   "author": "McKinley Franklin",
-   "published": "2026-11-24T14:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5c32a085b52b8ab1",
-   "title": "‘SNL’ Heads to France With Canal+, NBCUniversal Unveiling Cast and Manu Payet as First Host (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/global/snl-heads-france-canal-nbcuniversal-cast-manu-payet-1236956855/",
-   "summary": "“Saturday Night Live” is getting a French makeover, with comedian and actor Manu Payet set to host the inaugural episode on Dec. 19. Titled “SNL France,” the new French adaptation will air on pay-TV channel Canal+, which has broadcast the original American “SNL” for more than a decade. The 52-minute episode will air live in […]",
-   "source": "Variety",
-   "author": "Elskes",
-   "published": "2026-11-24T13:37:36+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2bf7a77360160e6b",
-   "title": "Netflix Sets ‘March Of The Jaguars’ Release, Narrated By Fernanda Torres & Its First Wildlife Film Out Of Latin America: Watch Trailer",
-   "link": "https://deadline.com/2026/11/netflix-march-of-the-jaguars-wildlife-film-fernanda-torres-1237232478/",
-   "summary": "EXCLUSIVE: Netflix Brazil has set a release date for March of the Jaguars, the streamer’s first wildlife documentary out of Latin America. The feature doc was created and produced in Brazil and is made by Alexandre Soullier and Emmanuel Priou, winner of the 2006 Oscar for Best Documentary Feature for March of the Penguins. Deadline […]",
-   "source": "Deadline",
-   "author": "Stewart Clarke",
-   "published": "2026-11-24T12:40:44+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e4284a4a428052a1",
-   "title": "Hayu FanFest Toronto 2026 Cast: ‘Real Housewives Of London’s Karen Loderick-Peace, ‘RHOBH’s Erika Jayne, ‘Summer House’s Kyle Cooke & More",
-   "link": "https://deadline.com/2026/11/hayu-fanfest-toronto-2026-cast-real-housewives-summer-house-1237232397/",
-   "summary": "Hayu is taking its FanFest to Toronto in 2027 and has unveiled the full cast lineup attending the event. Following her viral “low-budget vagina” phrase from The Real Housewives of London, fans of Karen Loderick-Peace will have the opportunity to meet her in person alongside Real Housewives of Beverly Hills star Erika Jayne, Summer House’s […]",
-   "source": "Deadline",
-   "author": "Armando Tinoco",
-   "published": "2026-11-24T12:30:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "bb46728e41592286",
-   "title": "Australian Film Festival of India Returns After COVID-19 Pause, Launches Co-Production Bootcamps as Treaty Takes Effect (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/markets-festivals/australian-film-festival-india-returns-co-production-bootcamps-1236956837/",
-   "summary": "The Australian Film Festival of India (AFFI) is back after a COVID-era hiatus, staging screenings across Indian cities through Dec. 22 alongside a new industry strand aimed at pulling Indian producers and investors toward Australia as the India-Australia Audio Visual Co-Production Treaty takes effect. AFFI made its debut in Mumbai in 2011, backed by Hugh […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-24T10:55:04+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ac5b6134acc69647",
-   "title": "Veteran Entertainment, Media & Brand Execs Join Forces To Launch The Unlabelled Alliance",
-   "link": "https://deadline.com/2026/11/unlabelled-alliance-launched-industry-veterans-1237231687/",
-   "summary": "EXCLUSIVE: Veteran execs from the media, entertainment and brand sectors have teamed up to launch an all-purpose advisory coalition, we can reveal. The Unlabelled Alliance comprises ex-UTA and Fremantle branded chief Sam Glynne, 7Wonder founder and TV producer Liza Abbott, Somethin’ Else director and audio industry veteran Steve Ackerman, Gleam Futures founder and creator economy […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-24T10:34:49+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "295c46c68a8bd33b",
-   "title": "‘MobLand’ Adds ‘The Forsytes’ Actor Gregg Sulkin For Season 3",
-   "link": "https://deadline.com/2026/11/mobland-gregg-sulkin-season-3-paramount-1237232411/",
-   "summary": "EXCLUSIVE: Paramount+ began rolling cameras on Season 3 of MobLand last week — and now the gangland drama has added a new recruit. Gregg Sulkin, the British actor known for Wizards of Waverly Place and who recently joined the cast of the PBS Masterpiece series The Forsytes, will take on a recurring role on MobLand. Details of Sulkin’s […]",
-   "source": "Deadline",
-   "author": "Jake Kanter",
-   "published": "2026-11-24T08:41:43+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3afcb4721ca10048",
-   "title": "Sky New Zealand Sets ‘I Will Find You: The Search For Alysha Hanin’ True Crime Series From Woodcut International & Our Story",
-   "link": "https://deadline.com/2026/11/sky-new-zealand-alysha-hanin-true-crime-series-1237231491/",
-   "summary": "EXCLUSIVE: An upcoming three-part true crime series out of the UK and New Zealand will investigate the 2002 disappearance of mother and model Alysha Hanin. Sky New Zealand has greenlit I Will Find You: The Search For Alysha Hanin from local producer Our Story and the UK-based Woodcut International, which has picked up international distribution […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-24T07:30:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "733e17c18e182d45",
-   "title": "Hila Klein Exits ‘H3 Podcast’ Following Ethan Klein Affair: ‘I’m Devastated That Things Have Come to This’",
-   "link": "https://variety.com/2026/digital/news/hila-klein-exits-h3-podcast-ethan-klein-affair-1236956758/",
-   "summary": "Hila Klein is officially exiting the “H3 Podcast” a month after it was revealed that her co-host and husband, Ethan Klein, had been having a six-month affair. The news follows Hila’s October announcement that the show would be on an “indefinite hiatus” amid the scandal’s fallout. On Monday, Hila posted on the show’s Instagram announcing […]",
-   "source": "Variety",
-   "author": "Payton Turkeltaub",
-   "published": "2026-11-24T05:36:19+00:00",
-   "found": "2026-11-24T05:39:10.578352+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "76c20ea4d1d8f078",
-   "title": "Berlinale Alum Sreemoyee Singh’s WAVES Film Bazaar Selection ‘Fireflowers,’ About a Mother’s Lost Singing Voice, Boards Dutch Co-Producer (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/markets-festivals/waves-film-bazaar-doc-fireflowers-dutch-co-producer-1236956745/",
-   "summary": "Indian filmmaker Sreemoyee Singh’s personal documentary “Fireflowers,” about a mother who lost her singing voice after her husband died, has added Dutch outfit New Amsterdam Film Company, through Sander Verdonk, as co-producer. The project is also among the selections at this year’s WAVES Film Bazaar, the market component of the International Film Festival of India […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-24T04:58:03+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8aabe6e16b6c3963",
-   "title": "Skydance Products & Publishing Chief Josh Silverman Sets Exec Team And Reveals A Departure",
-   "link": "https://deadline.com/2026/11/skydance-products-publishing-chief-sets-executive-team-1237232267/",
-   "summary": "Josh Silverman, President of Global Products & Publishing for Skydance, has set the division’s senior leadership team and announced the departure of one high-level executive. Since the close of the $110 billion merger of Paramount and Warner Bros. Discovery last month, which created the new iteration of Skydance, senior execs across the company have announced […]",
-   "source": "Deadline",
-   "author": "Dade Hayes",
-   "published": "2026-11-24T03:56:13+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "fdba76f3856d888c",
-   "title": "“Not True”: Antoine Fuqua Alleged Gun Assault Of Bar Manager Over Daughter Rebuked By Reps",
-   "link": "https://deadline.com/2026/11/antoine-fuqua-assault-denied-1237232104/",
-   "summary": "Accusations in a recently filed assault and battery complaint against Antoine Fuqua from a Hollywood assistant bar manager got a concise and blunt response today from the Michael director’s rep. “What’s claimed in that filing about Antoine is not true,” publicist Allan Nierob told Deadline Monday. The PMK Entertainment boss wouldn’t add more, but it […]",
-   "source": "Deadline",
-   "author": "Dominic Patten",
-   "published": "2026-11-24T01:50:35+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5fd733753ae07dbd",
-   "title": "‘Hooters: The Movie’ Sets Owen Patrick Joyner, Kyle Clark & Audrey Trullinger",
-   "link": "https://deadline.com/2026/11/hooters-the-movie-sets-cast-1237232108/",
-   "summary": "EXCLUSIVE: Hooters: The Movie is officially open for business, meaning cameras are rolling in the Tampa Bay, Florida area with Owen Patrick Joyner, Kyle Clark and Audrey Trullinger starring in the origin story of the chicken wing chain. Pic follows lifelong friends Ted and Lenny (Joyner and Clark) who unexpectedly build a restaurant empire. What […]",
-   "source": "Deadline",
-   "author": "Anthonypauldalessandro",
-   "published": "2026-11-24T01:41:15+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b2f2ca85fd19d3a4",
-   "title": "‘Michael’ Director Antoine Fuqua Accused of Assault, Battery by L.A. Bar Manager",
-   "link": "https://variety.com/2026/film/news/michael-director-antoine-fuqua-sued-assault-battery-1236956526/",
-   "summary": "“Michael” director Antoine Fuqua has been accused of assault, battery and intentional infliction of emotional distress by a Los Angeles bar manager following an incident back in February during which Fuqua allegedly pulled a gun on and struck the employee in the head. In a 10-page civil claim filed Friday in the Los Angeles Superior […]",
-   "source": "Variety",
-   "author": "Payton Turkeltaub",
-   "published": "2026-11-23T23:44:21+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b6d347531087c205",
-   "title": "Music Industry Moves: Gram Parsons Estate Signs With Peermusic; Roger Miller Posthumously Inducted Into Songwriters Hall of Fame",
-   "link": "https://variety.com/2026/music/news/gram-parsons-estate-signs-with-peermusic-1236956337/",
-   "summary": "Peermusic has signed a publishing deal for the song catalog of Gram Parsons and will assume worldwide administration, it was announced last week by Peermusic CEO Mary Megan Peer and U.S./ Canada president Jamie Cerreta. Perhaps more than any other artist, Parsons — who was inducted posthumously into the Rock & Roll Hall of Fame […]",
-   "source": "Variety",
-   "author": "Jem Aswad",
-   "published": "2026-11-23T22:20:13+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "88f67d5cd355753e",
-   "title": "Dakota Johnson to Star and Produce Relationship Dramedy ‘Tell Me Everything’ for Lionsgate",
-   "link": "https://variety.com/2026/film/news/dakota-johnson-tell-me-everything-lionsgate-spec-sale-1236956258/",
-   "summary": "Dakota Johnson is set to star in and produce the relationship-dramedy “Tell Me Everything” for Lionsgate. The studio landed rights to the hot title in a competitive spec sale with multiple preemptive offers. Gaelyn Golde (Netflix’s “Saturn Return,” Hulu’s “Chad Powers”) penned the script and will executive produce the film. In “Tell Me Everything,” Johnson […]",
-   "source": "Variety",
-   "author": "Angelique Jackson",
-   "published": "2026-11-23T21:20:35+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "09e6172fce093294",
-   "title": "Lionsgate Lands Spec ‘Tell Me Everything’ With Dakota Johnson On Board To Star And Produce",
-   "link": "https://deadline.com/2026/11/dakota-johnson-tell-me-everything-lionsgate-1237231777/",
-   "summary": "EXCLUSIVE: Following a competitive auction, Lionsgate has landed the rights to the relationship-dramedy Tell Me Everything with Dakota Johnson attached to star and produce. The package had multiple offers with Lionsgate coming in with the winning bid last week. In the film, when a celebrity couple’s therapist runs into marital troubles of her own, she […]",
-   "source": "Deadline",
-   "author": "Justin Kroll",
-   "published": "2026-11-23T21:00:00+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "44dba6d5051641bc",
-   "title": "‘SNL’ Sets Timothée Chalamet and Robert De Niro as Final Hosts of 2026",
-   "link": "https://variety.com/2026/tv/news/snl-next-hosts-timothee-chalamet-robert-de-niro-1236956234/",
-   "summary": "“Saturday Night Live” is closing out the year with hosts Robert De Niro and Timothée Chalamet. De Niro will headline “SNL” for the fourth time on Dec. 12 with musical guest Slayyyter, who makes her debut at Studio 8H. Chalamet will return to “SNL” for the fourth time to host the Christmas episode on Dec. […]",
-   "source": "Variety",
-   "author": "Ethan Shanfeld",
-   "published": "2026-11-23T21:00:00+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b91fa038ebd77adc",
-   "title": "‘Ted Lasso’ Lands Season 5 Renewal at Apple TV",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/ted-lasso-renewed-season-5-apple-tv-1236761387/",
-   "summary": "The Emmy-winning comedy shifted its focus to a women's soccer team in its fourth season.",
-   "source": "THR",
-   "author": "Rick Porter",
-   "published": "2026-11-23T20:31:19+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "da7deee10888c8af",
-   "title": "Ray McKinnon Joins AMC NASCAR Drama Series ‘Thunder Road’",
-   "link": "https://deadline.com/2026/11/ray-mckinnon-amc-nascar-series-thunder-road-1237231832/",
-   "summary": "EXCLUSIVE: Ray McKinnon has joined the recurring cast of AMC’s NASCAR drama series Thunder Road, from John Fusco. The series will debut on AMC and AMC+ in 2027. McKinnon will play Benton Hale, who is as comfortable as a deacon at a church picnic — as he should be, given his standing in the infamous, […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-11-23T20:21:03+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "38195cb7ffb889ed",
-   "title": "Sadie Sandler to Star in Netflix Horror Movie ‘Malibu’ From Vertigo, Happy Madison (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/sadie-sandler-netflix-horror-malibu-vertigo-happy-madison-1236761327/",
-   "summary": "Room 101 also produces director Tod \"Kip\" Williams' feature about a dog-sitting gig gone wrong.",
-   "source": "THR",
-   "author": "Ryan Gajewski",
-   "published": "2026-11-23T20:15:51+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1f0b1987d24bc9d4",
-   "title": "Reliant Talent Adds Jason Zenowich, Kyle Levinson, Rick Ferrell & Michelle Romeo As Agents",
-   "link": "https://deadline.com/2026/11/reliant-talent-agency-jason-zenowich-kyle-levinson-rick-ferrell-michelle-romeo-1237231857/",
-   "summary": "EXCLUSIVE: Reliant Talent Agency has added four new agents across their talent, touring and corporate departments. On the talent theatrical side, the company has hired veteran talent agent Jason Zenowich who has worked at ICM, A3 and most recently the Kohner Agency. Zenowich will be located in Los Angeles and will bring a majority of […]",
-   "source": "Deadline",
-   "author": "Anthonypauldalessandro",
-   "published": "2026-11-23T20:02:26+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "6ea351ba02e3166b",
-   "title": "FX’s ‘Seven Sisters’ Drama Series Casts Rodrigo Santoro As Recurring",
-   "link": "https://deadline.com/2026/11/rodrigo-santoro-seven-sisters-fx-cast-elizabeth-olsen-1237231782/",
-   "summary": "EXCLUSIVE: Rodrigo Santoro (Westworld, 300) has been tapped for a major recurring role opposite Elizabeth Olsen in FX’s upcoming drama series Seven Sisters, Deadline has learned. From writer Will Arbery, director Sean Durkin and producer Garrett Basch, in addition to Olsen, Seven Sisters also stars Cristin Milioti, J. Smith-Cameron, Odessa Young, Zoë Winters, Meredith Hagner, […]",
-   "source": "Deadline",
-   "author": "Denise Petski",
-   "published": "2026-11-23T20:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "758ffb3693e782e3",
-   "title": "Imax To Screen Super Bowl In Deal With Disney, NFL",
-   "link": "https://deadline.com/2026/11/imax-screening-super-bowl-lxi-disney-espn-nfl-1237231653/",
-   "summary": "Imax, ESPN, Disney and the National Football League have reached a partnership to bring the Super Bowl to the giant screen for the first time, giving fans “a new, larger-than-life way to experience America’s biggest sporting event.” The game, set for February 14, is the first Super Bowl in ESPN’s 47-year history. The partners plan […]",
-   "source": "Deadline",
-   "author": "Jillg366",
-   "published": "2026-11-23T19:00:00+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "be63082c0838de0e",
-   "title": "‘Upgraded 2’ Adds Aimee Carrero, Rachel Matthews, Andrew Schulz & Saoirse Monica Jackson",
-   "link": "https://deadline.com/2026/11/upgraded-2-aimee-carrero-rachel-matthews-1237231725/",
-   "summary": "EXCLUSIVE: Upgraded 2 is rounding out its cast with the four additional Upgraded stars returning to their original roles: Aimee Carrero (Your Friends and Neighbors), Rachel Matthews (Frozen II), Andrew Schulz (Street Fighter), and Saoirse Monica Jackson (Derry Girls). They join the previously announced returning star and producer Camila Mendes, Leslie Bibb, and Marisa Tomei. […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-11-23T19:00:00+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d4203cea63609d36",
-   "title": "Untitled Signs ‘The Hunting Wives,’ ‘I Will Find You’ Director Maggie Kiley",
-   "link": "https://deadline.com/2026/11/maggie-kiley-hunting-wives-signs-untitled-1237231737/",
-   "summary": "EXCLUSIVE: Maggie Kiley, a director on the popular Netflix series The Hunting Wives and I Will Find You, has signed with Untitled for representation in all areas. Recently, Kiley directed the Season 2 premiere and two additional episodes of The Hunting Wives, an adaptation of the May Cobb novel which returns on November 26. The […]",
-   "source": "Deadline",
-   "author": "Matthewgrobar",
-   "published": "2026-11-23T18:13:16+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "62b24408a5d85577",
-   "title": "Jimmy Jenkins’s ‘God With Us,’ Starring Rotimi & Lil Rel Howery, Lands PVOD Release",
-   "link": "https://deadline.com/2026/11/jimmy-jenkins-god-with-us-rotimi-lil-rel-howery-pvod-1237231734/",
-   "summary": "EXCLUSIVE: God With Us, the latest feature from independent filmmaker Jimmy Jenkins, will be available to rent and purchase on PVOD platforms from December 1. The film, a modern American twist on the nativity story, lands on PVOD platforms after a booming performance on a limited theatrical release via Variance Films in partnership with Blue […]",
-   "source": "Deadline",
-   "author": "Zac Ntim",
-   "published": "2026-11-23T18:08:08+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2bfd894cf4a269d5",
-   "title": "Steven Spielberg to Direct Paul Thomas Anderson-Penned ‘Heart in Winter,’ Set to Star Jessie Buckley, Cillian Murphy, Mark Rylance",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/steven-spielberg-the-heart-in-winter-paul-thomas-anderson-1236761238/",
-   "summary": "Focus Features is developing the feature that is based on author Kevin Barry's 2024 Western novel.",
-   "source": "THR",
-   "author": "Ryan Gajewski",
-   "published": "2026-11-23T18:05:47+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8c6248b5feec1a7a",
-   "title": "UTA to Host Creators Summit For Next Generation of Agents",
-   "link": "https://www.hollywoodreporter.com/business/business-news/uta-creators-summit-1236759971/",
-   "summary": "The summit follows UTA’s appointment of seven agents to its Creators Leadership Team, as well as its efforts to bring in the next generation of talent.",
-   "source": "THR",
-   "author": "Caitlin Huston",
-   "published": "2026-11-23T18:00:00+00:00",
-   "found": "2026-11-24T05:22:11.311438+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a3e77f7d6d04725a",
-   "title": "‘Shōgun’ Star Hiroyuki Sanada Joins Destin Daniel Cretton’s ‘Naruto’ At Lionsgate",
-   "link": "https://deadline.com/2026/11/shogun-hiroyuki-sanada-destin-daniel-cretton-naruto-movie-1237231404/",
-   "summary": "EXCLUSIVE: Lionsgate is in final negotiations with Hiroyuki Sanada to play the role of Hiruzen Sarutobi in its upcoming live-action film Naruto. Destin Daniel Cretton will write and direct the pic. Charles Melton is also in talks to star. Lionsgate had no comment. Sony Pictures is a co-financier on the film. Avi Arad, Ari Arad, […]",
-   "source": "Deadline",
-   "author": "Justin Kroll",
-   "published": "2026-11-23T18:00:00+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ee2790f7f51b242c",
-   "title": "Shawn Levy’s 21 Laps Inks First Look Film Deal At Sony Pictures",
-   "link": "https://deadline.com/2026/11/shawn-levy-sony-21-laps-deal-1237231675/",
-   "summary": "Following his new TV deal at Disney’s 20th Television, Shawn Levy and his 21 Laps has landed an overall feature deal at Sony Pictures. We hear that the Culver City studio was very aggressive about landing the Deadpool & Wolverine and Star Wars: Starfighter filmmaker, and notched the deal in a competitive process. 21 Laps […]",
-   "source": "Deadline",
-   "author": "Anthonypauldalessandro",
-   "published": "2026-11-23T18:00:00+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "858cb0add947287f",
-   "title": "James Marsden-Led Apple Series ‘Disavowed’ Adds Four To Cast",
-   "link": "https://deadline.com/2026/11/james-marsden-disavowed-cast-apple-tv-julia-jones-1237231128/",
-   "summary": "EXCLUSIVE: Apple TV has rounded out the cast of Disavowed, its upcoming thriller series, adding Julia Jones (Dexter: New Blood, The Weight), Leila Farzad (I Hate Suzie, Two Weeks in August), Michael Landes (Cruel Summer, The Offer) and Pip Torrens (The Crown, War) in recurring roles. Character details are being kept under wraps. Starring and […]",
-   "source": "Deadline",
-   "author": "Denise Petski",
-   "published": "2026-11-23T18:00:00+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "806fccc6213d0904",
-   "title": "Kasi Lemmons Adapting Nike Exec Larry Miller’s ‘JUMP: My Secret Journey From The Streets To The Boardroom’ For Scott Budnick’s 1Community",
-   "link": "https://deadline.com/2026/11/kasi-lemmons-adapting-jump-larry-miller-memoir-1community-1237231715/",
-   "summary": "EXCLUSIVE: Kasi Lemmons, the director of the Oscar-nominated Harriet Tubman biopic Harriet and TriStar’s Whitney Houston: I Wanna Dance with Somebody, has been tapped to adapt an executive memoir for Scott Budnick’s 1Community. The book, by former Nike Jordan Brand chairman Larry Miller and daughter Laila Lacy, is titled JUMP: My Secret Journey from the […]",
-   "source": "Deadline",
-   "author": "Matthewgrobar",
-   "published": "2026-11-23T17:53:54+00:00",
-   "found": "2026-11-24T05:34:29.440818+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
    ],
    "business": true,
    "people": []
