@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:06:21.908423+00:00",
+ "updated": "2026-12-16T07:00:31.289945+00:00",
  "people": [
   {
    "name": "",
@@ -335,13 +335,14 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 52,
+ "search_cursor": 54,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
   "13eb7ff74db5d319",
   "176c2d51593f3b73",
   "17aa8f682cdc0eca",
+  "1e17276d3d9cfc7b",
   "3144c4ad210552b4",
   "3c9633f9384d202b",
   "3ea9410e1aa8c847",
@@ -372,6 +373,431 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "8e920ca8f4fdbf7b",
+   "title": "Robert Downey Jr. Receives Star On Walk Of Fame & Assembles ‘Avengers: Doomsday’ Cast, Jodie Foster, Jon Favreau & More (PHOTOS)",
+   "link": "https://deadline.com/gallery/robert-downey-jr-star-hollywood-walk-of-fame-avengers-doomsday-photos/",
+   "summary": "Robert Downey Jr. was honored with a star on the Hollywood Walk of Fame and assembled the Avengers: Doomsday cast, who were there to celebrate him. Pedro Pascal, Anthony Mackie, Chris Hemsworth, Vanessa Kirby, and Chris Evans attended the ceremony honoring their Marvel Cinematic Universe co-star. Guests also included Jodie Foster, Jon Favreau, Marvel Studios head Kevin […]",
+   "source": "Deadline",
+   "author": "Armando Tinoco",
+   "published": "2026-12-16T02:30:41+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8976582a347b4d23",
+   "title": "So.Gay’s Interview Series ‘Gay Street’ Launches Season 2 (EXCLUSIVE)",
+   "link": "https://variety.com/2026/digital/columns/so-gay-season-2-gay-street-1236976002/",
+   "summary": "So.Gay has launched Season 2 of its street interview series “Gay Street.” “Gay Street” is hosted by So.Gay senior brand manager Ethan Dancyger and features interviews with young LGBTQ+ creators, artists and influencers. Season 1’s more than 20 guests included “Dancing With the Stars” pro Ezra Sosa, creator couple Dyllan and Troy and influencers Louis […]",
+   "source": "Variety",
+   "author": "Marc Malkin",
+   "published": "2026-12-15T23:23:32+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "708629b6bb7532e8",
+   "title": "Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura",
+   "link": "https://variety.com/2026/tv/news/tim-baltz-comedy-series-layover-luke-wilson-tom-segura-1236976037/",
+   "summary": "Tim Baltz, Luke Wilson and Tom Segura will star in a new half-hour comedy series, “Layover,” created by Baltz and currently in production in Austin. The series, which hails from Segura’s Casa Tres Entertainment and Fox Creator Studios, is set in Cream City Tap, a bar and grill at the far end of the Milwaukee […]",
+   "source": "Variety",
+   "author": "Ethan Shanfeld",
+   "published": "2026-12-15T23:00:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b6cc602b07697c20",
+   "title": "Veteran Studio Execs Sam Brown And Dustin Thomason Launch New Banner Curiosity Media; Sign First Look Film Deal With Lionsgate",
+   "link": "https://deadline.com/2026/12/sam-brown-dustin-thomason-curiosity-media-lionsgate-1237250817/",
+   "summary": "EXCLUSIVE: Sam Brown, a longtime New Line Cinema executive and former President of STX, and Dustin Thomason, prolific television writer-producer, have launched their new banner Curiosity Media, a new film and television financing and production company focused on concept-driven, audience-first entertainment. Curiosity will develop, produce, and finance film and television across genres at discipli",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-15T22:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "038667268d696d02",
+   "title": "How Noah Kahan and His Manager Are Rallying the Music Industry to Curb Ticket Scalpers",
+   "link": "https://www.hollywoodreporter.com/music/music-industry-news/noah-kahan-ticket-scalper-laws-manager-interview-1236776235/",
+   "summary": "Since Kahan endorsed a Massachusetts bill to cap ticket resale prices, his manager Drew Simmons has recruited more than 50 managers in the fight, bringing superstars like Olivia Rodrigo and Chappell Roan in support.",
+   "source": "THR",
+   "author": "Ethan Millman",
+   "published": "2026-12-15T22:00:14+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "15ed6dffb9bc72dc",
+   "title": "‘Spaceship Earth’ Pilot Casts Alixandra Fuchs & Robert Buckley",
+   "link": "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094/",
+   "summary": "EXCLUSIVE: Alixandra Fuchs (IT: Welcome to Derry) and Robert Buckley (One Tree Hill, iZombie) have joined the cast of the Disney+ pilot Spaceship Earth inspired by the Disney World EPCOT attraction of the same name. From Jason Fuchs (IT: Welcome to Derry) and Michael Waldron (Loki): When a mission to avert an imminent global cataclysm […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-15T21:12:54+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "39484d73b34f0943",
+   "title": "Shawn Hatosy Joins Elisabeth Moss In ‘The Break-In’ Peacock Limited Series",
+   "link": "https://deadline.com/2026/12/shawn-hatosy-cast-elisabeth-moss-the-break-peacock-1237251066/",
+   "summary": "Shawn Hatosy is set to star opposite fellow Emmy winner Elisabeth Moss in The Break-In, Peacock’s new limited series written and executive produced by All Her Fault creator/executive producer Megan Gallagher and produced by Carnival Films, the company behind the hit Peacock limited series starring Sarah Snook. In The Break-In, adapted from the domestic mystery […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-15T20:31:12+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7f71189a0ce849e3",
+   "title": "‘The Pitt’ Star Shawn Hatosy Joins Elisabeth Moss in ‘The Break-In’ Limited Series at Peacock",
+   "link": "https://variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603/",
+   "summary": "Shawn Hatosy has joined the upcoming Peacock limited series “The Break-In,” Variety has learned. Hatosy will star alongside previously announced lead Elisabeth Moss. The show is based on the Katherine Faulkner novel of the same name and hails from much of the same team behind the Peacock series “All Her Fault.” The official logline for […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-15T20:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9d01b639aed02f78",
+   "title": "‘You Can See Everything’ Scores Spot On Oscar Documentary Shortlist, But Some Big Names Are Snubbed",
+   "link": "https://deadline.com/2026/12/oscar-documentary-shortlists-2027-1237251067/",
+   "summary": "You Can See Everything, the box office smash about Elizabeth Holmes, is safely through to the next round in Oscar competition after making the Documentary Feature shortlist. The film directed by Nathan Fielder and Lance Oppenheim has earned almost $125 million worldwide, but its innovative stylistic approach including the use of dramatizations with actress Amanda […]",
+   "source": "Deadline",
+   "author": "Matthew Carey",
+   "published": "2026-12-15T20:27:52+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "45b90e1ea6b1a80a",
+   "title": "‘Stillwater’ Casts Robert Bailey Jr., Jayson Warner Smith & Terrence Mann In Recurring Roles",
+   "link": "https://deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946/",
+   "summary": "EXCLUSIVE: Prime Video’s Stillwater has added Robert Bailey Jr. (For All Mankind, Pluribus), Jayson Warner Smith (The Walking Dead, Tulsa King), and Terrence Mann (Foundation, Best Medicine) in major recurring roles. The series, from Berlanti Productions, Warner Bros. Television and Skybound Entertainment, is based on the Skybound graphic novel by Chip Zdarsky and Ramón K […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-15T20:00:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "d53441332ffc19db",
+   "title": "Tom Burke And Jefferson Hall Join Zendaya In Alex Garland’s Next Film At A24",
+   "link": "https://deadline.com/2026/12/tom-burke-jefferson-hall-zendaya-alex-garland-a24-1237249935/",
+   "summary": "EXCLUSIVE: Tom Burke and Jefferson Hall have joined the cast of the new untitled sci-fi film written and directed by Alex Garland for A24, also starring Emma D’Arcy, Zendaya and Ben Whishaw. Plot details for Garland’s latest are being kept under wraps. Shooting next year, it’ll continue a long-standing relationship between filmmaker and studio. A24 […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-15T19:45:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "eafb97733ad700c9",
+   "title": "AI-Realized Faith-Based Film Heading to Theaters in Industry First as ‘Mr. Unknown’ Lands Distribution (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
+   "summary": "Lion Heart Distribution has acquired the TGA Productions film that features AI performers and environments, while the direction, writing and score were the product of human hands.",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-15T18:41:10+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "49b71efb992429a9",
+   "title": "L.A. Lakers Rip Charter, Saying Spectrum SportsNet Halting Rights Fee Payments “Amounts To Theft”",
+   "link": "https://deadline.com/2026/12/la-lakers-rips-charter-spectrum-sportsnet-rights-fees-1237250884/",
+   "summary": "The Los Angeles Lakers have returned fire in their fight with Charter Communications over the pay-TV giant’s decision to stop paying rights fees for the NBA team. In a letter to Charter on Tuesday, the Lakers told the company that it must honor the $200 million-a-year rights agreement, which runs through 2031-32. A source familiar […]",
+   "source": "Deadline",
+   "author": "Dade Hayes",
+   "published": "2026-12-15T18:19:17+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a567e1223a639752",
+   "title": "Paramount Joins Digital Feature Locker Movies Anywhere",
+   "link": "https://deadline.com/2026/12/paramount-movies-anywhere-1237250892/",
+   "summary": "EXCLUSIVE: Skydance’s Paramount Pictures is joining Disney owned and operated digital feature locker, Movies Anywhere. The U.S. digital movie locker brings consumers’ eligible movie purchases together in one place. Starting today, the new agreement with Movies Anywhere will make more than 200 Paramount Pictures titles available allowing consumers to access eligible films whether purchased through ",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-15T18:03:59+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6fecbdd21db70398",
+   "title": "DIRECTV Sets New ‘Premium Channel Add-Ons’ to Help Viewers Personalize Their Content",
+   "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/best-directv-premium-add-on-channels-list-price-details-1236446080/",
+   "summary": "While DIRECTV’s base streaming packages include more than 90+ channels, you can also add channels for movies, live sports and genre-based programming",
+   "source": "THR",
+   "author": "Tim Chan",
+   "published": "2026-12-15T18:02:11+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "be524630ac8fa6d2",
+   "title": "Aoife Hinds Signs With CAA",
+   "link": "https://deadline.com/2026/12/aoife-hinds-signs-caa-1237250672/",
+   "summary": "EXCLUSIVE: CAA has signed Aoife Hinds, the British actress recently seen in Alejandro G. Iñárritu’s Digger, for representation. In film, Hinds’ previous credits include John Crowley’s We Live in Time, alongside Florence Pugh and Andrew Garfield, Netflix’s Scoop, starring Billie Piper and Gillian Anderson, and Hulu’s Hellraiser, directed by David Bruckner, to name a few. […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-15T18:00:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ba72a601c2d01f13",
+   "title": "Starz Picks Up Season 2 Of ‘S.W.A.T. Exiles’",
+   "link": "https://deadline.com/2026/12/starz-season-2-swat-exiles-1237250167/",
+   "summary": "Hondo and his team are back after Starz acquired the second season of S.W.A.T. Exiles. Starz struck a deal with Sony Pictures Television, which renewed the show earlier this summer as part of its unorthodox approach to the spin-off. The cable network premiered the ten-episode drama series, which stars and is exec produced by Shemar […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-15T18:00:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0e7e7cdb1859bae6",
+   "title": "Carlyn Klebuc & Rachel Goldstein-Couto Exit ‘Heated Rivalry’ Network Bell Media To Form Water Tower Studios",
+   "link": "https://deadline.com/2026/12/water-tower-studios-launched-carlyn-klebuc-exits-bell-1237249845/",
+   "summary": "EXECUTIVE: We’ve got news about some big changes in Canada. Carlyn Klebuc and Rachel Goldstein-Couto, two of the executives behind Heated Rivalry, are exiting Bell Media to form Water Tower Studios. Klebuc is the founder and Goldstein-Couto joins her in a senior creative role. That’s triggered changes at Bell, with Veronica Graham and Mellisa Williamson […]",
+   "source": "Deadline",
+   "author": "Jesse Whittock",
+   "published": "2026-12-15T17:55:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6ec6f2b6bccaf846",
+   "title": "John Ortiz To Lead & Executive Produce Indie Feature ‘Papo’",
+   "link": "https://deadline.com/2026/12/john-ortiz-cast-indie-feature-papo-1237250129/",
+   "summary": "EXCLUSIVE: John Ortiz (Bad Monkey, American Fiction) has been cast in the title role of the independent film Papo, marking his first time leading a feature film in his three-decade-long career. Ortiz will also executive produce the project. Production is currently underway. David Morse (Mayor of Kingstown) and Thomas Antony Olajide (In Memorium) will also […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-15T17:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6ebd5c7ec1058fad",
+   "title": "Isabel May Signs With Brillstein Entertainment Partners",
+   "link": "https://deadline.com/2026/12/isabel-may-signs-brillstein-entertainment-partners-1237249781/",
+   "summary": "EXCLUSIVE: Actress Isabel May has signed with Brillstein Entertainment Partners for representation in all areas. May broke out as Elsa Dutton, the narrator and central character of Taylor Sheridan’s Paramount+ Western 1883, subsequently reprising the role in his series 1923. More recently, she’s been seen starring as Tatum Evans, daughter of Neve Campbell’s Sidney Prescott, […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-15T17:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0f463e8afe4a0f27",
+   "title": "‘The Family Plan 2’ & ‘Sex Education’ Actor Reda Elazouar Signs With Range",
+   "link": "https://deadline.com/2026/12/sex-education-star-reda-elazouar-signs-with-range-1237250634/",
+   "summary": "EXCLUSIVE: Range has signed British actor Reda Elazouar, known for Pirates, Sex Education and The Family Plan 2. Elazouar is known for his portrayal of Kidda in Reggie Yates’ directorial debut, Pirates, which premiered at SXSW in 2022 and earned him a place on the British Independent Film Awards’ Breakthrough Performance longlist. Around the same […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-15T16:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "76f75708f51e2dd6",
+   "title": "TFC Management Signs ‘The Hunger Games: Sunrise On The Reaping’s Molly McCann",
+   "link": "https://deadline.com/2026/12/molly-mccann-hunger-games-signs-tfc-management-1237250655/",
+   "summary": "EXCLUSIVE: Molly McCann, one of the young stars of The Hunger Games: Sunrise on the Reaping, has signed with TFC Management for representation in all areas. In the new Hunger Games film, released November 20, which has grossed over $555 million worldwide, McCann plays Louella McCoy, brave District 12 tribute and friend to Joseph Zada’s […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-15T16:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b7d9d33333fc9d84",
+   "title": "TIFF Cinematheque Sets William Greaves, Sharon Lockhart & Alain Gomis Retrospectives",
+   "link": "https://deadline.com/2026/12/tiff-william-greaves-sharon-lockhart-retrospective-1237250642/",
+   "summary": "TIFF Cinematheque will begin 2027 with a series of large-scale retrospectives on the work of William Greaves, Sharon Lockhart, Alain Gomis, and Roberto Rossellini. William Greaves: From These Roots, organized by TIFF Cinematheque Senior Curator Andréa Picard, will run from January 15 to 27, 2027. The retrospective follows the buzzy 2026 release of Greaves’ posthumous […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-15T16:00:50+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6999468e32a1a26a",
+   "title": "‘Red, White & Royal Wedding’ Sets Release Date At Prime Video",
+   "link": "https://deadline.com/2026/12/red-white-and-royal-wedding-release-date-prime-video-1237250622/",
+   "summary": "Just in time for Valentine’s Day. Amazon MGM Studios has set February 10 for the streaming premiere of Red, White & Royal Wedding on Prime Video, the sequel to its hit rom-com Red, White & Royal Blue, based on Casey McQuiston’s bestseller. In the follow-up, Prince Henry (Nicholas Galitzine) and Alex Claremont-Diaz (Taylor Zakhar Perez) […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-15T15:43:06+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "118c131cfc8e1eae",
+   "title": "Netflix Taps Kieran Culkin for “Unhinged” Holiday Marketing Campaign",
+   "link": "https://www.hollywoodreporter.com/business/digital/netflix-kieran-culkin-unhinged-holiday-ad-campaign-1236774307/",
+   "summary": "The 'Succession' star will guide viewers toward ... unexpected ... holiday movie and TV options.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-15T15:09:23+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "013270836bca0581",
+   "title": "‘Severance’ & ‘God Of War’ Actor Ólafur Darri Ólafsson Attached To Star In Satirical Comedy ‘Halo’d’ About Origins Of Hit Video Game",
+   "link": "https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460/",
+   "summary": "EXCLUSIVE: Severance actor Ólafur Darri Ólafsson, who will play Thor in Amazon’s upcoming God Of War series and Drago in How to Train Your Dragon 2, is attached to star in satirical comedy Halo’d, about Bungie, the original company behind smash video game Halo. The film charts the “story of how a small Chicago game […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-15T14:50:28+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7dc893300a610218",
+   "title": "Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix",
+   "link": "https://deadline.com/2026/12/keke-palmer-2027-actor-awards-host-1237250445/",
+   "summary": "Keke Palmer will host the 33rd annual Actor Awards, SAG-AFTRA’s annual awards ceremony, set for February 28, 2027 on Netflix. The news means the show, formerly known as the SAG Awards, will return to a hosted format for a third year in a row. Kristen Bell hosted the past two ceremonies and was the show’s […]",
+   "source": "Deadline",
+   "author": "Patrick Hipes",
+   "published": "2026-12-15T14:30:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "27b6f07bd4368feb",
    "title": "Eric Roberts Joins Social Media Stars Nina And Randa Nelson, Jeff Seid & Ana Saia For Latest Microdrama Project ‘The Enchanted Estate’",
@@ -6923,6 +7349,21 @@
    "people": []
   },
   {
+   "id": "1e17276d3d9cfc7b",
+   "title": "‘November 1963’ Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMFQ2S296ZFdiX1dEeDlJLWN6ZVJ3aGtYaWJoTmx3U3k2ZmtQUzRYTnlaclMtcDdTSVEtSWFzVTRLRVV2LUdWMzV6WWNqaUoyUUVvQk9LSXZHbUowX1pkcmpKMUxIY2FYUVNod3dkd216eU5IUGpkXzlka2tSeDhYX3NmMmJLNmhRTFRQZQ?oc=5",
+   "summary": "‘November 1963’ Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says — Unconvincingly — That the Mob Did It Variety",
+   "source": "Variety",
+   "author": "",
+   "published": "2026-12-03T08:00:00+00:00",
+   "found": "2026-12-16T07:00:31.289945+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
+  },
+  {
    "id": "5ea710ffc236b313",
    "title": "‘Scrubs’: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore",
    "link": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/",
@@ -9181,36 +9622,6 @@
    "people": []
   },
   {
-   "id": "ed672876daf48a21",
-   "title": "Lionsgate Play Sets ‘Eklavya’ As First AI-Led Series For Tiger TV",
-   "link": "https://deadline.com/2026/11/lionsgate-play-eklavya-ai-series-tiger-tv-1237232555/",
-   "summary": "EXCLUSIVE: Lionsgate Play is setting its first AI-led original series, Eklavya. The series, based around Indian mythology, will feature Yug R.Ai, the AI actor character that Lionsgate Play CEO Rohit Jain recently unveiled. Above you can see a first-look image. It is based around an archer character from the Hindu epic Mahābhārata, and the plot […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-25T06:15:00+00:00",
-   "found": "2026-11-25T13:07:59.140140+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a03e4716f9ed2bb7",
-   "title": "‘Dancing With the Stars’ Names Historic Season 35 Winner: See All the Scores, Who Won",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/dwts-season-35-finale-winner-week-11-recap-scores-freestyle-1236762506/",
-   "summary": "Tatyana Ali, Ezra Frech, Amber Glenn, Maura Higgins and Connor Wood competed for their chance to win the Len Goodman Mirrorball Trophy.",
-   "source": "THR",
-   "author": "McKinley Franklin",
-   "published": "2026-11-25T00:58:00+00:00",
-   "found": "2026-11-25T13:07:59.140140+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
    "id": "759d86b1a1353798",
    "title": "Jackie Strause",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLR3N5eTRpVENLMUNfN25TeEV3aUNvRGoxSC0wYl9rbVEyVXBWTW9pSnAwWDBLYTRlRWpkNE5EbmppdElIVUltNmUxdG1kQWdQQjcxUmEzNG8zNFlHbHB2SldwaXpPQ2Zsa2JEdkQ1U3A?oc=5",
@@ -9224,573 +9635,6 @@
    "people": [
     "Jefferson White"
    ]
-  },
-  {
-   "id": "702a04143f06ca1d",
-   "title": "Steven Hack, ‘American Horror Story’ Actor and Original Cast Member of ‘Cats,’ Dies at 68",
-   "link": "https://variety.com/2026/film/people-news/steven-hack-dead-american-horror-story-cats-1236957417/",
-   "summary": "Steven Hack, an original cast member in the Broadway production of “Cats” who appeared in TV series including “American Horror Story,” died Nov. 19 in Los Angeles following a “sudden and unexpected cardiac event,” Interact Theatre Company confirmed on social media. He was 68. Hack performed and understudied in multiple roles in “Cats,” including Mungojerrie, […]",
-   "source": "Variety",
-   "author": "Isabelle Farina",
-   "published": "2026-11-24T21:53:08+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b5758cd50b287c0d",
-   "title": "Broadway Producers & Stagehands Union Reach Tentative Contract Deal, Avoiding Holiday Strike",
-   "link": "https://deadline.com/2026/11/broadway-producers-stagehands-union-deal-1237232887/",
-   "summary": "The Broadway League and IATSE Local One of theater workers have reached a tentative deal to avoid a strike that could have disrupted the lucrative holiday season. The agreement is pending ratification by union members. In a joint statement from the League and the union, the two sides announced “they have reached a tentative agreement, […]",
-   "source": "Deadline",
-   "author": "Greg Evans",
-   "published": "2026-11-24T21:38:59+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "dc4a5d477e1a954b",
-   "title": "Kelly Rowland Joins Hulu’s ‘Reasonable Doubt’ For Season 5",
-   "link": "https://deadline.com/2026/11/kelly-rowland-cast-hulu-reasonable-doubt-season-5-1237232824/",
-   "summary": "SPOILER ALERT: The following reveals major plot points from Hulu’s Reasonable Doubt‘s Season 4 finale titled “Moment of Clarity.” Hulu’s Reasonable Doubt has closed out its action-packed fourth season with a bloody good surprise: Kelly Rowland has joined the cast for Season 5. She portrays the character Demitra, a staffer on a mayoral campaign who […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-11-24T20:44:58+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c8df156eee60cabb",
-   "title": "Law Firm Ropes and Gray Expands Los Angeles Presence and Entertainment, Sports and Media Practice With Tom Ara, David Markman Hires",
-   "link": "https://variety.com/2026/biz/news/tom-ara-markman-ropes-and-gray-la-entertainment-sports-1236957128/",
-   "summary": "Law firm Ropes and Gray aims to significantly raise its profile in Los Angeles and in the entertainment and sports arena with the hiring of the transactional legal team lead by Tom Ara and David Markman. Ara and Markman are relocating to Ropes and Gray after having previously set up shop at Weil, Gotshal and […]",
-   "source": "Variety",
-   "author": "Cynthia Littleton",
-   "published": "2026-11-24T20:15:44+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "4f73747440d2a36c",
-   "title": "‘Namaslay’ Sets Streaming Release Date on Digital Platforms (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/namaslay-sets-streaming-release-date-1236956061/",
-   "summary": "The horror satire “Namaslay” will be available to stream on Apple TV, Amazon, Fandango at Home and Google Pay on Dec. 15. Directed by brothers Kanish Arhant-Sudhir and Rish Arhant-Sudhir, their feature film debut follows a grieving woman, Gayatri (Kirunthuja Srikanth-Talim), who is invited by her friend Judy (Angela Sant’Albano) to an upscale yoga studio […]",
-   "source": "Variety",
-   "author": "Isabelle Farina",
-   "published": "2026-11-24T20:15:00+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ab4298a926069577",
-   "title": "Done Deal! Netflix Buys Radford Studios For Almost $400M; Streamer Calls Purchase “A Meaningful New Investment In California’s Film Industry”",
-   "link": "https://deadline.com/2026/11/netflix-buys-radford-studios-1237232812/",
-   "summary": "Ted Sarandos has never hid his love for Old Hollywood, and now the Netflix co-CEO has a 55-acre and 98-year old piece of Tinseltown property. After months of negotiations, speculation and reporting by Deadline that things were moving ahead, Netflix has bought the iconic Radford Studio Center in Studio City. The anticipated auction of the […]",
-   "source": "Deadline",
-   "author": "Dominic Patten",
-   "published": "2026-11-24T20:14:29+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "21d43a5ffb9bc6d8",
-   "title": "Kevin Kline Boards ‘The Corrections’ at Netflix",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/kevin-kline-the-corrections-series-netflix-1236762398/",
-   "summary": "He'll star opposite Meryl Streep in the adaptation of Jonathan Franzen's novel.",
-   "source": "THR",
-   "author": "Rick Porter",
-   "published": "2026-11-24T20:00:24+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "44eb2f67502c1bb4",
-   "title": "‘Hexed’ Creatives on Telling a Modern-Day Witchcraft Story, Casting Hailee Steinfeld, and Their Favorite Easter Eggs",
-   "link": "https://variety.com/2026/artisans/features/hexed-witchcraft-hailee-steinfeld-easter-eggs-1236957060/",
-   "summary": "SPOILER ALERT: This story discusses mild plot points for “Hexed,” opening in theaters on Wednesday. Walt Disney Animation Studios’ 65th film “Hexed” tells the story of the hidden world of witches and how, throughout history, they have been misunderstood. At its heart, however, is a story of motherhood and the powerful bond between a mother […]",
-   "source": "Variety",
-   "author": "Jazztangcay",
-   "published": "2026-11-24T19:32:57+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "510f4ad4ffdc7d6e",
-   "title": "Imax Vet Craig Dehmel Joins Qube Cinema As Head Of Studio Relations",
-   "link": "https://deadline.com/2026/11/imax-craig-dehmel-qube-cinema-1237232749/",
-   "summary": "EXCLUSIVE: Theatrical tech, distribution and management corp Qube Cinema has hired Imax and 20th Century Fox distribution vet Craig Dehmel as their new Head of Studio Relations. Dehmel will be based in Los Angeles for Qube Wire, which has a global content distribution service which connects with over 7,000 theaters worldwide. In his new position, […]",
-   "source": "Deadline",
-   "author": "Anthonypauldalessandro",
-   "published": "2026-11-24T19:04:12+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "504f8f89725c2278",
-   "title": "Audible Is Less Than $1/Month For 3 Months With This Black Friday Deal",
-   "link": "https://variety.com/shop/audible-plus-deal-2-1235042889/",
-   "summary": "Audible has rolled out one of its steepest subscription discounts of the year ahead of Black Friday, bringing the price of its audiobook service down to less than a dollar a month. From now through Dec. 28, eligible subscribers can sign up for three months of Audible Standard for just 99 cents per month, down […]",
-   "source": "Variety",
-   "author": "",
-   "published": "2026-11-24T19:01:13+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ccba25ec40aac2c5",
-   "title": "Kevin Kline Joins Meryl Streep In Netflix’s ‘The Corrections’",
-   "link": "https://deadline.com/2026/11/the-corrections-netflix-meryl-streep-casts-kevin-kline-1237232653/",
-   "summary": "Academy Award winner Kevin Kline is set to star opposite the previously announced Meryl Streep in The Corrections, Netflix’s series adaptation of Jonathan Franzen’s National Book Award winner from Paramount Television Studios. Kline plays Alfred Lambert, the husband of Streep’s Enid Lambert. A once-powerful patriarch battling the afflictions of aging, Alfred is a man of […]",
-   "source": "Deadline",
-   "author": "Matthewgrobar",
-   "published": "2026-11-24T19:00:00+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "7f174d56ad14af33",
-   "title": "MS NOW Hosts ‘Disappointed’ Management Has Yet to Reach New WGA Union Deal Guaranteeing ‘Fair Wages’; Network Boss Rebecca Kutler Responds to Accusations",
-   "link": "https://variety.com/2026/tv/news/ms-now-hosts-disappointed-wga-union-deal-rebecca-kutler-memo-1236957154/",
-   "summary": "Rachel Maddow and more than a dozen other MS NOW on-air hosts signed a letter urging parent company Versant Media to reach a new deal with unionized employees affiliated with WGA East that ensures “fair wages and protections,” before their previous agreement expires Dec. 3. Rebecca Kutler, MS NOW’s president, responded to their complaints in […]",
-   "source": "Variety",
-   "author": "Todd Spangler",
-   "published": "2026-11-24T18:56:56+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "bbbb2510400942f3",
-   "title": "MS NOW Hosts Sign On To Letter Urging Adoption Of “Fair” WGAE Contract; Network Says Talks Are Ongoing And “Constructive”",
-   "link": "https://deadline.com/2026/11/ms-now-hosts-union-contract-wgae-1237232694/",
-   "summary": "The Writers Guild of America, East said that a number of MS NOW hosts — including Rachel Maddow, Jen Psaki, Chris Hayes and Nicolle Wallace — have signed on to a letter of solidarity urging the network to adopt a new contract that expands representation and boosts annual and minimum wage increases to keep pace […]",
-   "source": "Deadline",
-   "author": "Ted Johnson",
-   "published": "2026-11-24T18:51:45+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "55b6e3209054cf04",
-   "title": "‘Aquamarine’ Gets Disney Series Greenlight; Emma Roberts & Jake McDorman To Reprise Film Roles & Exec Produce",
-   "link": "https://deadline.com/2026/11/aquamarine-disney-series-order-emma-roberts-jake-mcdorman-1237232575/",
-   "summary": "An adaptation of the 2006 film Aquamarine has been picked up to series at Disney+ and Disney Channel, Disney announced Tuesday. Ordered to pilot in June, Aquamarine stars Kenzi Richardson as Coral, alongside Briella Guiza (Mia), Theodore Dalton (August) and Annika Reese (Paige). Emma Roberts and Jake McDorman reprise their roles as Claire and Raymond, […]",
-   "source": "Deadline",
-   "author": "Denise Petski",
-   "published": "2026-11-24T18:30:00+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e89f9249ec93fcd8",
-   "title": "‘Aquamarine’ TV Series Greenlit at Disney+, Disney Channel",
-   "link": "https://variety.com/2026/tv/news/aquamarine-tv-series-disney-plus-emma-roberts-jake-mcdorman-1236957019/",
-   "summary": "Disney has officially picked up the series adaptation of “Aquamarine,” Variety has learned. The live-action series will air on both Disney Channel and Disney+. It was originally announced with a pilot order back in June. The series stars Kenzi Richardson, Briella Guiza, Theodore Dalton, and Annika Reese. Emma Roberts and Jake McDorman, who both starred […]",
-   "source": "Variety",
-   "author": "Joseph Otterson",
-   "published": "2026-11-24T18:30:00+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d77ef8752096e6ef",
-   "title": "Disney Greenlights ‘Aquamarine’ Series Inspired by the 2006 Mermaid Movie; Emma Roberts to Reprise Role and Exec Produce",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/disney-aquamarine-series-mermaid-movie-emma-roberts-cast-1236762173/",
-   "summary": "Kenzi Richardson stars in the live-action series. Along with Roberts, original star Jake McDorman and the film's director Elizabeth Allen Rosenbaum also are on board.",
-   "source": "THR",
-   "author": "Kimberly Nordyke",
-   "published": "2026-11-24T18:30:00+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a75961bc87714ca8",
-   "title": "‘The Rings of Power’ Officially Renewed for Season 4 With Showrunners Returning",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/the-rings-of-power-season-4-1236762209/",
-   "summary": "Prime Video is confirming the return of 'The Lord of the Rings' TV series ahead of the third season finale airing.",
-   "source": "THR",
-   "author": "James Hibberd",
-   "published": "2026-11-24T18:00:00+00:00",
-   "found": "2026-11-25T02:34:36.578274+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "63ea528bcd4fcf78",
-   "title": "Constance Wu, Macaulay Culkin, Ken Leung And Ethan Eng To Star In New A24 Film From Director Walter Woodman",
-   "link": "https://deadline.com/2026/11/constance-wu-macaulay-culkin-ethan-eng-a24-walter-woodman-1237232191/",
-   "summary": "EXCLUSIVE: A24 has assembled an all-star ensemble for Walter Woodman’s directorial debut as the studio has set Constance Wu, Macaulay Culkin, Ken Leung, Veronika Slowikowska, David Klein and Ethan Eng to join the untitled directorial debut of Woodman. The film will be produced by Shy Kids, Pressman Film, Esmail Corp. and A24 with Wooodman directing. […]",
-   "source": "Deadline",
-   "author": "Justin Kroll",
-   "published": "2026-11-24T17:30:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "0f740e9007c06a12",
-   "title": "Issa Rae’s Male Friendship HBO Comedy Pilot Casts Rafael Castillo, Branden Cook (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/news/issa-rae-hbo-comedy-pilot-rafael-castillo-branden-cook-1236956972/",
-   "summary": "Issa Rae’s new HBO comedy pilot has added two new cast members. Variety has learned exclusively that Rafael Castillo and Branden Cook are both joining the untitled half-hour pilot. They will appear alongside previously announced leads Dasan Frazier and Shane Paul McGhie. The pilot was originally picked up at HBO in August. The logline states […]",
-   "source": "Variety",
-   "author": "Joseph Otterson",
-   "published": "2026-11-24T17:30:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "360aac491fde2f00",
-   "title": "Jon Abrahams to Direct Survival Drama ‘Merry Christmas, Jay’ (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/jon-abrahams-merry-christmas-jay-1236956771/",
-   "summary": "“Scary Movie” and “Meet the Parents” star Jon Abrahams is set to direct “Merry Christmas, Jay,” a survival drama inspired by real-life mechanic Jay Withey, who saved 24 people during a deadly Christmas blizzard in 2022. Ryan March penned the film’s screenplay and will produce through Altruistic Films. Per the film’s description, “Merry Christmas, Jay” […]",
-   "source": "Variety",
-   "author": "Payton Turkeltaub",
-   "published": "2026-11-24T17:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c9ee04c2e116e72f",
-   "title": "Ariana Grande Sets Peacock Double Play With ‘Eternal Sunshine Tour’ Concert Film & Making-Of Doc",
-   "link": "https://deadline.com/2026/11/ariana-grande-peacock-special-eternal-sunshine-diaries-tour-1237232613/",
-   "summary": "Ariana Grande hit the concert trail this past summer for the first time in seven years, and she is giving fans a close-up look at the show and how she and her team prepped for it. The three-time Grammy winner has set two projects to stream on Peacock this month: documentary The Eternal Sunshine Diaries: […]",
-   "source": "Deadline",
-   "author": "Erik Pedersen",
-   "published": "2026-11-24T16:43:18+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "aa32e8471c55e48d",
-   "title": "Steven Hack Dies: Actor On ‘American Horror Story’, ‘Ratched’, ‘Marvel’s Agent Carter’, ‘General Hospital’; Original Cast Member Of Broadway’s ‘Cats’ Was 68",
-   "link": "https://deadline.com/2026/11/steven-hack-dead-1237232579/",
-   "summary": "Steven Hack, an original member of Broadway’s Cats and A Chorus Line who went on to gain numerous credits on stage as well as in such TV series and films as Thor: The Dark World, American Horror Story: 1984, Criminal Minds, Scrubs, Fresh Off The Boat, General Hospital and many more, died November 19 at […]",
-   "source": "Deadline",
-   "author": "Greg Evans",
-   "published": "2026-11-24T16:40:16+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "61f92d9a864e589b",
-   "title": "‘Tremembé’ Co-Writer Ullisses Campbell Lands Amazon MGM Overall Deal As Studio Expands Brazilian True Crime Slate",
-   "link": "https://deadline.com/2026/11/tremembe-ullisses-campbell-amazon-mgm-brazil-true-crime-1237232577/",
-   "summary": "EXCLUSIVE: Amazon MGM Studios has inked an overall deal with Ullisses Campbell, the award-winning Brazilian journalist and crime writer, as it digs deeper into the true crime genre in Brazil. Campbell is well-known in Brazil, and is one of the writers on Amazon MGM Studios’ prison drama Tremembé, which has been a hit for Prime […]",
-   "source": "Deadline",
-   "author": "Stewart Clarke",
-   "published": "2026-11-24T16:13:22+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "7bd4e6feb7850251",
-   "title": "Edinburgh-Winning ‘Skintown’ Director Kieron J. Walsh Signs With Artists First (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/global/skintown-director-kieron-j-walsh-signs-with-artists-first-1236957014/",
-   "summary": "Kieron J. Walsh, the Irish writer and director whose latest feature “Skintown” won the top prize at this year’s Edinburgh Film Festival, has been signed by Artists First, a Propagate Content company. Set against the backdrop of the 1994 IRA ceasefire, the drug-fueled and music-soaked “Skintown” follows two best friends as they’re about to jump […]",
-   "source": "Variety",
-   "author": "Alex Ritman",
-   "published": "2026-11-24T16:10:37+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "17a99124e77f4d6e",
-   "title": "Shannon Elizabeth to Star in and Produce Psychological Thriller ‘SweatBox’ (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/shannon-elizabeth-sweatbox-thriller-faith-knapp-lynn-kim-do-nicholas-alexander-1236956637/",
-   "summary": "Shannon Elizabeth is ready to frighten you again. Elizabeth (“American Pie,” “Love Actually”) is set to star in and produce “SweatBox,” a psychological thriller written and directed by Tim Donner. The actress, animal rights activist and creator, who kicked off her film career with the slasher “Jack Frost” and also featured in “Scary Movie,” “Thirteen […]",
-   "source": "Variety",
-   "author": "Marlow Stern",
-   "published": "2026-11-24T16:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "f6eb3ef8190a1cdb",
-   "title": "Sheryl Lee Ralph-Produced ‘Until Everyone Is Seen’ Sets World AIDS Day Premiere on Hulu (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/columns/sheryl-lee-ralph-until-everyone-is-seen-world-aids-day-premiere-hulu-1236956237/",
-   "summary": "The Sheryl Lee Ralph-produced television special “Until Everyone Is Seen” will premiere on World AIDS Day on Dec. 1 on Hulu. “Until Everyone Is Seen” chronicles efforts to support unhoused men and women living on the streets in major cities, including people with HIV and those who could benefit from HIV prevention measures. Filmed in […]",
-   "source": "Variety",
-   "author": "Marcmalkin",
-   "published": "2026-11-24T16:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "58bc7bc2a1616c0c",
-   "title": "Top MS NOW Hosts Sign Letter Urging Versant to Ink Deal With Writers Guild East Members (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/business/business-news/maddow-psaki-ms-now-open-letter-wga-east-deal-versant-1236762030/",
-   "summary": "Rachel Maddow, Chris Hayes, Jen Psaki and Lawrence O'Donnell are among the hosts that have signed the letter, while MS NOW chief Rebecca Kutler told staff 'Let me be clear: we support our employees' right to organize, to be represented, and to advocate for themselves.'",
-   "source": "THR",
-   "author": "Alex Weprin",
-   "published": "2026-11-24T16:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ef8a448444dee82b",
-   "title": "U2 Sets North American Stops On 2027 Stadium Tour; 2 LA Shows Planned",
-   "link": "https://deadline.com/2026/11/u2-2027-north-american-tour-1237232558/",
-   "summary": "U2 will kick off the North American leg of its “Carnaval De Luz Presents: The Greatest Show on Earth World Tour 2027″ this August in Miami, the group announced. The 15-stadium tour, with stops in the U.S. and Canada and featuring support acts Stephen Wilson Jr. and the War on Drugs, is currently set to […]",
-   "source": "Deadline",
-   "author": "Greg Evans",
-   "published": "2026-11-24T15:37:13+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "121c1f21bdbcff87",
-   "title": "Danny Burstein & Caroline Portu Among Cast Added To Ari Frenkel’s ‘See You On The Other Side’ As Production Wraps",
-   "link": "https://deadline.com/2026/11/danny-burstein-caroline-portu-join-see-you-on-other-side-1237232526/",
-   "summary": "EXCLUSIVE: Tony winner and record nine-time nominee Danny Burstein (Cupertino), Caroline Portu (Tony), Camrus Johnson (One Piece), Jetta Juriansz (Mistakes You Make Before You Die), Ori Laizer (Shababnikim), Liz Larsen (The Baltimorons) have joined the cast of indie feature See You on the Other Side from writer, director and actor Ari Frenkel (I’m A Virgo). […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-11-24T15:15:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "0df94c7bd1404f48",
-   "title": "YouTube True-Crime Channel Dr. Insanity Launches Podcast With Audioboom",
-   "link": "https://deadline.com/2026/11/youtube-true-crime-channel-dr-insanity-podcast-audioboom-1237232398/",
-   "summary": "Earlier this summer, Ed Simpson teamed with Content Partners to buy YouTube true-crime channel Dr. Insanity. Wonderloom Media, founded by Wheelhouse’s former chief strategy officer and the investment firm, is now launching a Dr. Insanity podcast. They have teamed with Audioboom on the project. Audioboom is behind podcasts including Pod Save America and The Tim […]",
-   "source": "Deadline",
-   "author": "Peterdeadline",
-   "published": "2026-11-24T15:00:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3ebfe96b11be02ae",
-   "title": "Indian Feature ‘Carretera Austral’ Lines Up Chilean Partner for Southern Chile Shoot (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/markets-festivals/indian-feature-carretera-austral-chilean-partner-praxia-1236956925/",
-   "summary": "Three friends from India take on one of the most remote roads on the planet in “Carretera Austral – A Journey to the End of the World,” a fiction feature that Mumbai-based Spherecho Productions plans to shoot in southern Chile with help from Chilean outfit Praxia Producciones. The two companies signed a letter of intent […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-24T14:51:28+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1ac4336557fbd8bb",
-   "title": "Jason Segel Boards ‘Meeting Your Maker,’ Short About a Suicidal TV Puppet, as Executive Producer (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/jason-segel-meeting-your-maker-short-film-executive-producer-1236761095/",
-   "summary": "Written and directed by Gregory J.M. Kasunich, the Oscar-qualified dark comedy short stars Jonathan Kite ('2 Broke Girls') and Otis, a depressed kids' TV puppet star who must confront his creator.",
-   "source": "THR",
-   "author": "Georg Szalai",
-   "published": "2026-11-24T14:45:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9ec33d06aa52d809",
-   "title": "Elev8on & French Wealth Manager Anato To Find European Investments For U.S. Stars",
-   "link": "https://deadline.com/2026/11/elev8on-anato-europe-investments-american-stars-1237232440/",
-   "summary": "EXCLUSIVE: Elev8on Management has spent years finding American talent routes on to European screens, and now its going help them build business empires there. The Paris-based talent management company has teamed with French wealth advisory Anato Gestion Privée to launch Elev8on Private, a division aimed at finding U.S. talent investment opportunities in Europe. We hear […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-24T14:43:35+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d3c0373e9eb50a57",
-   "title": "David Tennant Joins ‘The Four Seasons’ As Series Regular: “The Perfect Addition To Our Ensemble”",
-   "link": "https://deadline.com/2026/11/david-tennant-the-four-seasons-series-regular-gianpiero-s3-1237232014/",
-   "summary": "EXCLUSIVE: David Tennant’s cameo at the end of The Four Seasons‘ Season 2 finale was more than an amusing callback to the imaginary boyfriend Anne (Kerri Kenney-Silver) had conjured up earlier in the season — a lot more. While a Season 3 return for Tennant was expected after that cliffhanger, Deadline can reveal that the […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-11-24T14:30:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8aff1b78f4f4963d",
-   "title": "Matthew Lawrence, Madison Lawlor & Influencer Nick Champa Among Cast For Indie Comedy Pilot ‘Truck Or Treat’",
-   "link": "https://deadline.com/2026/11/matthew-lawrence-madison-lawlor-nick-champa-truck-or-treat-1237232485/",
-   "summary": "EXCLUSIVE: Matthew Lawrence (Boy Meets World) and Madison Lawlor (The Conjuring: Last Rites) are starring in the independent comedy pilot Truck or Treat, created by Olivia Blue (Theater is Dead). Principal photography on the U.S. project recently wrapped with cast also including Blue, Sean O’Bryan (Love, Victor), Jeanette O’Connor (The Pitt), Katherine Kendall (She Said), […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-11-24T14:30:00+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "394dbb4772d38bb3",
-   "title": "Skydance Products and Publishing Sets Leadership Team Under Josh Silverman",
-   "link": "https://www.hollywoodreporter.com/business/business-news/skydance-products-publishing-sets-leadership-josh-silverman-1236762013/",
-   "summary": "Silverman's team will add oversight of DC Comics, joining existing product and publishing leaders.",
-   "source": "THR",
-   "author": "Alex Weprin",
-   "published": "2026-11-24T14:25:56+00:00",
-   "found": "2026-11-24T17:54:23.942691+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "ecd3b491c726cc92",
