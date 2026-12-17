@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:06:09.061959+00:00",
+ "updated": "2026-12-17T22:52:13.041849+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 64,
+ "search_cursor": 66,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -374,6 +374,229 @@
  ],
  "items": [
   {
+   "id": "8f70591173ca405e",
+   "title": "Eddie Murphy’s ‘The Chairman’ Gets Peacock Series Order As John-Henry Butterworth & Georgia Lee Take Over As Drama’s Showrunners; Guy Ritchie Newly Aboard As Director-EP",
+   "link": "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
+   "summary": "Peacock has given a series order to its anticipated Eddie Murphy drama series The Chairman amid the emergence of new showrunners in John-Henry Butterworth (Ford v Ferrari) and Georgia Lee (Laird). The duo replaces Mad Men‘s Matthew Weiner, who exited the project in October. Per our sources, this was a creative decision made by Peacock, […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-17T22:30:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "dfec7456d9709c52",
+   "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
+   "link": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/",
+   "summary": "Peacock has officially greenlit the drama series “The Chairman” starring Eddie Murphy, Variety has learned. The show was first reported to be in the works at the streamer in October. Guy Ritchie has also come onboard to direct and executive produce, with John-Henry Butterworth and Georgia Lee set to write, showrun, and executive produce. Butterworth […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-17T22:30:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bb8c5f1dcc90d9d7",
+   "title": "HBO Orders ‘Sunken Meadow’ Pilot From Mac Smullen And North Road TV Studios With Antonio Campos Directing; LuckyChap Joining As Producers",
+   "link": "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/",
+   "summary": "EXCLUSIVE: HBO has given a pilot order to Sunken Meadow, an elevated horror series rooted in a dynamic family drama from writer Mac Smullen. The Beast In Me director Antonio Campos will direct, and Smullen and Campos will serve as co-showrunners and executive producers. Campos already had strong ties to the network after directing episodes […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-17T22:00:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b665e3413ab8ac0b",
+   "title": "Netflix Announces FIFA Men’s World Cup Deal; 2030 and 2034 Tournaments to Stream on All Subscriber Tiers in U.S.",
+   "link": "https://variety.com/2026/tv/news/netflix-announces-fifa-men-world-cup-deal-2030-2034-1236978381/",
+   "summary": "Netflix has confirmed that it’s going big on the beautiful game — announcing a landmark pact for U.S. rights to the 2030 and 2034 men’s FIFA World Cup tournaments. The deal is Netflix’s biggest ever in sports: The company will pay nearly $4 billion for the U.S. English- and Spanish-language media rights to the two […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-17T22:00:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8f881de239317fd6",
+   "title": "Netflix Pledges Free Access to 2030 World Cup via Watch Parties as Sports Mega Deal Becomes Official",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/netflix-pledges-free-access-world-cup-watch-parties-deal-1236779521/",
+   "summary": "The streaming service will make the global soccer event available across all of its tiers in English and Spanish, producing a slew of supporting programming in the process.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-17T22:00:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f76996018d093de1",
+   "title": "Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez and Loki Olin Cast in Prime Video’s ‘Rally’",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/prime-video-rally-casts-six-actors-julie-plec-tennis-1236779541/",
+   "summary": "The drama series, set at an elite tennis academy, hails from YA darling Julie Plec and Universal Television in association with Entertainment 360 and Amazon MGM Studios.",
+   "source": "THR",
+   "author": "Nicole Fell",
+   "published": "2026-12-17T21:41:14+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8ded9af11e0f9541",
+   "title": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089/",
+   "summary": "“Elsbeth” has added a few more suspects in Season 4. Ben Platt, Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars. According to the character descriptions, “Ben Platt stars as Byron Reed, a rich young man who wants to be a rock star so bad, he buys a band. Unfortunately, […]",
+   "source": "Variety",
+   "author": "Ethan Shanfeld",
+   "published": "2026-12-17T21:00:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "96284a05f769b59e",
+   "title": "Julie Plec’s Prime Video YA Tennis Series ‘Rally’ Sets Cast: Sonia Ammar, Asha Banks, Fernando Lindez, Shak Benjamin, Oliver Edis & Loki Olin",
+   "link": "https://deadline.com/gallery/rally-cast-sonia-ammar-asha-banks-fernando-lindezfirst-look-photos/",
+   "summary": "EXCLUSIVE: Sonia Ammar (Megalopolis, Scream), Asha Banks (My Fault: London, A Good Girl’s Guide to Murder), Shak Benjamin (Untitled Damien Chazelle Project, Sex Education), Oliver Edis (Breakers, Stuck Up & Stupid), Fernando Lindez (The Last Sunrise, Dímelo en secreto), and Loki Olin (Egg Baby) are set to star in Rally, Prime Video’s upcoming drama series […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-17T20:47:39+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e42a29a6467a149a",
+   "title": "Léa Seydoux Cast in ‘Heatwave’ Limited Series at Hulu",
+   "link": "https://variety.com/2026/tv/news/lea-seydoux-heatwave-hulu-1236978305/",
+   "summary": "Léa Seydoux has been cast in “Heatwave,” an upcoming limited series at Hulu. The series is set in Ibiza and follows “the buried secrets of two families on a life-changing vacation,” according to the official logline, which continues: “The series lays bare the knotty conflicts of midlife through the eyes of two couples — Daisy […]",
+   "source": "Variety",
+   "author": "Selome Hailu",
+   "published": "2026-12-17T20:20:24+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "24bdb2d59c3bb2fb",
+   "title": "J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros",
+   "link": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
+   "summary": "EXCLUSIVE: Oscar-nominated filmmaker J.A. Bayona is set to direct and produce the feature take of bestselling Japanese manga series, Attack on Titan for Warner Bros. The Kodansha-published, Hajime Isayama-created IP is a dark fantasy, set in a post apocalypse where humanity is battling for its existence against giant, man-eating humanoids called Titans. It’s a struggle […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-17T20:15:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b16f6856dfe0700d",
+   "title": "Leá Seydoux To Star In Hulu Limited Series ‘Heatwave’",
+   "link": "https://deadline.com/2026/12/lea-seydoux-heatwave-limited-series-hulu-1237252806/",
+   "summary": "EXCLUSIVE: In her first TV starring role, award-winning French actress Leá Seydoux is set to lead the cast of Hulu’s limited series Heatwave, created, written and executive produced by Anna Symon, creator of the ITV/CW series Joan. Set on the idyllic island of Ibiza, Heatwave violently explodes the buried secrets of two families on a […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-17T20:00:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "dd396a4fa5d3b373",
+   "title": "Hill Harper Joins USA Network’s ‘Diplomatic Immunity’ As Series Regular",
+   "link": "https://deadline.com/2026/12/hill-harper-cast-usa-network-diplomatic-immunity-series-1237253362/",
+   "summary": "EXCLUSIVE: Hill Harper has joined the series regular cast of the new USA Network series Diplomatic Immunity, joining the previously announced lead Grant Gustin. He will play the role of Ambassador Jeffrey Lake, the U.S. Ambassador to Italy. The hour-long medical drama, written by Matt Corman and Chris Ord (Covert Affairs, Daredevil: Born Again), follows […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-17T19:34:15+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c4febc368878d987",
+   "title": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years",
+   "link": "https://variety.com/2026/tv/news/jimmy-kimmel-late-night-deal-twilight-years-1236978071/",
+   "summary": "Jimmy Kimmel’s return for another year of late-night antics at ABC isn’t the laughing matter people might think it is. In order to keep “Jimmy Kimmel Live” going through the end of the 2027-2028 season, the host agreed to cut both the show’s budget and his salary, according to two people familiar with the matter. […]",
+   "source": "Variety",
+   "author": "Brian Steinberg",
+   "published": "2026-12-17T19:20:12+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ec44a45eef918fe3",
+   "title": "‘Being Heumann’ Casting Directors Bernard Telsey and Adam Caldwell on Building an Authentic Ensemble of Disabled Actors",
+   "link": "https://variety.com/2026/artisans/awards/being-heumann-casting-disabled-actors-2-1236977881/",
+   "summary": "When Siân Heder approached casting directors Bernard Telsey and Adam Caldwell with her latest project, “Being Heumann,” they didn’t hesitate — they were in. Caldwell says Heder urged them to read the script first. The film, based on the true story of pioneering disabled rights activist Judy Heumann, takes place in 1977’s San Francisco. Heumann […]",
+   "source": "Variety",
+   "author": "Jazz Tangcay",
+   "published": "2026-12-17T19:15:00+00:00",
+   "found": "2026-12-17T22:52:13.041849+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "0c58ccfb9857ef19",
    "title": "Matthew McConaughey Sets Rom-Com Return to Play President for Netflix’s ‘Affairs of State’ With Rosamund Pike",
    "link": "https://www.hollywoodreporter.com/movies/movie-news/matthew-mcconaughey-rom-com-netflix-affairs-of-state-pike-1236779401/",
@@ -383,8 +606,8 @@
    "published": "2026-12-17T19:00:33+00:00",
    "found": "2026-12-17T19:06:09.061959+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -524,8 +747,8 @@
    "published": "2026-12-17T18:00:00+00:00",
    "found": "2026-12-17T19:06:09.061959+00:00",
    "tags": [
-    "Writers & Directors",
-    "Casting"
+    "Casting",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -761,9 +984,9 @@
    "published": "2026-12-17T16:05:00+00:00",
    "found": "2026-12-17T19:06:09.061959+00:00",
    "tags": [
-    "Writers & Directors",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
