@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:23:34.422808+00:00",
+ "updated": "2026-12-17T19:06:09.061959+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 62,
+ "search_cursor": 64,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -374,6 +374,431 @@
  ],
  "items": [
   {
+   "id": "0c58ccfb9857ef19",
+   "title": "Matthew McConaughey Sets Rom-Com Return to Play President for Netflix’s ‘Affairs of State’ With Rosamund Pike",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/matthew-mcconaughey-rom-com-netflix-affairs-of-state-pike-1236779401/",
+   "summary": "Emma Holly Jones helms the feature from a script by former Obama staffer Pat Cunnane.",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-17T19:00:33+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "81f2dd1f56c6ecd3",
+   "title": "NBCUniversal and National Wildlife Federation Partner to Create Green Spaces for Students as Part of NBC100 Celebration",
+   "link": "https://variety.com/2026/tv/news/nbcuniversal-national-wildlife-federation-green-spaces-1236978121/",
+   "summary": "NBCUniversal and the National Wildlife Federation are partnering to cultivate lasting green spaces for students in honor of the network’s 100-year anniversary. The effort builds on NWF’s Schoolyard Habitats program, which provides schools with the resources, expertise and support that allows them to transform outdoor spaces into thriving habitats where students can learn, explore and […]",
+   "source": "Variety",
+   "author": "Isabelle Farina",
+   "published": "2026-12-17T18:21:02+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e4bb18faa89d7d60",
+   "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break",
+   "link": "https://deadline.com/2026/12/matthew-mcconaughey-rosamund-pike-affairs-of-state-1237252944/",
+   "summary": "EXCLUSIVE: Matthew McConaughey and Rosamund Pike are sending us into 2027 in style, as sources tell Deadline Netflix has landed the package Affairs of State that has McConaughey and Pike set to play the leader of the free world and the British Prime Minister. Emma Holly Jones is directing from a script by former Obama […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-17T18:15:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "98eed5906a6df781",
+   "title": "Emma Watts Signs First-Look Producing Deal at Paramount",
+   "link": "https://variety.com/2026/film/news/emma-watts-paramount-first-look-producing-deal-1236978056/",
+   "summary": "Veteran producer and executive Emma Watts is returning to Paramount Pictures with a first-look producing deal. Under the agreement, Watts will develop and produce feature films for the studio under her Wattsco banner. The pact follows the Nov. release of “Ebenezer,” which she produced for the studio. Directed by Ti West and starring Johnny Depp, […]",
+   "source": "Variety",
+   "author": "Angelique Jackson",
+   "published": "2026-12-17T18:02:01+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a5864e20f6c99a5f",
+   "title": "‘The Beast In Me’ Adds John Ales, Julia Chan, Lou Diamond Phillips & Blake DeLong To Season 2 Cast",
+   "link": "https://deadline.com/2026/12/the-beast-in-me-john-ales-julia-chan-cast-season-2-1237252511/",
+   "summary": "EXCLUSIVE: John Ales (Black Rabbit, Euphoria), Julia Chan (Ripple, Archive 81), Lou Diamond Phillips (Keep Quiet, The Chair Company) and Blake DeLong (When They See Us, The United States vs. Billie Holiday) are set to recur on Season 2 of Netflix’s The Beast In Me, which is currently in production in New York. They join […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-17T18:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "607abb1b244eaaad",
+   "title": "‘POV’ Acquires ‘Cutting Through Rocks,’ Sets Broadcast Premiere For Oscar-Nominated Story Of Iranian Woman Who Shatters Norms",
+   "link": "https://deadline.com/2026/12/cutting-through-rocks-pov-acquisition-1237252722/",
+   "summary": "EXCLUSIVE: POV has acquired the Oscar-nominated documentary Cutting Through Rocks as part of its continuing 39th season on public television. The film directed by Sara Khaki and Mohammadreza Eyni will make its broadcast premiere on POV on Monday, February 1 and will be available to stream until May 1 on pbs.org and the PBS App. […]",
+   "source": "Deadline",
+   "author": "Matthew Carey",
+   "published": "2026-12-17T18:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "85046ab6fdbc5c02",
+   "title": "Carrie Coon Joins ‘The Corrections’ Netflix Series",
+   "link": "https://deadline.com/2026/12/carrie-coon-cast-the-corrections-netflix-1237252657/",
+   "summary": "After assembling a big-name main cast around lead Meryl Streep, Netflix has moved on to filling the recurring ranks on The Corrections, starting with another A-lister. Carrie Coon (The Gilded Age, The Liberation) has been tapped as recurring on the limited series based on Jonathan Franzen’s bestselling 2001 novel. On the Paramount Television Studios production, […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-17T18:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "786661853a00df96",
+   "title": "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
+   "link": "https://variety.com/2026/tv/news/gilded-age-carrie-coon-the-corrections-series-netflix-1236977894/",
+   "summary": "Carrie Coon is set for a recurring guest star role in the Netflix limited series adaptation of “The Corrections,” Variety has learned. Coon will appear in the adaptation of the Jonathan Franzen novel alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, Ebon Moss-Bachrach, and Sarah Pidgeon. The logline describes the show as […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-17T18:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "329c1de163c9fb1e",
+   "title": "‘Rockford Files’ Reboot Adds Sean Taylor, Eric Roberts, Dan Lauria, Carmen Salta in Guest Roles (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/rockford-files-reboot-guest-stars-eric-roberts-dan-lauria-1236977941/",
+   "summary": "The “Rockford Files” reboot at NBC has added four guest stars, Variety has learned exclusively. Sean Taylor (“How to Date Again,” “Neighbors”), Eric Roberts (“Runaway Train,” “The Pope of Greenwich Village”), Dan Lauria (“The Wonder Years,” “This Is Us”) and Carmen Salta (“Law & Order: Organized Crime,” “Manifest”) have all joined the highly-anticipated reboot of […]",
+   "source": "Variety",
+   "author": "Joe Otterson",
+   "published": "2026-12-17T18:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2dc5e4373f2975a0",
+   "title": "Netflix’s ‘Corrections’ Adaptation Adds Carrie Coon",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/carrie-coon-the-corrections-netflix-cast-1236779330/",
+   "summary": "The 'Gilded Age' star will have a recurring role in the star-studded series based on Jonathan Franzen's novel.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-17T18:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "dfa5dcefbaf81928",
+   "title": "Emma Watts Signs First-Look Producing Deal with Paramount",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/emma-watts-signs-first-look-producing-deal-paramount-1236779374/",
+   "summary": "The move comes after the former studio exec produced 'Ebenezer' for Paramount.",
+   "source": "THR",
+   "author": "Borys Kit",
+   "published": "2026-12-17T17:55:11+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ec77f208a99a9519",
+   "title": "David McKenna Joins A24 Horror Movie ‘No One Is Coming’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/david-mckenna-a24-horror-movie-no-one-is-coming-1236977460/",
+   "summary": "David McKenna has joined the cast of Ronan Corrigan’s horror film “No One Is Coming” from A24, Variety can reveal exclusively. A character description for McKenna, as well as plot details for “No One Is Coming,” remain under wraps. The young Irish actor joins previously announced cast members Louis McCartney, Jessica Reynolds, Sky Yang and […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-17T17:45:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ea27d458c8ced52c",
+   "title": "Emma Watts Signs First-Look Producing Deal With Paramount Pictures",
+   "link": "https://deadline.com/2026/12/paramount-emma-watts-producing-deal-1237253248/",
+   "summary": "EXCLUSIVE: Veteran film executive and Ebenezer producer Emma Watts has inked a first-look deal with Paramount Pictures, under which her Wattsco will develop and produce features films for the studio. The deal follows the success of the Johnny Depp-starring, Ti West directed Ebenezer, which Watts produced for Paramount, and has grossed over $145M worldwide to […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-17T17:30:40+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "64fe0a7341974b58",
+   "title": "Olivia Wilde to Receive Creative Impact in Directing Award, Join Kering’s Women in Motion at Palm Springs International Film Festival",
+   "link": "https://variety.com/2026/biz/news/olivia-wilde-honored-palm-springs-intl-film-festival-1236977438/",
+   "summary": "Variety will honor Olivia Wilde with the Creative Impact in Directing Award at the 2027 Palm Springs International Film Festival. The award will be presented at Variety’s annual 10 Directors to Watch and Creative Impact Awards brunch on January 8. Additionally Kering will host Women In Motion talks on Thursday, January 7, as part of […]",
+   "source": "Variety",
+   "author": "William Earl",
+   "published": "2026-12-17T17:30:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ea3679775715795a",
+   "title": "Katie Couric’s Barolo Films Options Her Book Club Pick ‘Fetal Position’ for TV Rights (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/katie-couric-barolo-films-fetal-position-options-tv-rights-1236977420/",
+   "summary": "Katie Couric’s Barolo Films has optioned television rights to the recently published thriller novel “Fetal Position,” written by Carolyn Huynh. This reps the first time a Katie Couric Book Club selection has been optioned by Barolo. “Fetal Position” is the December pick for the Katie Couric Book Club, which launched at the start of this […]",
+   "source": "Variety",
+   "author": "Michael Schneider",
+   "published": "2026-12-17T17:30:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8eca6244caaabc66",
+   "title": "Mia McCarthy, Photographer and Influencer Known as ‘miajajah,’ Signs With UTA and DBA",
+   "link": "https://variety.com/2026/digital/news/mia-mccarthy-miajajah-uta-dba-1236976774/",
+   "summary": "United Talent Agency and UTA’s Digital Brand Architects have signed Mia McCarthy, known online as miajajah, for representation in all areas. McCarthy, a San Francisco-based creative and photographer, has amassed a following of more than 1 million on Instagram alone in less than three months, and her content has drawn more than 100 million views […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-17T17:01:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b1947f2db18da0d0",
+   "title": "Sundance Sets Greg Kwedar’s ‘Saturn Return’ As 2027 Closing Night Film For Debut Boulder Fest",
+   "link": "https://deadline.com/2026/12/sundance-sets-greg-kwedar-saturn-return-closing-night-film-1237252863/",
+   "summary": "With Sundance’s first trip to Boulder a month away, the film festival has set Sing Sing director Greg Kwedar’s Saturn Return as its closing night title. Capping off the 11-day festival, the film will make its world premiere in the Premieres category on Friday, Jan. 29 at 8pm at Macky Auditorium on the University of […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-17T17:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "07e7cd63be86be2c",
+   "title": "Magnite in Pact to Sell Programmatic Access to NBCUniversal Live Ad Inventory",
+   "link": "https://variety.com/2026/tv/news/magnite-nbcuniversal-agreement-live-ad-inventory-1236976239/",
+   "summary": "Magnite will expand its relationship with NBCUniversal, so that it helps to sell programmatic ad inventory tied to live entertainment, news and sports. The widened partnership spans live events and streaming content across NBCUniversal’s portfolio of live programming, including coverage of major live sports events, news programming, live entertainment content and more across NBC, Peacock […]",
+   "source": "Variety",
+   "author": "Brian Steinberg",
+   "published": "2026-12-17T17:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "470c69387e675244",
+   "title": "Netflix’s ‘Saturn Return,’ Starring Rachel Brosnahan, Charles Melton and Will Poulter, Lands Sundance Closing Night Slot",
+   "link": "https://variety.com/2026/film/news/netflix-saturn-return-sundance-closing-night-film-1236977583/",
+   "summary": "Netflix’s “Saturn Return,” starring Rachel Brosnahan, Charles Melton and Will Poulter, will make its world premiere as the closing night selection for the 2027 Sundance Film Festival. The festival will take place Jan. 21—31 in Boulder, Colorado and the world premiere of “Saturn Return” will be held Friday, Jan. 29, at Macky Auditorium on the […]",
+   "source": "Variety",
+   "author": "Angelique Jackson",
+   "published": "2026-12-17T17:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e8c5ed6dc349cdd4",
+   "title": "Ellen Pompeo to Star in ‘Good American Family’ Season 2 as Lorena Bobbitt’s Mentor",
+   "link": "https://variety.com/2026/tv/news/ellen-pompeo-good-american-family-season-2-lorena-bobbitt-1236978009/",
+   "summary": "Ellen Pompeo has joined the cast of “Good American Family” Season 2, which follows the ripped-from-the-headlines story of Lorena and John Bobbitt. The upcoming installment on Hulu focuses on the Virginia couple whose shockingly violent incident in the 1990s started a media circus, launched a thousand dirty jokes and ignited a gender war. As previously […]",
+   "source": "Variety",
+   "author": "Ethan Shanfeld",
+   "published": "2026-12-17T16:59:30+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "73bfc7b9f62a70e6",
+   "title": "How HBO’s ‘Harry Potter’ Could Break Spell Cast By Netflix’s NFL Christmas",
+   "link": "https://deadline.com/2026/12/hbo-harry-potter-netflix-nfl-christmas-ratings-1237253169/",
+   "summary": "Can HBO’s highly-anticipated Harry Potter magic away Netflix’s NFL Christmas monopoly? That is the question probed by new research from UK ratings firm Digital-i, which spotlighted how Christmas Day has become a crucial one for the streamers since they moved into the live sports game. In fact, December 25 is now the most-watched day for […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-17T16:40:02+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "7d1c064fa6e757bf",
+   "title": "Ellen Pompeo Joins Cast Of Hulu’s Lorena Bobbitt Limited Series She Executive Produces Under ‘Good American Family’ Banner",
+   "link": "https://deadline.com/2026/12/ellen-pompeo-cast-lorena-bobbitt-limited-series-hulu-1237252820/",
+   "summary": "EXCLUSIVE: Ellen Pompeo, executive producer of Hulu’s Good American Family anthology franchise and star of the first installment, which told the story of Natalia Grace and her adoptive parents, is also going to act in the upcoming second one. Pompeo is set as a series regular opposite Isabela Merced and Patrick Schwarzenegger in the untitled […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-17T16:30:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1ca2520e055aaffc",
+   "title": "Neil Jackson Boards ‘River’ Helmer Josh Giuliano’s ‘Occupant’ For Focus Features, Blumhouse Atomic",
+   "link": "https://deadline.com/2026/12/neil-jackson-joins-occupant-josh-giuliano-river-director-1237253187/",
+   "summary": "EXCLUSIVE: Neil Jackson (The Murder of Jon Benét Ramsey) is the newest addition to the cast of Occupant, Josh Giuliano’s follow-up to the anticipated slasher River for Focus Features, Blumhouse Atomic, Divide/Conquer and Spooky Pictures. Written and directed by Giuliano, Occupant‘s plot hasn’t yet emerged. Character details are being kept under wraps. Jackson joins Kingsley […]",
+   "source": "Deadline",
+   "author": "Matt Grobar",
+   "published": "2026-12-17T16:30:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b199c7f161bd5640",
+   "title": "Sky High: Why David Ellison’s Dogged Pursuit of Warner Bros. Discovery Will Endure as Hollywood’s Deal of the Decade",
+   "link": "https://variety.com/2026/biz/news/david-ellison-warner-bros-skydance-variety-dealmakers-2026-1236977411/",
+   "summary": "“This is a growth story,” Skydance co-CEO Ynon Kreiz confidently told Wall Street on Nov. 9 when the company unveiled its first quarterly earnings since it completed the gauntlet of acquiring Warner Bros. Discovery. The newly created media giant is a marvel of modern M&A. Ellison, chairman and CEO of Skydance, cinched his spot as […]",
+   "source": "Variety",
+   "author": "Cynthia Littleton",
+   "published": "2026-12-17T16:30:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "19c428d88f6a5783",
+   "title": "Hannah Einbinder & Justin Theroux Comedy ‘Seekers Of Infinite Love’ Gets North American Deal & Release Date",
+   "link": "https://deadline.com/2026/12/hannah-einbinder-justin-theroux-film-us-release-date-1237253015/",
+   "summary": "EXCLUSIVE: Quiver Distribution has acquired North American rights to comedy Seekers Of Infinite Love, starring Hannah Einbinder, Justin Theroux, John Reynolds, Griffin Gluck, Justine Lupe and Oscar nominee Greg Kinnear. Pic marks the feature directorial debut of Victoria Strouse (Finding Dory) who also wrote the screenplay. Quiver will release the SXSW entry in theaters on […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-17T16:05:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e59025763c56b8b1",
+   "title": "Stevie Wonder MLK Day Documentary Lands At Hulu",
+   "link": "https://deadline.com/2026/12/stevie-wonder-mlk-day-documentary-hulu-1237252692/",
+   "summary": "Stevie Wonder did more than most to celebrate the legacy of Martin Luther King Jr. The musician wrote a song, “Happy Birthday”, about turning the civil rights activist’s birthday into a federal holiday and he regularly lead rallies and concerts promoting the idea. This story is being told in a documentary that has now landed […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-17T16:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4a6ef0ba411d316d",
+   "title": "‘Spartacus: House of Ashur’ Revived as MGM+ Orders Second Season",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/spartacus-house-of-ashur-revived-season-2-mgm-plus-1236779288/",
+   "summary": "The continuation of the gladiator franchise ran on Starz in its first season.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-17T16:00:00+00:00",
+   "found": "2026-12-17T19:06:09.061959+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "97f27de2a8812476",
    "title": "Germany’s Far Right AfD Takes First Step Toward Dismantling Public Broadcasting System",
    "link": "https://variety.com/2026/tv/global/germany-afd-public-broadcasters-1236977837/",
@@ -398,8 +823,8 @@
    "published": "2026-12-17T11:25:07+00:00",
    "found": "2026-12-17T13:23:34.422808+00:00",
    "tags": [
-    "Writers & Directors",
-    "Agents & Managers"
+    "Agents & Managers",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -10128,22 +10553,6 @@
    "people": []
   },
   {
-   "id": "60ae725f633ff225",
-   "title": "Elizabeth Holmes’ Partner Billy Evans Writes Her an Emotional Thanksgiving Love Letter: ‘Our Most Beautiful Days Are Still Ahead of Us’",
-   "link": "https://variety.com/2026/film/news/elizabeth-holmes-billy-evans-thanksgiving-love-letter-1236959067/",
-   "summary": "Billy Evans, Elizabeth Holmes’ partner and the father of their two children, took to X on Nov. 26 to write an emotional Thanksgiving message to her. The text is primarily about how much he misses her and how their kids need their mother. Holmes is currently serving an 11-year prison sentence for four wire fraud-related […]",
-   "source": "Variety",
-   "author": "William Earl",
-   "published": "2026-11-26T19:02:18+00:00",
-   "found": "2026-11-27T00:39:31.449464+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
    "id": "463682ba56a3cb7c",
    "title": "The Best Audible Books to Listen to Right Now: ‘ACOTAR,’ ‘Hunger Games,’ ‘Pride & Prejudice’ and More",
    "link": "https://variety.com/shop/best-audible-books-1234982981/",
@@ -10160,38 +10569,6 @@
    "people": [
     "Jefferson White"
    ]
-  },
-  {
-   "id": "476968003cfc2a02",
-   "title": "Former NBA Champ David M. West Scripting ‘The Neighbor’; Myles Truitt & Stonebwoy Among Cast With Filming Underway In South Africa",
-   "link": "https://deadline.com/2026/11/myles-truitt-stonebwoy-cast-the-neighbor-david-m-west-1237234010/",
-   "summary": "EXCLUSIVE: Former NBA champion and All-Star David M. West is stepping into the world of filmmaking as screenwriter and executive producer of The Neighbor, a psychological thriller inspired by true events and directed by Kyle Scott. Principal photography began November 4, 2026, in Cape Town, South Africa, where production is currently underway. The international cast […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-11-26T14:53:22+00:00",
-   "found": "2026-11-26T15:25:36.584155+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b889fcf22384b111",
-   "title": "How ‘The Lowdown’ Season 2 Finale Sets Up a (Hoped for) Third Season",
-   "link": "https://www.hollywoodreporter.com/tv/tv-features/the-lowdown-season-2-finale-ethan-hawke-sterlin-harjo-1236763783/",
-   "summary": "Creator Sterlin Harjo and Ethan Hawke break down Lee's growth as a person and the loose threads still left to explore.",
-   "source": "THR",
-   "author": "Rick Porter",
-   "published": "2026-11-26T14:00:00+00:00",
-   "found": "2026-11-26T15:25:36.584155+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "759d86b1a1353798",
