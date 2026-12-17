@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:16:53.827576+00:00",
+ "updated": "2026-12-17T06:12:42.722423+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 58,
+ "search_cursor": 60,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -373,6 +373,37 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "e52892d55c7f08e5",
+   "title": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
+   "link": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
+   "summary": "The first full trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew” hit the internet on Tuesday, and no other part of the technicolored preview is drawing more opinions than the long-anticipated reveal of Meryl Streep’s Aslan, the mythical lion who creates the fantasy world. Streep voices the character in Gerwig’s film, a choice that a […]",
+   "source": "Variety",
+   "author": "Payton Turkeltaub",
+   "published": "2026-12-17T06:07:35+00:00",
+   "found": "2026-12-17T06:12:42.722423+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "1b90f94cedffdd84",
+   "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+   "link": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+   "summary": "Clark Gable, the actor known as the “King of Hollywood” who died in 1960, will posthumously star in a new microdrama thanks to AI — a decision his son, John Clark Gable, believes will let a new generation “get to know” the star. “I think my dad would be honored that we’re bringing him back […]",
+   "source": "Variety",
+   "author": "Payton Turkeltaub",
+   "published": "2026-12-17T00:48:10+00:00",
+   "found": "2026-12-17T06:12:42.722423+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "946dc792f25c6534",
    "title": "CAA Promotes 29 to Agent and Executive Roles",
@@ -491,8 +522,8 @@
    "published": "2026-12-16T21:49:42+00:00",
    "found": "2026-12-17T00:16:53.827576+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -600,9 +631,9 @@
    "published": "2026-12-16T19:43:41+00:00",
    "found": "2026-12-17T00:16:53.827576+00:00",
    "tags": [
-    "Writers & Directors",
     "Agents & Managers",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -697,9 +728,9 @@
    "published": "2026-12-16T18:35:00+00:00",
    "found": "2026-12-17T00:16:53.827576+00:00",
    "tags": [
-    "Writers & Directors",
     "Agents & Managers",
-    "Casting"
+    "Casting",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -10078,52 +10109,6 @@
    "found": "2026-11-26T15:25:36.584155+00:00",
    "tags": [
     "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "11b6c42c85aabe78",
-   "title": "Lauren Ash & Mae Martin Among Cast Of Shozer’s Adult Animation High-School Comedy ‘Dirts’",
-   "link": "https://deadline.com/2026/11/lauren-ash-mae-martin-dirts-shozer-comedy-1237232683/",
-   "summary": "EXCLUSIVE: Lauren Ash (Superstore) and Mae Martin (Wayward) have been cast in Dirts, an ensemble adult animated high-school comedy series for New Metric Media’s streaming service Shozer. They will appear alongside the likes of Ash’s Superstore co-star Mark McKinney, Mark Little (Gary and His Demons) and Ryan Belleville (Workin’ Moms). The show, set to premiere […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-26T05:01:00+00:00",
-   "found": "2026-11-26T05:09:19.413958+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "041a2fa9acf29f8d",
-   "title": "Crypto Exec Constance Wang Slams Her Portrayal in Netflix Series ‘The Altruists’ as ‘Racist’ and ‘Very Stereotypical’",
-   "link": "https://variety.com/2026/tv/news/ftx-constance-wang-slams-altruists-portrayal-racist-netflix-1236958694/",
-   "summary": "Former FTX COO Constance Wang is calling out Netflix’s “The Altruists.” Wang took to social media on Wednesday to respond to whether the streamer had consulted her about what she describes as a “very stereotypical” portrayal of her by actress Madison Hu. “People have asked whether Netflix consulted me. They didn’t,” wrote Wang on X. […]",
-   "source": "Variety",
-   "author": "Payton Turkeltaub",
-   "published": "2026-11-26T02:54:08+00:00",
-   "found": "2026-11-26T05:09:19.413958+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8b5e17a5af1bc7a6",
-   "title": "Judge Sides With ABC In First Amendment Lawsuit Against FCC; Puts Halt To Agency’s Early License Renewal Proceeding",
-   "link": "https://deadline.com/2026/11/abc-fcc-trump-first-amendment-lawsuit-1237158218/",
-   "summary": "A federal judge has largely sided with ABC in its First Amendment lawsuit claiming that an FCC order to review its broadcast licenses was a retaliatory act by the Trump administration designed to chill its content, whether that be news coverage or jokes from Jimmy Kimmel. U.S. District Judge Loren AliKhan issued a preliminary injunction […]",
-   "source": "Deadline",
-   "author": "Ted Johnson",
-   "published": "2026-11-26T00:30:46+00:00",
-   "found": "2026-11-26T05:09:19.413958+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
