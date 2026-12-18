@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:52:13.041849+00:00",
+ "updated": "2026-12-18T02:28:17.207250+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 66,
+ "search_cursor": 68,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -373,6 +373,36 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "c50280e21d132f24",
+   "title": "‘Dune 3’ Cast Guide: All the New and Returning Characters on Arrakis",
+   "link": "https://variety.com/lists/dune-3-cast-part-three/",
+   "summary": "It’s time to visit Arrakis one last time. After much anticipation, Denis Villeneuve’s “Dune: Part Three” has finally arrived in theaters, capping off the epic space trilogy based on Frank Herbert’s sci-fi novels. It ends the story that began back in 2022 with Villeneuve’s original “Dune” movie and continued in 2024’s sequel. Now, “Part Three” […]",
+   "source": "Variety",
+   "author": "Jordan Moreau",
+   "published": "2026-12-17T23:45:00+00:00",
+   "found": "2026-12-18T02:28:17.207250+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5f31024074986dab",
+   "title": "Eddie Murphy Drama ‘The Chairman’ a Go at Peacock With New Showrunners, Guy Ritchie Directing",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/eddie-murphy-the-chairman-peacock-series-order-1236779679/",
+   "summary": "John-Henry Butterworth and Georgia Lee are taking on showrunning duties after Matthew Weiner's exit.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-17T22:57:05+00:00",
+   "found": "2026-12-18T02:28:17.207250+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "8f70591173ca405e",
    "title": "Eddie Murphy’s ‘The Chairman’ Gets Peacock Series Order As John-Henry Butterworth & Georgia Lee Take Over As Drama’s Showrunners; Guy Ritchie Newly Aboard As Director-EP",
@@ -449,6 +479,22 @@
    "found": "2026-12-17T22:52:13.041849+00:00",
    "tags": [
     "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bd9307133342c33b",
+   "title": "HBO Orders ‘Sunken Meadow’ Pilot From Mac Smullen, LuckyChap And North Road TV Studios With Antonio Campos Directing and Producing",
+   "link": "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/",
+   "summary": "EXCLUSIVE: HBO has given a pilot order to Sunken Meadow, an elevated horror series rooted in a dynamic family drama from writer Mac Smullen. The Beast in Me director Antonio Campos will direct, and Smullen and Campos will serve as co-showrunners and executive producers. Campos already had strong ties to the network after directing episodes […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-17T22:00:00+00:00",
+   "found": "2026-12-18T02:28:17.207250+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -608,6 +654,22 @@
    "tags": [
     "Deals & Projects",
     "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "160820f6cfb3afc9",
+   "title": "Matthew McConaughey Sets Rom-Com Return to Play President for Netflix’s ‘Affairs of the State’ With Rosamund Pike",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/matthew-mcconaughey-rom-com-netflix-affairs-of-state-pike-1236779401/",
+   "summary": "Emma Holly Jones helms the feature from a script by former Obama staffer Pat Cunnane.",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-17T19:00:33+00:00",
+   "found": "2026-12-18T02:28:17.207250+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
    ],
    "business": true,
    "people": []
