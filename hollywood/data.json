@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:48:18.076987+00:00",
+ "updated": "2026-12-18T16:21:07.829908+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 70,
+ "search_cursor": 72,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -373,6 +373,210 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "48fa70b909a71a9b",
+   "title": "Ben Aldridge & Sonya Cassidy Join Rebecca Ferguson, Greta Lee & Carrie Coon In ‘Honeymoon/Funeral’",
+   "link": "https://deadline.com/2026/12/ben-aldridge-sonya-cassidy-join-rebecca-ferguson-rom-com-1237254171/",
+   "summary": "EXCLUSIVE: Ben Aldridge (Pennyworth) and Sonya Cassidy (Star Trek: Starfleet Academy) have joined the cast of Honeymoon / Funeral, which is now in post-production. As we’ve previously reported, the rom-com from Nahnatchka Khan is written by Julia Bicknell and stars Rebecca Ferguson, Greta Lee, and Carrie Coon. Black Bear has U.S. rights to the MRC […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-18T16:15:00+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "13b31ff870111da0",
+   "title": "Julie Plec’s Amazon Tennis Series ‘Rally’ Casts Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez, Loki Olin",
+   "link": "https://variety.com/2026/film/news/prime-video-rally-cast-sonia-ammar-asha-banks-shak-benjamin-1236978573/",
+   "summary": "Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez and Loki Olin have been cast in “Rally,” an upcoming Amazon Prime Video series. The original drama series is set in the world of competitive tennis. Ambitious young players at a hyper-competitive tennis academy navigate connections and the loneliest sport in the world at the […]",
+   "source": "Variety",
+   "author": "Mya Copeland",
+   "published": "2026-12-18T15:39:18+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "06c21fb340c313a5",
+   "title": "William Jackson Harper to Star as James Baldwin in James Ijames’ ‘Welcome Table’",
+   "link": "https://www.hollywoodreporter.com/lifestyle/arts/william-jackson-harper-james-baldwin-welcome-table-1236779621/",
+   "summary": "Harper will star in the Off-Broadway show that dramatizes Baldwin’s real-life meeting with attorney general Robert F. Kennedy in 1963.",
+   "source": "THR",
+   "author": "Caitlin Huston",
+   "published": "2026-12-18T15:00:00+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8ae964f9b51fd972",
+   "title": "Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ‘12 Bullets’",
+   "link": "https://deadline.com/2026/12/amazon-jeremy-renner-movie-12-bullets-big-deal-london-1237254190/",
+   "summary": "EXCLUSIVE: Amazon MGM Studios is nearing a lucrative deal for international rights — excluding the UK — to Jeremy Renner action-thriller 12 Bullets, which the two-time Oscar nominee is due to shoot next year in London. Renner is set to do battle with London gangs in the new movie from John Wick producer Thunder Road […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-18T14:50:06+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9c7734abaccd3860",
+   "title": "‘Clayface’ Breakout Star Tom Rhys Harries Joins Lead Cast of Joao Pedro Rodrigues’ ‘Afonso’s Smile’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/global/clayface-star-tom-rhys-harries-joins-afonsos-smile-film-1236978473/",
+   "summary": "Tom Rhys Harries, recently seen as the title role in DC Studios’ R-rated body horror “Clayface,” has landed his next film. The Welsh actor, who landed critical acclaim for his breakout turn as the shapeshifting villain Matt Hagen/Clayface, has joined the lead cast of “Afonso’s Smile” (“O Sorriso de Afonso”) from award-winning Portuguese auteur João […]",
+   "source": "Variety",
+   "author": "Alex Ritman",
+   "published": "2026-12-18T14:30:00+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "31f5bc6cc0e83cad",
+   "title": "‘Smallville’ Actor Michael Rosenbaum to Direct ‘Fletcher Lake’ Thriller (Exclusive)",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/smallville-actor-michael-rosenbaum-1236779283/",
+   "summary": "Bob Yari’s Magenta Light Studios and Evoke Entertainment will finance and produce the supernatural horror flick set to shoot in Winnipeg, Manitoba in summer 2027.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-18T14:00:13+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e2678b684e662f74",
+   "title": "International Insider: Potter Mania; Oscar Shortlists; BBC Funding Deal",
+   "link": "https://deadline.com/2026/12/harry-potter-premiere-oscar-shortlist-international-insider-1237252994/",
+   "summary": "Good afternoon, it’s nearly Christmas and we have a final dose of Insider for you before wrapping up. Max Goldbart here at the wheel. This will be the last newsletter of 2026 so to all those who give us your valued attention each week, we say a big thank you and we wish you happy […]",
+   "source": "Deadline",
+   "author": "Max Goldbart",
+   "published": "2026-12-18T13:00:29+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6511c7cc1a94493c",
+   "title": "Josh Horowitz Launches Gaming-Focused ‘Happy Sad Confused’ Spinoff",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/josh-horowitz-happy-sad-continue-winston-duke-1236779646/",
+   "summary": "Winston Duke and Josh Hutcherson are the first guests on 'the show'Happy Sad Continue,' which features celebrities playing games while being interviewed.",
+   "source": "THR",
+   "author": "Aaron Couch",
+   "published": "2026-12-18T13:00:00+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "4ecb5ac7791d9e21",
+   "title": "Will Smith Opens Up on AI, “Sketchy Press” and Why Jada Pinkett Smith is “Greatest Partner” During Revealing 90-Minute Interview With His Brother",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/will-smith-interview-brother-harry-youtube-series-fear-family-1236779910/",
+   "summary": "For 'The Creative Executive,' the Oscar winner dishes on fear, family, perfectionist tendencies and rising to box office challenges: \"I want a $200 million movie and it's only my face on the poster and it fails, I'm done. I love that.\"",
+   "source": "THR",
+   "author": "Chris Gardner",
+   "published": "2026-12-18T12:16:12+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "617bd541facbd41a",
+   "title": "Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum",
+   "link": "https://deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180/",
+   "summary": "EXCLUSIVE: Shiver Vertical has locked a multipicture licensing deal with independent film studio and distributor The Asylum, securing vertical streaming rights to a selection of the company’s titles, including the cult flick Sharknado. The agreement will see Shiver adapt the traditionally formatted films into serialized 9:16 vertical programming for release on its horror and thriller […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-18T11:51:19+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "be4611e93b691759",
+   "title": "Working Title Films Appoints Ruby Kaye Senior Talent & Development Executive",
+   "link": "https://deadline.com/2026/12/working-title-hire-ruby-kaye-talent-development-executive-1237254147/",
+   "summary": "EXCLUSIVE: Ruby Kaye has been appointed Senior Talent & Development Executive at Working Title Films. According to the company, “the hire makes official her new role and reflects her ongoing work in the film development team where she will continue to focus on building projects around both high-profile and emerging talent alongside her fellow executives, […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-18T11:26:16+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6427128d355f5b02",
+   "title": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693/",
+   "summary": "Cassian Bilton, best known for playing Brother Dawn in Apple TV’s sci-fi series “Foundation,” has unveiled his directorial debut, “The Missing Piece,” starring Honor Swinton Byrne (“War,” “The Souvenir”) and Mila Jankovic (“Bridget Jones: Mad About The Boy,” “Banquet”). Written, directed and produced by Bilton, whose other on-screen credits include “House of Guinness” and Tom […]",
+   "source": "Variety",
+   "author": "Alex Ritman",
+   "published": "2026-12-18T11:03:43+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "f8c524b166eb278b",
+   "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312/",
+   "summary": "“Sex Education” and “Ted Lasso” star Tanya Reynolds has wrapped principal photography on her feature directorial debut “Dog Person,” with Oscar nominee Imelda Staunton (“The Crown,” “Vera Drake”) revealed as joining the cast. Staunton joins the previously announced lineup of Reynolds, James Norton (“Happy Valley,” “Bob Marley: One Love”) and Hugh Bonneville (“Downton Abbey,” “Paddington”), […]",
+   "source": "Variety",
+   "author": "Alex Ritman",
+   "published": "2026-12-18T11:00:00+00:00",
+   "found": "2026-12-18T16:21:07.829908+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "ae5a85714742cee8",
    "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
@@ -10770,69 +10974,6 @@
    "found": "2026-11-28T02:45:34.771020+00:00",
    "tags": [
     "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "62caf3b824ecb586",
-   "title": "Wildling Pictures Acquires Screen Rights To WWII Spy Story ‘Operation Sparrow’ & Folk Horror Novel ‘Queen Mab’",
-   "link": "https://deadline.com/2026/11/wildling-pictures-buys-operation-sparrow-horror-queen-mab-1237234239/",
-   "summary": "EXCLUSIVE: Toronto-based film and TV company Wildling Pictures has optioned Emily McBride’s psychological folk horror novel Queen Mab and Jason Bell’s WWII spy story Operation Sparrow, with a view to turning both into features. Published in September this year, Bell’s archival research uncovers a little known but significant espionage operation from WWII which helped protect […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-11-27T13:52:43+00:00",
-   "found": "2026-11-27T19:30:36.083654+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "de66a413f1150dbf",
-   "title": "Producer of Oscar-Nominated ‘A Friend Of Dorothy’ to Make Directorial Debut With Disability Drama ‘Hidden Creatures,’ Easyjet Founder Boards as EP (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/global/a-friend-of-dorothy-max-marlow-directing-hidden-creatures-1236959288/",
-   "summary": "Max Marlow, who produced this year’s Oscar-nominated short film “A Friend of Dorothy” starring Miriam Margolyes and Stephen Fry, is set to make his directorial debut. “Hidden Creatures” is a magical-realist short drama exploring invisible disability through what’s described as an “unconventional coming-of-age story.” Set in a cinema, the film follows 17-year-old Rafi on a […]",
-   "source": "Variety",
-   "author": "Alex Ritman",
-   "published": "2026-11-27T13:42:53+00:00",
-   "found": "2026-11-27T19:30:36.083654+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "dcaea666227e4675",
-   "title": "Spain Nears New India Co-Production Pact as It Wraps Country of Honor Run at IFFI Goa, WAVES Film Bazaar",
-   "link": "https://variety.com/2026/film/markets-festivals/spain-new-india-co-production-pact-iffi-goa-honor-run-1236959353/",
-   "summary": "Spain and India have moved closer to a fresh film and audiovisual co-production treaty as Spain wrapped its run as Country of Honor at the 57th International Film Festival of India (IFFI) in Goa and its market, WAVES Film Bazaar. On Nov. 21, Marta Serrano, director general of Spain’s Institute of Cinematography and Audiovisual Arts […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-27T12:31:57+00:00",
-   "found": "2026-11-27T19:30:36.083654+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "13c0bac9d655d6b0",
-   "title": "‘Dangal’ Casting Director Mukesh Chhabra Recalls Auditioning Nearly 14,000 Girls, Shares Self-Tape Tips at IFFI Masterclass",
-   "link": "https://variety.com/2026/film/festivals/dangal-casting-director-mukesh-chhabra-14000-auditions-1236959312/",
-   "summary": "Mukesh Chhabra, the casting director behind “Dangal” and Shah Rukh Khan’s upcoming “King,” took aspiring actors and filmmakers behind the scenes of the casting process at a masterclass at the 57th International Film Festival of India (IFFI) in Goa. The session, “The Casting Magic: Auditions Unplugged,” turned into an extended conversation, with participants asking about […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-27T11:03:53+00:00",
-   "found": "2026-11-27T19:30:36.083654+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
    ],
    "business": true,
    "people": []
