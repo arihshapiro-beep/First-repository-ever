@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:28:17.207250+00:00",
+ "updated": "2026-12-18T09:48:18.076987+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 68,
+ "search_cursor": 70,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -373,6 +373,21 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "ae5a85714742cee8",
+   "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+   "link": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+   "summary": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” raises the death tolls significantly from “Infinity War” and “Endgame.” As always, death isn’t permanent in the MCU, but some of these fatalities in “Doomsday” sure look hard to recover from. “Infinity War” killed off Paul Bettany’s Vision (who […]",
+   "source": "Variety",
+   "author": "Jordan Moreau",
+   "published": "2026-12-18T03:30:00+00:00",
+   "found": "2026-12-18T09:48:18.076987+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "c50280e21d132f24",
    "title": "‘Dune 3’ Cast Guide: All the New and Returning Characters on Arrakis",
@@ -668,8 +683,8 @@
    "published": "2026-12-17T19:00:33+00:00",
    "found": "2026-12-18T02:28:17.207250+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -10818,21 +10833,6 @@
    "tags": [
     "Writers & Directors",
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c16cdd4b4503a201",
-   "title": "Northern Ireland Screen Appoints New Chief Executive",
-   "link": "https://deadline.com/2026/11/northern-ireland-screen-appoints-new-chief-executive-1237234222/",
-   "summary": "Northern Ireland Screen has appointed its new Chief Executive. Laura Livingstone will take on the role in January. Livingstone will take over from current CEO Richard Williams, who announced in June that he would step down from the role in December after over 23 years in the position. The exec has two decades of experience […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-11-27T09:41:45+00:00",
-   "found": "2026-11-27T09:43:46.944822+00:00",
-   "tags": [
-    "Agents & Managers"
    ],
    "business": true,
    "people": []
