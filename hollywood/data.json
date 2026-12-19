@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:25:28.342702+00:00",
+ "updated": "2026-12-19T13:21:30.853761+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 0,
+ "search_cursor": 2,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -347,6 +347,7 @@
   "3c9633f9384d202b",
   "3ea9410e1aa8c847",
   "401a58bb8b923743",
+  "4481abde7310a063",
   "463682ba56a3cb7c",
   "4a1f4158f487e5fa",
   "4a279d84164f75a2",
@@ -359,10 +360,12 @@
   "759d86b1a1353798",
   "7fdbd765b5ad52f7",
   "7fdc1920f94c1810",
+  "98311619b6f9069e",
   "9eecb8444d87dfc6",
   "a6d89c20899cfe69",
   "b006f9bb33131433",
   "b67f73a10caf85c0",
+  "b6af7a5754a56568",
   "b6b3050f832eb4df",
   "ca2197a6701fd82c",
   "cc10a16f4e4cdd3e",
@@ -373,6 +376,22 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "fd0d539c1fdd90d2",
+   "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+   "link": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
+   "summary": "Toho has unveiled a fifth “My Hero Academia” theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief executive producer. The project was unveiled at the “My Hero Academia” Jump Stage at Jump Festa, where fans were shown early details along with a […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-19T09:32:30+00:00",
+   "found": "2026-12-19T13:21:30.853761+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "460b148bbe5e8d72",
    "title": "Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”",
@@ -1716,6 +1735,21 @@
    "people": []
   },
   {
+   "id": "98311619b6f9069e",
+   "title": "Movies",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MY1JlNWlXZ0FVVDJwa3JodFRoUnpHbTFZbHZ3aElYMmp2clZ3NlhDQ05JWVVtRVBRWTk1QU9Gb3E5QmZBdDlGZVlUMEpqaE5uSmJnNFFDMkpmeDN1TG41cUF3VWktMjZzNE9WOElCWQ?oc=5",
+   "summary": "Movies The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-17T07:13:29+00:00",
+   "found": "2026-12-19T13:21:30.853761+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Lucas Hedges"
+   ]
+  },
+  {
    "id": "dc17ad08c2b7431f",
    "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
    "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
@@ -1902,6 +1936,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "4481abde7310a063",
+   "title": "Latest Movie Reviews",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUwtSUo2TElYMll2TU50cEJra3NSb08xRGZnVHFBeDlZNVpNOVNnM25NTjJYVWVfYkwzX0lINkI0d2tKWkZZQmJBUVRMTmttbHhBYmZTVjN3cS1CU2w5QTdoRFVQRFJVZ0lhVkRMelQ4V3I2LVdmbkdoMGY2MXBXSA?oc=5",
+   "summary": "Latest Movie Reviews The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-16T21:22:01+00:00",
+   "found": "2026-12-19T13:21:30.853761+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Ramin Bahrani"
+   ]
   },
   {
    "id": "bfb9fed7797bc0a0",
@@ -7384,6 +7433,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "b6af7a5754a56568",
+   "title": "FIFA Whistleblower Drama, Four Loko and Netflix Origin Stories Among the 2026 Black List",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSl9zdkdiRmFZdUlsNkFSRUJtUlFHLW9BYzF5RHgzOVNIRzRDbzV5d2NnanBpZ2VuSEk3ekNPbHhxbHgwU1RBcjA1SFlTWExqNkxLS0tldnNkMHJ0VEV4SW1tamItQVhZMnJpVWNXdXl1US1ZOG4wN2M3V0t2UU56TG9pWmJoSTAwdFB2NFl0a3NfY3ozZ0c3MVdnYl96eVk1SW0wQ29tNVFfMjhRYVMzalU5N19GRnRpTjNhaHRBYS1UTlhkS0V0WlBCS1dsdHdOODhsUmxDQi1fRmc?oc=5",
+   "summary": "FIFA Whistleblower Drama, Four Loko and Netflix Origin Stories Among the 2026 Black List The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-08T08:00:00+00:00",
+   "found": "2026-12-19T13:21:30.853761+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Wyatt Fair"
+   ]
   },
   {
    "id": "a6a8d361079524a4",
