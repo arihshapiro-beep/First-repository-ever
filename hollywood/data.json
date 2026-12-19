@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:40:43.888164+00:00",
+ "updated": "2026-12-19T06:25:28.342702+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 76,
+ "search_cursor": 0,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -373,6 +373,53 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "460b148bbe5e8d72",
+   "title": "Justin Timberlake Doc Director Notes Star “Didn’t Have Final Cut” But “Definitely” Wanted Parts Cut: “That Was Our Deal”",
+   "link": "https://deadline.com/2026/12/justin-timberlake-didnt-have-final-cut-doc-wanted-parts-cut-1237254880/",
+   "summary": "As Justin Timberlake elicits strong reactions to his docuseries, director Fisher Stevens admitted the musician and actor wasn’t thrilled with the final cut. The Timberlake director noted that the NSYNC alum “definitely” wanted some parts cut from the four-part Apple TV series “but he didn’t have final cut” as part of their deal, adding that […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-19T02:07:22+00:00",
+   "found": "2026-12-19T06:25:28.342702+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "dae3a63be85c4c3f",
+   "title": "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
+   "link": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
+   "summary": "Skydance and Xbox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy and Athena Wickham, executive producers on another video game-based series, Prime Video’s Fallout. Halo, previously turned into a TV series by Showtime/Paramount+, will now […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-19T01:55:08+00:00",
+   "found": "2026-12-19T06:25:28.342702+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0b33ecbb19349238",
+   "title": "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment",
+   "link": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/",
+   "summary": "EXCLUSIVE: Actors Gerardo Celasco (M.I.A., The Waterfront) and Natalia Castellanos (Bosch, Bosch Legacy) have founded El Nido, a new mentorship initiative dedicated to supporting Latino professionals in the entertainment industry. El Nido was created to help address the continued underrepresentation of Latinos in Hollywood. They represent nearly 20% of the U.S. population and over $4.1 […]",
+   "source": "Deadline",
+   "author": "Rosy Cordero",
+   "published": "2026-12-19T01:25:31+00:00",
+   "found": "2026-12-19T06:25:28.342702+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "8d1848f792813317",
    "title": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”",
@@ -605,9 +652,9 @@
    "published": "2026-12-18T17:24:24+00:00",
    "found": "2026-12-19T00:40:43.888164+00:00",
    "tags": [
-    "Writers & Directors",
     "Agents & Managers",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -11231,21 +11278,6 @@
    "found": "2026-11-28T20:15:46.294830+00:00",
    "tags": [
     "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "72b5f47cb8e073b2",
-   "title": "Anurag Kashyap, Ranjan Singh Back Haryana-Rooted Short ‘The Melody of Destiny’ as Executive Producers (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/anurag-kashyap-ranjan-singh-back-short-melody-of-destiny-1236959318/",
-   "summary": "Indian auteur Anurag Kashyap (“Gangs of Wasseypur”) and producer Ranjan Singh have boarded “The Melody of Destiny,” a short film rooted in the northern Indian state of Haryana, as presenters and executive producers, backing the film on the festival circuit. The short is the first film from Chaitanya Chugh, a 24-year-old self-taught director from Pehowa, […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-28T03:30:00+00:00",
-   "found": "2026-11-28T11:56:39.685537+00:00",
-   "tags": [
     "Writers & Directors"
    ],
    "business": true,
