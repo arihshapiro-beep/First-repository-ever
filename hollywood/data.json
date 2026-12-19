@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:21:30.853761+00:00",
+ "updated": "2026-12-19T18:32:08.735725+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 2,
+ "search_cursor": 4,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,51 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "e925c06c780d7671",
+   "title": "Young Mazino & Christopher Eccleston Topline Sci-Fi Thriller ‘Starfish’",
+   "link": "https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/",
+   "summary": "EXCLUSIVE: Emmy nominee Young Mazino (Beef, The Last Of Us) and International Emmy winner Christopher Eccleston (The Leftovers, Doctor Who) will topline independent science-fiction thriller Starfish, directed by Micah Groenevelt (Honey Bee). Mazino will star as Jonah, “a grief-stricken scientist pressured by his investor into cloning his deceased wife. As the cloned child grows, he’s […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-19T17:30:00+00:00",
+   "found": "2026-12-19T18:32:08.735725+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "732ab605011ce794",
+   "title": "I Used to Work On Reality TV Sets. Now Jobs Are All In Branded Content",
+   "link": "https://www.hollywoodreporter.com/business/business-news/reality-tv-branded-content-producer-1236778274/",
+   "summary": "After a decade-plus building a résumé with shows like 'Dancing With the Stars,' a producer reckons with the new norm for gigs. The work is now at fashion houses, athletic brands and even Wall Street firms.",
+   "source": "THR",
+   "author": "Toni-Ann Lagana",
+   "published": "2026-12-19T16:51:22+00:00",
+   "found": "2026-12-19T18:32:08.735725+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "63891cc0bd854d24",
+   "title": "‘Avengers: Doomsday’ Besting ‘Brand New Day’ With New All-Time $370M+ U.S. Opening Record, Lands ‘B’ CinemaScore; ‘Dune 3’ $80M-$85M",
+   "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
+   "summary": "SATURDAY AM: As expected, Disney/Marvel Studio’s Avengers: Doomsday posted the biggest opening day ever at the domestic box office with $180M, which is pointing to a new all-time opening record in North America of $370M+. The previous champ in both instances was July’s Spider-Man: Brand New Day which had a first day/previews of $169.8M and […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-19T16:20:00+00:00",
+   "found": "2026-12-19T18:32:08.735725+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "fd0d539c1fdd90d2",
    "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
@@ -11323,22 +11368,6 @@
    "source": "Variety",
    "author": "Payton Turkeltaub",
    "published": "2026-11-28T19:44:28+00:00",
-   "found": "2026-11-28T20:15:46.294830+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2f9e470194343110",
-   "title": "Scout Willis, Will Peltz and Kurt Deimer to Star in Indie Thriller ‘The Prostitute’ (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003/",
-   "summary": "Scout Willis, Will Peltz and Kurt Deimer lead the cast of writer-director Paul Boyd’s dark psychological thriller “The Prostitute.” The indie film stars Peltz (“Euphoria,” “Manifest,” “Unfriended”) as a young, struggling filmmaker living out of his van in Hollywood who becomes fixated on documenting a mysterious blonde woman (Willis) he encounters on the streets. As […]",
-   "source": "Variety",
-   "author": "Marcmalkin",
-   "published": "2026-11-28T16:08:43+00:00",
    "found": "2026-11-28T20:15:46.294830+00:00",
    "tags": [
     "Casting",
