@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:13:15.809419+00:00",
+ "updated": "2026-12-19T00:40:43.888164+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 74,
+ "search_cursor": 76,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -373,6 +373,68 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "8d1848f792813317",
+   "title": "Longtime SAG-AFTRA Comms Chief Pam Greenwalt Makes A Change For 2027; Exec Praised By Union CEO As “Creative Force”",
+   "link": "https://deadline.com/2026/12/pam-greenwalt-exits-sag-aftra-1237254774/",
+   "summary": "After almost 20 years in the Hollywood labor trenches, SAG-AFTRA’s main messenger Pam Greenwalt is changing the message. Not the message of the 160,000-strong actors union, but her own. Come February, Greenwalt will be exiting her Chief Communications & Marketing Officer role and moving to Senior Strategic Advisor to National Director and CEO Duncan Crabtree-Ireland. […]",
+   "source": "Deadline",
+   "author": "Dominic Patten",
+   "published": "2026-12-19T00:10:14+00:00",
+   "found": "2026-12-19T00:40:43.888164+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8acc14f2897437da",
+   "title": "Andrew Garfield Says Making ‘Artificial’ Without AI “Re-Upped My Passion For Life”",
+   "link": "https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/",
+   "summary": "In playing one of the architects of modern AI, Andrew Garfield was reminded of the beauty of humanity. The 2x Oscar nominee recently denounced AI filmmaking, which he said “takes the joy out of what it is to be a human being,” explaining that his “passion for life” was renewed in making Luca Guadagnino’s Artificial […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-18T23:55:16+00:00",
+   "found": "2026-12-19T00:40:43.888164+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b622b152c9b5fda0",
+   "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+   "link": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
+   "summary": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will […]",
+   "source": "Variety",
+   "author": "Marc Malkin",
+   "published": "2026-12-18T22:24:35+00:00",
+   "found": "2026-12-19T00:40:43.888164+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6ac47e65bbe78804",
+   "title": "Here’s What Meta Unveiled at the 2026 Connect Conference: VR Glasses, New AI Glasses Styles and Personal AI Agent “Muse”",
+   "link": "https://www.hollywoodreporter.com/lifestyle/shopping/meta-connect-2026-news-vr-glasses-personal-ai-agent-muse-1236780401/",
+   "summary": "Meta’s annual two-day event recently concluded its 13th iteration.",
+   "source": "THR",
+   "author": "Erin Lassner",
+   "published": "2026-12-18T21:40:23+00:00",
+   "found": "2026-12-19T00:40:43.888164+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "59e3e00c102c703d",
    "title": "Patti LuPone, Brad Garrett & Jo Koy Join The Network’s ‘The Resurrection Club’",
@@ -534,6 +596,23 @@
    "people": []
   },
   {
+   "id": "4323582215979559",
+   "title": "CAA Nabs Sales Rights to ‘Los Santos,’ From Michel Franco’s Teorema and ‘His Three Daughters’ Producers (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/global/caa-sales-teorema-his-three-daughters-producers-diaz-jacobs-1236976044/",
+   "summary": "CAA has snapped up sales rights to “Los Santos,” the feature debut of Diaz Jacobs, which is produced by Mexico’s “Memory” producer Teorema, founded by celebrated director Michel Franco (“After Lucia,” “New Order,” “Memory”) and the U.S. producers of lauded indie pics “His Three Daughters” and “Sound of Metal.” Principal photography just wrapped on the […]",
+   "source": "Variety",
+   "author": "Anna Marie de la Fuente",
+   "published": "2026-12-18T17:24:24+00:00",
+   "found": "2026-12-19T00:40:43.888164+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "87e5ce469ad8b4b7",
    "title": "Mike Flanagan-Produced Horror ‘Rot’ Adds Moisés Arias, Gil Bellows, Madeleine Arthur & Cassandra Naud",
    "link": "https://deadline.com/2026/12/mike-flanagan-horror-rot-adds-moises-arias-gil-bellows-1237254177/",
@@ -543,9 +622,9 @@
    "published": "2026-12-18T17:10:00+00:00",
    "found": "2026-12-18T21:13:15.809419+00:00",
    "tags": [
-    "Writers & Directors",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -560,9 +639,9 @@
    "published": "2026-12-18T16:45:00+00:00",
    "found": "2026-12-18T21:13:15.809419+00:00",
    "tags": [
-    "Writers & Directors",
     "Casting",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -11168,21 +11247,6 @@
    "found": "2026-11-28T11:56:39.685537+00:00",
    "tags": [
     "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c2bde4ae9396bb4a",
-   "title": "Audible Names Its Top 10 Celebrity Memoirs of 2026 — Listen With 99-Cent Black Friday Deal",
-   "link": "https://www.hollywoodreporter.com/lifestyle/shopping/best-celebrity-memoirs-2026-audible-black-friday-deal-promo-1236764202/",
-   "summary": "Catch up on the year's best tell-alls with the season's deepest discount.",
-   "source": "THR",
-   "author": "Erin Lassner",
-   "published": "2026-11-27T21:20:56+00:00",
-   "found": "2026-11-28T02:45:34.771020+00:00",
-   "tags": [
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
