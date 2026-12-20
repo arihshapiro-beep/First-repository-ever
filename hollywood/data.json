@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:15:45.714587+00:00",
+ "updated": "2026-12-20T01:08:58.539268+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 6,
+ "search_cursor": 8,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,22 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "7e826087afe65e06",
+   "title": "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
+   "link": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
+   "summary": "After 25 years, Donnie Darko creator Richard Kelly is ready to turn back the doomsday clock for a sequel. The writer/director of the 2001 sci-fi thriller noted that his new follow-up novel, The Philosophy of Time Travel, which he wrote after development on a sequel stalled, contains “three movies’ worth of material” for future movies, […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-20T00:04:33+00:00",
+   "found": "2026-12-20T01:08:58.539268+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "2ad65caaf085e802",
    "title": "‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role",
@@ -11355,21 +11371,6 @@
    "author": "Naman Ramachandran",
    "published": "2026-11-29T07:16:52+00:00",
    "found": "2026-11-29T10:35:55.354047+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8ea1f7fa37c4f6b0",
-   "title": "Danny Trejo Says He Tried to Exit Daily Wire’s Pro-ICE Film ‘Pawn Shop’ But Was Told They’d ‘Sue the Hell Out of Me’",
-   "link": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/",
-   "summary": "Danny Trejo is claiming he tried to exit the pro-ICE film “Pawn Shop” from Ben Shapiro’s production company, The Daily Wire, but was told they’d “sue the hell out of me” if he did. “You know what? I tried, and they said no, they’d sue the hell out of me,” Trejo told TMZ Saturday when […]",
-   "source": "Variety",
-   "author": "Payton Turkeltaub",
-   "published": "2026-11-28T22:26:43+00:00",
-   "found": "2026-11-29T01:25:32.081978+00:00",
    "tags": [
     "Deals & Projects"
    ],
