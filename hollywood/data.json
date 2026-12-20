@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:08:58.539268+00:00",
+ "updated": "2026-12-20T06:32:31.724147+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 8,
+ "search_cursor": 10,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,23 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "4cfacd8a1f41e292",
+   "title": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+   "link": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
+   "summary": "Hit occult anime “Dan Da Dan” is getting its first standalone feature film, an adaptation of the manga’s fan-favorite “Zuma Arc,” which will reach theaters in 2028. Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru, […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-20T04:40:00+00:00",
+   "found": "2026-12-20T06:32:31.724147+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "7e826087afe65e06",
    "title": "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
