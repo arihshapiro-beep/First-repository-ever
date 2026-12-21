@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:14:26.404382+00:00",
+ "updated": "2026-12-21T19:13:19.991042+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 20,
+ "search_cursor": 22,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,288 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "9be859158f6998bf",
+   "title": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
+   "link": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/",
+   "summary": "Peacock’s anticipated series Dungeon Crawler Carl, executive produced by Seth MacFarlane, will not be the only screen adaptation of Matt Dinniman’s books at NBCUniversal. Recognizing the books’ huge popularity, the company has set out to build a franchise around Carl and Donut’s story across film and TV. Both areas of the company are overseen by […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-21T19:10:29+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bd2548dc5d36a501",
+   "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Universal to Join Peacock Series",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/",
+   "summary": "The studio is developing a feature in tandem with the television project from Seth MacFarlane that adapts Matt Dinniman's books.",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-21T19:00:54+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a7d2fb54989125a6",
+   "title": "‘Titanique’: Universal, Bleecker Street & LD Entertainment Acquire Screen Rights To Celine Dion-Soundtracked Musical Starring Melissa Barrera",
+   "link": "https://deadline.com/2026/12/titanique-universal-deal-celine-dion-melissa-barrera-1237255849/",
+   "summary": "Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment have respectively acquired the majority of international and North American rights to the upcoming live capture of the Tony-nominated stage musical Titanique. Produced by World of Wonder and Eva Price for MEP, the film will be directed by Brett Sullivan, with stage direction by Tye […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-21T18:52:40+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "db5738d974b32397",
+   "title": "Pluto Film Boards Sales On Naima Mohamud’s Groundbreaking Sundance-Bound ‘Halima’",
+   "link": "https://deadline.com/2026/12/pluto-film-sales-sundance-halima-1237255821/",
+   "summary": "EXCLUSIVE: Berlin-based company Pluto Film has acquired world sales rights for Naima Mohamud’s debut feature Halima ahead of its world premiere at the Sundance Film Festival in January. Set in late-1990s Finland, feature follows Halima (Iman Ali), a ten-year-old Somali girl who dreams of becoming a world-famous pop star. As she copes with frequent moves […]",
+   "source": "Deadline",
+   "author": "Melanie Goodfellow",
+   "published": "2026-12-21T18:22:13+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8a3026bb9f2dfbad",
+   "title": "‘Nocturne’ Showrunners on Trading the Novels’ Stockholm Setting for Pittsburgh and Why Less Gore Is More",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/nocturne-book-show-apple-tv-adapt-lars-kepler-1236775950/",
+   "summary": "Showrunners Rowan Joffé and John Hlavin explain why they set the Nordic crime series in Western Pennsylvania instead of Maine, and why they kept the books' darkness but dropped their bloodiest (and steamiest) details.",
+   "source": "THR",
+   "author": "Lexy Perez",
+   "published": "2026-12-21T18:12:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b04087b8706ad71c",
+   "title": "Robert Pattinson’s ‘Primetime’ Sets HBO Max Streaming Release Date",
+   "link": "https://variety.com/2026/film/news/primetime-hbo-max-release-date-streaming-robert-pattinson-1236930314/",
+   "summary": "You see how this looks, right? “Primetime” will be available to stream on HBO Max starting Jan. 29. Directed by Lance Oppenheim, A24’s “Primetime” follows Robert Pattinson playing Chris Hansen in the rise and fall of NBC’s hit 2000s “Dateline” segment “To Catch a Predator.” The official logline reads, “In 2006, ‘To Catch a Predator’ […]",
+   "source": "Variety",
+   "author": "Isabelle Farina",
+   "published": "2026-12-21T18:08:03+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "842edb7bfb5ee102",
+   "title": "‘Summer House’ Season 11 Cast Photos, Trailer & Premiere Date Set At Bravo",
+   "link": "https://deadline.com/gallery/summer-house-season-11-cast-photos-bravo/",
+   "summary": "Summer is arriving early as Bravo has set the return of Summer House Season 11 for Monday, February 15 at 9 p.m. ET/PT. The new season will start with a supersize episode that will see the housemates return to the Hamptons and begin a new chapter in their lives. Returning housemates include Mia Calabrese, Kyle Cooke, […]",
+   "source": "Deadline",
+   "author": "Armando Tinoco",
+   "published": "2026-12-21T18:00:12+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e636a6a863365515",
+   "title": "Betty Gilpin Joins Meryl Streep In ‘The Corrections’ Series At Netflix",
+   "link": "https://deadline.com/2026/12/betty-gilpin-meryl-streep-the-corrections-1237255746/",
+   "summary": "EXCLUSIVE: The A-list ensemble for Netflix’s adaptation of The Corrections continues to grow, with Emmy winner Betty Gilpin now set to join the series starring Meryl Streep. Based on the bestselling Jonathan Franzen novel, the series also stars Kevin Kline, Ebon Moss-Bachrach, Sarah Pidgeon and Alden Ehrenreich. Adapted and written by Franzen, The Corrections is […]",
+   "source": "Deadline",
+   "author": "Justin Kroll",
+   "published": "2026-12-21T18:00:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "d9e3ffcff2840e3e",
+   "title": "‘Summer House’ Returns With More Spice As Bravo Unveils Trailer & Sets Premiere For Season 11",
+   "link": "https://deadline.com/2026/12/summer-house-trailer-premiere-season-11-bravo-1237255769/",
+   "summary": "Single summer is getting really spicy, it seems. Summer House is back for Season 11 and there’s a new vibe in the yard. Last season’s ratings bonanza came as controversy swirled around the Hamptons as Amanda Batula left her husband Kyle Cooke to date West Wilson, who was previously in a relationship with her former […]",
+   "source": "Deadline",
+   "author": "Peter White",
+   "published": "2026-12-21T18:00:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ccb92f44ba795207",
+   "title": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
+   "link": "https://deadline.com/2026/12/luke-kirby-star-bannerman-amc-netflix-geoffrey-arend-1237254727/",
+   "summary": "EXCLUSIVE: Emmy winner Luke Kirby (The Marvelous Mrs. Maisel) will lead the cast as the titular character in Bannerman, AMC‘s upcoming spy drama series based on the popular novels by John R. Maxim, which is getting a second window on Netflix. Geoffrey Arend (Madam Secretary, Paradise), Hannah Anderson (Smoke, Return to Silent Hill), Judah Simard […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-21T17:30:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "097a580b3cc5136f",
+   "title": "‘Call The Midwife: Sister In Arms’ Holiday Special Sets Spring Debut On PBS",
+   "link": "https://deadline.com/2026/12/call-the-midwife-sister-in-arms-holiday-special-release-pbs-1237255713/",
+   "summary": "Call the Midwife: Sister in Arms holiday special will make its U.S. debut as part of PBS’ Sunday night drama lineup this spring. The three-part holiday special and prequel to the popular British drama series, which is set to air on BBC One on Christmas Day, will premiere on PBS stations on Sunday, March 28, […]",
+   "source": "Deadline",
+   "author": "Katie Campione",
+   "published": "2026-12-21T17:06:37+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "55ee1039341a8a93",
+   "title": "Nielsen’s AI Division Strikes Partnership with LG As It Launches New AI-Powered ‘Clip Stream’ Platform to Help With Content Discovery (EXCLUSIVE)",
+   "link": "https://variety.com/2026/biz/news/nielsens-ai-division-strikes-deal-lg-clip-stream-platform-1236981235/",
+   "summary": "Media measurement giant Nielsen restructured itself into four units earlier this month, including one distinctly focused on artificial intelligence. Now, that new AI unit has its first target: the online ecosystem of clipped content. Jascent, Nielsen’s AI company, has developed “Jascent Clip Stream,” a video intelligence platform that it says will help its customers gain a […]",
+   "source": "Variety",
+   "author": "Corbin Bolies",
+   "published": "2026-12-21T17:00:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "3b07e9ffef3cec27",
+   "title": "‘The Angry Birds Movie 3’ Review: Jason Sudeikis Leads a Game Voice Cast, but This Threequel Is One for the Flock-Faithful",
+   "link": "https://www.hollywoodreporter.com/movies/movie-reviews/the-angry-birds-movie-3-review-jason-sudeikis-josh-gad-1236778671/",
+   "summary": "Josh Gad, Rachel Bloom, Danny McBride and Psalm West also lend their vocal gifts to this latest installment of the hit franchise based on the popular video games.",
+   "source": "THR",
+   "author": "Frank Scheck",
+   "published": "2026-12-21T17:00:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "455cef5588d2e5e4",
+   "title": "Kaia Gerber, Sunita Mani & Lukita Maxwell Wrap “Time-Loop Love Story” ‘Catnap’; David Lowery, Toby Halbrooks & Cassian Elwes Exec-Produce",
+   "link": "https://deadline.com/2026/12/kaia-gerber-sunita-mani-lukita-maxwell-cast-film-catnap-1237255560/",
+   "summary": "EXCLUSIVE: Kaia Gerber (Bottoms), Sunita Mani (GLOW) and Lukita Maxwell (Backrooms) have wrapped filming in Louisville, Kentucky, on “time-loop love story” Catnap. The film marks James M. Johnston’s narrative feature directorial debut and reunites Sailor Bear, the filmmaking collective of Johnston, David Lowery and Toby Halbrooks, with executive producer Cassian Elwes after their 2013 collaboratio",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-21T16:30:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "00b7548c5732798d",
+   "title": "TikTok Star Courtney Michelle Sets ‘Literally Criminal’ Series at Digital Comedy Platform King Jester (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/courtney-michelle-literally-criminal-series-king-jester-1236981297/",
+   "summary": "Social media star and actor Courtney Michelle has set a short-form digital series, “Literally Criminal,” at the newly launched comedy platform King Jester. Created by Michelle (“Based on a True Story,” “Girlwind: LIVE”) and directed by three-time Emmy Award-winning director Jesse Edwards (“The Stolen Valley,” ESPN’s “Draft Academy,” National Geographic’s “The Story of God with […]",
+   "source": "Variety",
+   "author": "Jennifer Maas",
+   "published": "2026-12-21T16:02:33+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2e5a368e9f4e82b3",
+   "title": "Hannah Stocking Stars in ‘Player’ Romantic-Revenge Microdrama, Premiering Exclusively on TikTok",
+   "link": "https://variety.com/2026/digital/news/hannah-stocking-player-microdrama-tiktok-trailer-1236978737/",
+   "summary": "Actress and digital creator Hannah Stocking is headlining another short-form microdrama — coming exclusively to TikTok. Stocking stars in “Player” from Made By Us Studios, a scripted romantic revenge thriller. The series premieres Dec. 29 on TikTok and PineDrama, TikTok’s official microdrama app. “Player” tells a story of “love, betrayal, heartbreak and revenge,” according to […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-21T16:00:00+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "da7383311d077697",
+   "title": "U.K. Court Rejects Performers Union Equity’s Bid to Label Casting Platform Spotlight an Employment Agency",
+   "link": "https://variety.com/2026/biz/news/uk-court-rejects-equity-bid-label-spotlight-employment-agency-1236981201/",
+   "summary": "The U.K.’s Court of Appeal ruled on Monday that Spotlight, the casting directory used by more than 94,000 performers, is not an employment agency. The decision dismissed a challenge from performing arts and entertainment trade union Equity over the subscription fees the platform charges. Lord Justice Bean, vice president of the court’s civil division, gave […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-21T12:23:09+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "a7eab9d1a1164fd9",
+   "title": "Equity Loses Court Appeal To Classify UK Casting Directory Spotlight As Acting “Agency”",
+   "link": "https://deadline.com/2026/12/equity-loses-appeal-casting-directory-spotlight-agency-1237255550/",
+   "summary": "UK acting union Equity has suffered another defeat in its legal battle with casting directory Spotlight. England and Wales’ Court of Appeal has upheld a landmark High Court ruling dismissing Equity’s claim that Spotlight should be classed as an “employment agency.” With about 100,000 actors and performers on its books, Spotlight is used by casting […]",
+   "source": "Deadline",
+   "author": "Jake Kanter",
+   "published": "2026-12-21T11:11:46+00:00",
+   "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "7a0b4c6e902bffe7",
    "title": "‘The Gilded Age’ Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
@@ -11183,212 +11465,6 @@
     "Writers & Directors",
     "Agents & Managers",
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ed71eaa4d5d5239e",
-   "title": "Cinema United Hires New State Government Affairs Director",
-   "link": "https://www.hollywoodreporter.com/business/business-news/cinema-united-new-state-government-affairs-director-1236764902/",
-   "summary": "The movie theater lobbying group has tapped Meg Michiels, formerly of Citigroup, to head up its statehouse efforts.",
-   "source": "THR",
-   "author": "Katie Kilkenny",
-   "published": "2026-11-30T18:13:36+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b9013561f34c26e6",
-   "title": "‘It’s A Miracle’: Comedian Andrew Stanley Sets Debut Special With Nateland Entertainment",
-   "link": "https://deadline.com/2026/11/andrew-stanley-comedian-special-youtube-1237235392/",
-   "summary": "EXCLUSIVE: Comedian Andrew Stanley is partnering with Nate Bargatze’s Nateland Entertainment on the release of his debut special, It’s a Miracle. Filmed over three sold-out shows at the Buckhead Theatre in Stanley’s hometown of Atlanta, GA, it’ll premiere on Nateland’s YouTube page at 7 p.m. CT on Friday, December 4. Check out a trailer above. […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-11-30T17:28:29+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5fded449b803d1a6",
-   "title": "Cedric Nicolas-Troyan To Direct Action Comedy Movie ‘My Girlfriend’s Boyfriend Is A Spy’ From Longshot & AF Films",
-   "link": "https://deadline.com/2026/11/cedric-nicolas-troyan-my-girlfriends-boyfriend-is-a-spy-1237235333/",
-   "summary": "EXCLUSIVE: Longshot and AF Films have joined forces on action comedy My Girlfriend’s Boyfriend Is a Spy, which will be helmed by Cedric Nicolas-Troyan. Longshot Productions is the label launched by The Beekeeper producer Chris Long, per Deadline’s exclusive report in late 2024. AF Films, meanwhile, is Frank Ariza and Manu Vega’s Spain-based indie. Cameras […]",
-   "source": "Deadline",
-   "author": "Stewart Clarke",
-   "published": "2026-11-30T17:00:55+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "221fcaabe8939847",
-   "title": "Sara Boustany, Babou Ceesay & Laith Nakli Latest To Join Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’",
-   "link": "https://deadline.com/2026/11/sara-boustany-joins-martha-and-muhammad-a24-1237235330/",
-   "summary": "EXCLUSIVE: Sara Boustany, star of the buzzy Netflix series The Body, is among three new additions to Martha & Muhammad, the new A24 comedy written, directed by and starring Ramy Youssef. Also newly aboard are Babou Ceesay (Alien: Earth) and Laith Nakli (Your Mother Your Mother Your Mother). Plot and character details for the film, […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-11-30T17:00:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e2987a2aa147a819",
-   "title": "‘The Summer I Turned Pretty: The Movie’ Lands Late June 2027 Theatrical Release",
-   "link": "https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
-   "summary": "Next year’s Independence Day stretch at the box office just got steamy: Amazon MGM Studios has just dated the big screen take of Prime Video’s hit YA series, The Summer I Turned Pretty, for Wednesday, June 30, 2027. The Summer I Turned Pretty: The Movie joins DreamWorks Animation/Universal’s highly anticipated Shrek 5 which is already […]",
-   "source": "Deadline",
-   "author": "Anthony D'Alessandro",
-   "published": "2026-11-30T14:00:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8b31e4bff6c8cd15",
-   "title": "UTA Names Robin Clarke EMEA Brand Advisory Business Lead",
-   "link": "https://www.hollywoodreporter.com/business/business-news/uta-appoints-robin-clarke-emea-brand-advisory-business-lead-1236764771/",
-   "summary": "\"Brands are increasingly looking for more than traditional marketing campaigns: they want to participate meaningfully in the culture their audiences care about,\" the M+C Saatchi Sport & Entertainment exec says.",
-   "source": "THR",
-   "author": "Georg Szalai",
-   "published": "2026-11-30T13:46:15+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "bd80a51982b14de5",
-   "title": "Ilana Glazer & Drew Tarver Join Amy Gledhill’s BBC Rom-Com Series ‘Opening Up’",
-   "link": "https://deadline.com/2026/11/ilana-glazer-drew-tarver-amy-gledhill-opening-up-bbc-romcom-1237235156/",
-   "summary": "EXCLUSIVE: Ilana Glazer and Drew Tarver have joined the cast of Amy Gledhill’s rom-com Opening Up. Patrick Fabian (Better Call Saul) has also taken a supporting role in the upcoming BBC series, which is produced by Avalon. British comedy stalwart Kevin Eldon (Hot Fuzz) will also appear. It will be the first UK project for […]",
-   "source": "Deadline",
-   "author": "Stewart Clarke",
-   "published": "2026-11-30T12:30:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "358adf4fe01c85a2",
-   "title": "‘Plan B’ Producer KOTV Hires Misha Solomon For Scripted Push & Builds Out Sales Team",
-   "link": "https://deadline.com/2026/11/kotv-hires-misha-solomon-english-language-scripted-1237235188/",
-   "summary": "EXCLUSIVE: Montreal-based producer KOTV is renewing its focus on English-language scripted TV with the hire of Misha Solomon as Creative Consultant. His hire comes as KOTV Distribution, the sales arm of the Plan B and The Perfect Storm producer, adds Nicolas Uribe to its ranks as International Distribution Coordinator. Solomon is an experienced scripted TV […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-30T12:00:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "0e63d27a74e9cb32",
-   "title": "Sky Names Music Exec Dan Borrelli First Head of YouTube for Entertainment Group",
-   "link": "https://www.hollywoodreporter.com/business/business-news/sky-entertainment-head-of-youtube-music-exec-dan-borrelli-1236764719/",
-   "summary": "\"YouTube will give us a way to explore new content formats, work with creators and discover emerging talent.\"",
-   "source": "THR",
-   "author": "Georg Szalai",
-   "published": "2026-11-30T10:59:00+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ddad0f65b84e90f4",
-   "title": "Sky Hires First YouTube Chief",
-   "link": "https://deadline.com/2026/11/sky-hires-youtube-chief-dan-borrelli-universal-music-1237235167/",
-   "summary": "Sky has raided Universal Music Group’s Mercury Studios for its first head of YouTube. Dan Borrelli is joining the pay-TV giant to lead global content strategy and creative with a focus on the global platform. He will oversee the development of new genre-led channels, including Sky Arts and Sky Comedy, alongside the growth of existing […]",
-   "source": "Deadline",
-   "author": "Max Goldbart",
-   "published": "2026-11-30T10:12:00+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "58a4c25b8fad5d86",
-   "title": "U.S. Beats Germany to Become Second-Largest Soccer Media Rights Market, Driven by World Cup",
-   "link": "https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/",
-   "summary": "Guess who remains on top! Ampere Research also calls the 2026 Cup next year’s Women’s World Cup \"a chance to convert viewers who tune in for major tournaments\" in the U.S. into fans of national leagues.",
-   "source": "THR",
-   "author": "Georg Szalai",
-   "published": "2026-11-30T10:01:38+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9626d00341d1a455",
-   "title": "‘Outlander’ Star Sam Heughan Joins ‘Lord of the Rings: The Hunt for Gollum’",
-   "link": "https://variety.com/2026/film/global/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719/",
-   "summary": "Now that “Outlander” is over, Sam Heughan is heading to Middle-Earth. Warner Bros. revealed via social media on Monday that the Scottish actor has joined the cast of Andy Serkis’ upcoming “The Lord of the Rings: The Hunt for Gollum,” which wrapped production four days ago. Heughan is playing Berric, one of the last woodmen […]",
-   "source": "Variety",
-   "author": "Ellise Shafer",
-   "published": "2026-11-30T09:39:53+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e5cc3a18224527da",
-   "title": "Georgia Brown Joins Independent Newspaper As CEO Of Studio Arm",
-   "link": "https://deadline.com/2026/11/georgia-brown-joins-independent-studio-1237235147/",
-   "summary": "Former Amazon Europe originals chief Georgia Brown has joined the studio arm of the UK’s Independent newspaper as CEO. Brown is exiting her role as Chief Content Officer at Danish podcast group Podimo, and will lead Independent Studio, which is the Independent’s creator and talent video, podcast and production business. She joins in January 2027. […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-11-30T09:18:09+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
    ],
    "business": true,
    "people": []
