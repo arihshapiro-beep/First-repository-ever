@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:31:21.619030+00:00",
+ "updated": "2026-12-21T02:17:09.019270+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 16,
+ "search_cursor": 18,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,21 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "f7283190ab451a2d",
+   "title": "Kat Dennings Recalls Studio Executive Sat In On Her Fitting “To Make Sure I Didn’t Look Too Fat”",
+   "link": "https://deadline.com/2026/12/kat-dennings-studio-executive-too-fat-1237255381/",
+   "summary": "Kat Dennings recently took to social media to air her grievances, specifically one she’s says has been bothering her for 15 years. “When I was younger in my 20s, I miraculously got a lead role in a movie called Smig & Smorah’s Minchfanist Maylist,” said the actress, who starred in the 2008 film Nick & […]",
+   "source": "Deadline",
+   "author": "Tom Tapp",
+   "published": "2026-12-21T01:56:01+00:00",
+   "found": "2026-12-21T02:17:09.019270+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "a4cbc0f804021361",
    "title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
