@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:17:09.019270+00:00",
+ "updated": "2026-12-21T09:14:26.404382+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 18,
+ "search_cursor": 20,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,67 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "7a0b4c6e902bffe7",
+   "title": "‘The Gilded Age’ Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192/",
+   "summary": "Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in Warfield’s footsteps alongside the show’s creator Julian Fellowes.",
+   "source": "THR",
+   "author": "Ronda Racha Penrice",
+   "published": "2026-12-21T03:11:34+00:00",
+   "found": "2026-12-21T09:14:26.404382+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b2ffad43d000fa19",
+   "title": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon",
+   "link": "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
+   "summary": "We have the first major cast addition for Season 5 of HBO’s hit series The Gilded Age — Peter Gallagher. After The O.C. alum made a surprise cameo at the end of the Season 4 finale of the period drama, he confirmed to Deadline that he will be back next season — in a big […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-21T03:00:00+00:00",
+   "found": "2026-12-21T09:14:26.404382+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "9372d67964451fe5",
+   "title": "‘The Gilded Age’ Co-Showrunners Break Down Season 4 Finale Episode From Couples’ Joy & Heartbreak To Season 5’s European Implications",
+   "link": "https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/",
+   "summary": "SPOILER ALERT: This post spoils major plot points for The Gilded Age Season 4 finale episode. Another season of HBO’s The Gilded Age has come to a close with a packed finale episode. Several tense relationships have mended, and the construction of The Statue of Liberty reached its climax. The action pinged between Peggy’s speech, […]",
+   "source": "Deadline",
+   "author": "Dessi Gomez",
+   "published": "2026-12-21T03:00:00+00:00",
+   "found": "2026-12-21T09:14:26.404382+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ee7c18f7ad294a17",
+   "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+   "link": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
+   "summary": "SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A shotgun wedding! Marital […]",
+   "source": "Variety",
+   "author": "Alison Herman",
+   "published": "2026-12-21T03:00:00+00:00",
+   "found": "2026-12-21T09:14:26.404382+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "f7283190ab451a2d",
    "title": "Kat Dennings Recalls Studio Executive Sat In On Her Fitting “To Make Sure I Didn’t Look Too Fat”",
@@ -11326,38 +11387,6 @@
    "found": "2026-11-30T11:48:25.847403+00:00",
    "tags": [
     "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1994c0d6a4a56a07",
-   "title": "‘White Lotus’ Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)",
-   "link": "https://variety.com/2026/theater/global/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047/",
-   "summary": "Aimee Lou Wood is reuniting with her “White Lotus” co-star Leslie Bibb in London. The duo, who both appeared in Season 3 of Mike White’s hit HBO comedy, are both set to star in a West End revival of John Patrick Shanley’s showbiz comedy “Four Dogs and a Bone.” They will be joined by Archie […]",
-   "source": "Variety",
-   "author": "K.J. Yossman",
-   "published": "2026-11-30T07:30:00+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d66474766fbf6725",
-   "title": "‘Outlander’ Star Sam Heughan Cast In ‘The Hunt For Gollum’",
-   "link": "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/",
-   "summary": "Filming may have wrapped on Warner Bros.’ The Lord of the Rings: The Hunt For Gollum, but director Andy Serkis and company still aren’t done announcing castings. The latest is Outlander star Sam Heughan, who will play Berric, one of the last woodmen of Mirkwood. In Tolkien lore, the woodmen are a groups of Northmen […]",
-   "source": "Deadline",
-   "author": "Tomt",
-   "published": "2026-11-30T06:02:32+00:00",
-   "found": "2026-11-30T11:48:25.847403+00:00",
-   "tags": [
     "Casting",
     "Writers & Directors"
    ],
