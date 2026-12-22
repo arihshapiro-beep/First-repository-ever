@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:13:19.991042+00:00",
+ "updated": "2026-12-22T01:35:56.647105+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 22,
+ "search_cursor": 24,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -377,6 +377,69 @@
  ],
  "items": [
   {
+   "id": "0659079c66ecd0b7",
+   "title": "Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse",
+   "link": "https://deadline.com/2026/12/water-cooler-documentary-switchboard-magazine-acquisition-1237256031/",
+   "summary": "EXCLUSIVE: Switchboard magazine has acquired online rights to Water Cooler, the Oscar-contending documentary that offers a startling view of masked ICE agents executing arrests at a New York City courthouse. Emma V.F. directed the short film that last week made the Oscar-shortlist of 15 films remaining in Academy Award consideration. It won Best Documentary Short […]",
+   "source": "Deadline",
+   "author": "Matthew Carey",
+   "published": "2026-12-21T22:01:46+00:00",
+   "found": "2026-12-22T01:35:56.647105+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "754a4b38948f59df",
+   "title": "Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract",
+   "link": "https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653/",
+   "summary": "The current Independent Production Agreement was to have expired on Jan. 31, 2027.",
+   "source": "THR",
+   "author": "Etan Vlessing",
+   "published": "2026-12-21T21:46:15+00:00",
+   "found": "2026-12-22T01:35:56.647105+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b3e4dce5edca199c",
+   "title": "Fox Sets New Season Winter Premiere Dates For ‘Family Guy’, Bob’s Burgers’, ‘American Dad!’",
+   "link": "https://deadline.com/2026/12/fox-winter-release-dates-family-guy-bobs-burgers-1237255885/",
+   "summary": "Fox has set winter premiere dates for new seasons of Family Guy, Bob’s Burgers and Amercan Dad!, all set to debut in February. Family Guy kicks off the new Sunday night Animation Domination lineup on Sunday, February 21 with its Season 25 premiere at 8 pm. Following a new episode of The Simpsons at 8:30 […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-21T20:00:00+00:00",
+   "found": "2026-12-22T01:35:56.647105+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "2aba50cf1d5e537c",
+   "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
+   "link": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
+   "summary": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff, shared the new structure for the legal organization at Skydance (read it below). He […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-21T19:48:05+00:00",
+   "found": "2026-12-22T01:35:56.647105+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "9be859158f6998bf",
    "title": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
    "link": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/",
@@ -401,6 +464,22 @@
    "author": "Ryan Gajewski",
    "published": "2026-12-21T19:00:54+00:00",
    "found": "2026-12-21T19:13:19.991042+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "afc5bebf8312ad9e",
+   "title": "‘Dungeon Crawler Carl’ Movie in the Works With Taika Waititi, Universal to Join Peacock Series",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/dungeon-crawler-carl-movie-taika-waititi-universal-series-1236781440/",
+   "summary": "The studio is developing a feature in tandem with the television project from Seth MacFarlane's Fuzzy Door that adapts Matt Dinniman's books.",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-21T19:00:54+00:00",
+   "found": "2026-12-22T01:35:56.647105+00:00",
    "tags": [
     "Writers & Directors",
     "Deals & Projects"
@@ -651,9 +730,9 @@
    "published": "2026-12-21T11:11:46+00:00",
    "found": "2026-12-21T19:13:19.991042+00:00",
    "tags": [
-    "Writers & Directors",
     "Agents & Managers",
-    "Casting"
+    "Casting",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -11295,101 +11374,6 @@
    "people": []
   },
   {
-   "id": "4298e96212440af9",
-   "title": "Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.",
-   "link": "https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/",
-   "summary": "EXCLUSIVE: Renowned filmmaker Yance Ford (Strong Island, Power) is joining the Oscar-contending documentary Buckskin as an executive producer. The film directed by Mars Verrone won the Silver Hugo for Best Documentary Short at the Chicago International Film Festival, the Freedom 250 Award at the Nashville Film Festival, and the Documentary Shorts Competition award at the […]",
-   "source": "Deadline",
-   "author": "Matthew Carey",
-   "published": "2026-12-01T01:02:05+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e89c1858f415d930",
-   "title": "CJ’s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422/",
-   "summary": "Two Korean dramas from CJ Group’s short-form venture Studio Shortnapse, one starring I.O.I’s Choi Yoo-jung, are coming to microdrama platform FlareFlow along with AI-produced adaptations of hit Chinese web fiction. FlareFlow operator COL Group International, the overseas arm of Shenzhen-listed COL Group, will roll out the new titles between December and the end of the […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-01T00:50:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "42f709fea1c390b3",
-   "title": "Hollywood Storm Warning: Studios, Streamers & Agencies Offer Work Options As Torrential Rain Expected To Drench L.A.",
-   "link": "https://deadline.com/2026/11/la-storm-rain-hollywood-effects-studio-streamers-closures-1237235856/",
-   "summary": "EXCLUSIVE: Studio lots across the town will be wet and virtually empty on Tuesday due to the storm set to hit L.A. County starting late tonight. Warner Bros already hit the pause button this afternoon on Tuesday’s L.A. Dune Part 3 premiere, as the National Weather System and city officials warned of flooding, mudslides and […]",
-   "source": "Deadline",
-   "author": "Dominic Patten",
-   "published": "2026-12-01T00:47:12+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "03d9c17230dd771c",
-   "title": "Josh Soskin, Filmmaker Behind Shia LaBeouf’s ‘The Rooster Prince,’ Signs with CAA (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/josh-soskin-shia-labeouf-the-rooster-prince-caa-1236765039/",
-   "summary": "Soskin wrote and directed 'Rooster Prince,' based on his relationship with his brother.",
-   "source": "THR",
-   "author": "Aaron Couch",
-   "published": "2026-11-30T23:46:26+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "87b4df7ffc85a220",
-   "title": "DIRECTV Sets Sights on SVODS With $27.99/mo. Netflix, HBO Max and Apple TV Bundle Deal",
-   "link": "https://variety.com/2026/shopping/news/directv-svod-netflix-hbo-max-apple-tv-bundle-deal-dec-2026-1236961257/",
-   "summary": "DIRECTV is branching out beyond its live streaming offerings and into on-demand programming with a new bundle deal that combines Netflix, HBO Max and Apple TV for one low price. The new offer dropped this week and gets you access to all three streaming services starting from just $27.99/month. The deal saves you 20% versus […]",
-   "source": "Variety",
-   "author": "Tim Chan",
-   "published": "2026-11-30T23:34:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2059666de7320b4d",
-   "title": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
-   "link": "https://variety.com/2026/tv/news/demon-slayer-edgerunners-2-top-netflix-new-monthly-anime-chart-1236961370/",
-   "summary": "Netflix is giving anime its own front-of-house destination. Starting Dec. 1, the streamer is rolling out “Home of Anime” worldwide, a dedicated hub placed prominently on members’ homepages across TV, web and mobile. The move follows audience behavior on the platform. Close to half of Netflix members watched anime during the past year, and “anime” […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-11-30T22:40:24+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
    "id": "ef38885fe444bb90",
    "title": "‘The Editor,’ a Spanish Newsroom Drama, Asks: ‘Who Watches the Watchers?’ Says Director Dani de la Orden",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWpKQVA0LXgtSDJpNVBVdkJqbm1naHJJWEpTVnF1QUJMZ3FZU2FlZHhkRmFoMTFBU3BoQ3FWN283QTFCVUUwNS1feldSTUJmTEFETlZFTVFfY1QxVkdLOFpMZzhONVhrUi1lbDFhNkYxbDY1UGlXS1R4a0JLeE1Kb3BzRVY0MG9kR1RJWWpRc2V3am14bDdLR0dLRWFBUTgxaTF3aTY2WQ?oc=5",
@@ -11405,69 +11389,6 @@
    "people": [
     "Alejandro Hernandez"
    ]
-  },
-  {
-   "id": "0c114d128a1efb1a",
-   "title": "Where to Watch Disney’s ‘Holiday Spectacular’ With ‘DWTS’ Cast, Aespa, Kelly Clarkson and More",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-disney-holiday-spectacular-2026-special-free-stream-1236765249/",
-   "summary": "Hosted by Derek Hough and narrated by Quinta Brunson, the two-hour special also features performances by Alanis Morissette, Madison Beer, The War and Treaty, Anthony Ramos and Warren Zeiders.",
-   "source": "THR",
-   "author": "Erin Lassner",
-   "published": "2026-11-30T22:33:53+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c910f8463d81dabb",
-   "title": "‘Bad Monkey’ Lands Early Season 3 Renewal At Apple",
-   "link": "https://deadline.com/2026/11/bad-monkey-season-3-renewal-apple-tv-1237235655/",
-   "summary": "Apple TV has renewed Bad Monkey for a third season, just days ahead of its upcoming second season premiere on December 2. The comedy’s Season 2 will air one episode at premiere with new episodes dropping Wednesdays until February 3. The series is executive produced and led by Vince Vaughn in the role of Andrew […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-11-30T22:15:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "af57da0443369fd4",
-   "title": "Charles Tremblay Exits TIFF: The Market After Inaugural Edition",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/charles-tremblay-exits-tiff-the-market-1236765227/",
-   "summary": "The distribution veteran launched the Toronto Film Festival’s big-bet official market in September with funding from the federal government.",
-   "source": "THR",
-   "author": "Etan Vlessing",
-   "published": "2026-11-30T21:37:45+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e13a98581127f5bb",
-   "title": "‘Concrete Land’ Director to Buy Land for Family in Doc With Doha Prize Money, but Adds, ‘They Changed My Life More Than I Changed Theirs’",
-   "link": "https://variety.com/2026/film/global/concrete-land-asmahan-bkerat-doha-1236960851/",
-   "summary": "A pet sheep named Badrya brought Palestinian-Jordanian filmmaker Asmahan Bkerat and her childhood friend and creative partner Ban Maraqa into the lives of the Najars, an Afro-Palestinian Bedouin family living on the outskirts of Amman. Intrigued when they spotted the family’s grandmother, Hakima, walking her sheep on a leash, the pair struck up a conversation. […]",
-   "source": "Variety",
-   "author": "Essie Assibu",
-   "published": "2026-11-30T19:20:11+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "463682ba56a3cb7c",
