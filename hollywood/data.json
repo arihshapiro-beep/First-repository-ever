@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:35:56.647105+00:00",
+ "updated": "2026-12-22T09:06:03.245655+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 24,
+ "search_cursor": 26,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,23 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "14194c43ed4aef8a",
+   "title": "Great North Scribes Deal: Writers Guild Canada Reach Extension Pact With Film & TV Producers",
+   "link": "https://deadline.com/2026/12/writers-guild-canada-tentative-agreement-1237256149/",
+   "summary": "Almost nowhere says Christmas like Canada, and besides the snow, cold and being home to Santa Claus himself, the Great North today handed out a nicely wrapped present to screenwriters. Just days before the big day, the Writers Guild of Canada scored tentative deal with independent film producers and TV producers that extends the current […]",
+   "source": "Deadline",
+   "author": "Dominic Patten",
+   "published": "2026-12-22T01:40:21+00:00",
+   "found": "2026-12-22T09:06:03.245655+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "0659079c66ecd0b7",
    "title": "Switchboard Magazine Acquires Oscar-Shortlisted ‘Water Cooler,’ Emma V.F.’s Chilling Examination Of ICE Agents AT NYC Courthouse",
@@ -440,6 +457,21 @@
    "people": []
   },
   {
+   "id": "0f4a12917af1f7ee",
+   "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
+   "link": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
+   "summary": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff, shared the new structure for the legal organization at Skydance (read it below). He […]",
+   "source": "Variety",
+   "author": "Todd Spangler",
+   "published": "2026-12-21T19:48:05+00:00",
+   "found": "2026-12-22T09:06:03.245655+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "9be859158f6998bf",
    "title": "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
    "link": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/",
@@ -481,8 +513,8 @@
    "published": "2026-12-21T19:00:54+00:00",
    "found": "2026-12-22T01:35:56.647105+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -11337,38 +11369,6 @@
    "tags": [
     "Agents & Managers",
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "68b08b434c26b5f9",
-   "title": "Samsung TV Plus Names EMEA Chief To Replace Gus Grimaldi",
-   "link": "https://deadline.com/2026/12/samsung-tv-plus-names-emea-chief-1237235284/",
-   "summary": "EXCLUSIVE: Samsung TV Plus has appointed Asia-Pacific boss Brigitte Slattery as its EMEA chief. Based in London, Slattery will be Head of Samsung TV Plus EMEA. She replaced Gus Grimaldi, who recently joined Versant Media as Vice President of International Distribution at CNBC. Best known as a TV set maker, Samsung has pushed heavily into […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-01T09:00:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1065e3e4b8e67d3f",
-   "title": "‘The Great British Bake Off,’ ‘Ghosts,’ ‘The 1% Club’ Head to Southeast Asia as BBC Studios Extends Banijay Asia Pact (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/news/bake-off-ghosts-1-club-southeast-asian-remakes-bbc-studios-banijay-asia-1236960782/",
-   "summary": "Local versions of BBC Studios hits including “The 1% Club,” “Ghosts,” “The Great British Bake Off” and “Dancing With the Stars” are headed for Southeast Asia after Banijay Asia widened its production alliance with the British company beyond India. Under the multi-year pact, Banijay Asia gets exclusive rights to remake titles from BBC Studios’ scripted […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-01T01:50:00+00:00",
-   "found": "2026-12-01T02:28:50.918087+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
    ],
    "business": true,
    "people": []
