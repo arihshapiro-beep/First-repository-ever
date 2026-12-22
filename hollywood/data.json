@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:55:35.016782+00:00",
+ "updated": "2026-12-22T22:07:37.254259+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 28,
+ "search_cursor": 30,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,96 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "72e7251a287633ae",
+   "title": "CNN Renews ‘Have I Got News For You’ For Sixth Season",
+   "link": "https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776/",
+   "summary": "CNN has renewed Have I Got News For You for a sixth season, with the series returning on Jan. 30 for an expanded run of 20 new episodes. The network is bringing its traditional spring and fall seasons together for the single extended run this year. The 9 p.m. ET Saturday night show, hosted by […]",
+   "source": "Deadline",
+   "author": "Ted Johnson",
+   "published": "2026-12-22T19:50:20+00:00",
+   "found": "2026-12-22T22:07:37.254259+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6a59fd297f2ea234",
+   "title": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
+   "link": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432/",
+   "summary": "Have I got news for you about “Have I Got News For You.” CNN has renewed the comedy-news program — one of the most-watched and most-streamed series on its schedule — for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes. combining what have been typically been two separate […]",
+   "source": "Variety",
+   "author": "Brian Steinberg",
+   "published": "2026-12-22T19:00:00+00:00",
+   "found": "2026-12-22T22:07:37.254259+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "973172c78c3df869",
+   "title": "Netflix’s World Cup Deal Gets A Bipartisan Congressional Red Card: “A Streaming Paywall Would Hit American Soccer Fans In The Pocket”",
+   "link": "https://deadline.com/2026/12/netflix-world-cup-deal-streaming-paywall-congress-1237255343/",
+   "summary": "EXCLUSIVE: A posse of Democrats and Republicans have banded together to call offside on Netflix’s $3.5 billion deal with FIFA for the U.S. rights to the next two World Cups. With language that is similar to comments by the Lachlan Murdoch-captained Fox after the 2026 tournament broadcaster came up short last week in its bid […]",
+   "source": "Deadline",
+   "author": "Dominic Patten",
+   "published": "2026-12-22T17:58:27+00:00",
+   "found": "2026-12-22T22:07:37.254259+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "09bc10ce87bb590f",
+   "title": "Hoon Lee Didn’t Have an Agent or Manager. Then He Got an Audition for ‘East of Eden’",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/hoon-lee-east-of-eden-golden-globes-interview-1236782243/",
+   "summary": "The Golden Globe nominee was \"in the woods alone\" and trying to take charge of his career. He reflects on that period leading to the accolades coming his way for Netflix's acclaimed limited series.",
+   "source": "THR",
+   "author": "David Canfield",
+   "published": "2026-12-22T17:57:01+00:00",
+   "found": "2026-12-22T22:07:37.254259+00:00",
+   "tags": [
+    "Agents & Managers"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "6a5097a039e78c57",
+   "title": "AMC’s Leawood & Lionsgate Win Rights To Gerard Butler Action Pic ‘Empire City’ Marking Leawood’s First Acquisition & An Intriguing Model",
+   "link": "https://deadline.com/2026/12/gerard-butler-movie-empire-city-sells-amc-leawood-lionsgate-1237256472/",
+   "summary": "EXCLUSIVE: A big indie film deal is almost done just before the holiday as we can reveal that AMC’s new distribution label Leawood Films and Lionsgate have come out victorious in the multi-buyer battle for U.S. rights to the Gerard Butler and Hayley Atwell action movie Empire City. The groundbreaking deal, which is in its […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-22T17:15:00+00:00",
+   "found": "2026-12-22T22:07:37.254259+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "c42a2bc9d2a1b6db",
+   "title": "The Black Film Critics Circle Names ‘The Odyssey’ Best Film of 2026",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/2026-black-film-critics-circle-awards-winners-1236781766/",
+   "summary": "The Christopher Nolan epic leads with five awards, including best ensemble performance.",
+   "source": "THR",
+   "author": "Brande Victorian",
+   "published": "2026-12-22T17:00:00+00:00",
+   "found": "2026-12-22T22:07:37.254259+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "323f920d697d759d",
    "title": "ABC News and Audiochuck Alum Reena Mehta Named CEO of Pushkin Industries",
@@ -464,8 +554,8 @@
    "published": "2026-12-22T16:00:00+00:00",
    "found": "2026-12-22T16:55:35.016782+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -11116,232 +11206,6 @@
    "tags": [
     "Writers & Directors",
     "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3c28c804a9865a19",
-   "title": "Netflix Lands Courteney Cox’s True Crime Thriller ‘Evil Genius’ Starring Patricia Arquette And David Harbour",
-   "link": "https://deadline.com/2026/12/netflix-courtney-cox-evil-genius-1237237420/",
-   "summary": "EXCLUSIVE: Following its world premiere at the Toronto Film Festival, Netflix has come on to the true crime thriller pic Evil Genius from director Courteney Cox. Patricia Arquette and David Harbour star in the pic from a script by Courtenay Miles. The remaining cast includes David-Michael Chernus, Garret Dillahunt, Ryan Eggold, Tom McCarthy, Danielle MacDonald, […]",
-   "source": "Deadline",
-   "author": "Justin Kroll",
-   "published": "2026-12-01T22:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "05e37e038928bece",
-   "title": "‘Power: Legacy’ Sets Return Of Carmela Zumbado As Series Regular Alongside Chloe Bailey, Alexander Hodge, Alice Hewkin & Anthony Lee Medina",
-   "link": "https://deadline.com/2026/12/power-legacy-series-regulars-carmela-zumbado-chloe-bailey-1237237615/",
-   "summary": "Production is officially underway in New York on Power: Legacy, the latest installment of the Starz Power franchise series from Gary Lennon (Power Book IV: Force, Hightown), which will follow the main timeline following the events of the Power Book IV: Force series finale. Carmela Zumbado will return as Mireya from Force in a series […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-12-01T21:30:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a6527a74b9cc3ee7",
-   "title": "Dove Cameron Joins ‘The Hunting Wives’ Season 3",
-   "link": "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
-   "summary": "Dove Cameron is moving from one erotic thriller to another. The 56 Days star has joined the upcoming third season of Netflix’s The Hunting Wives as a series regular. The series, from creator Rebecca Cutter, Lionsgate Television and 3 Arts Entertainment, was renewed for a third season in October, ahead of Season 2’s Thanksgiving release. […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-01T20:55:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9a2d6bcaf345713d",
-   "title": "‘Hunting Wives’ Season 3 Casts Dove Cameron",
-   "link": "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-dove-cameron-1236962322/",
-   "summary": "Dove Cameron has joined “The Hunting Wives” Season 3 at Netflix, Variety has learned. News of Cameron’s casting comes less than two weeks after the launch of Season 2 of the popular drama series, which was renewed for its third season back in October. Cameron will appear in a series regular role, though exact character […]",
-   "source": "Variety",
-   "author": "Joe Otterson",
-   "published": "2026-12-01T20:55:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5d664811643ee99e",
-   "title": "‘You Can See Everything’ Named Best Film Of 2026 By New York Film Critics Circle",
-   "link": "https://deadline.com/2026/12/new-york-film-critics-2026-winners-1237236684/",
-   "summary": "The New York Film Critics Circle has named You Can See Everything its Best Film of the year, a rare documentary to take that spot. The kudos arrives amid a blockbuster box office run for the buzzy A24 film by Nathan Fielder and Lance Oppenheim that debuted at Telluride. The award capped the group’s tally […]",
-   "source": "Deadline",
-   "author": "Jill Goldsmith",
-   "published": "2026-12-01T19:19:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "86f6ebad4f2bf60c",
-   "title": "Angela Russo-Otstot Named President Of AGBO, Adding To Her Chief Creative Officer Role",
-   "link": "https://deadline.com/2026/12/avengers-doomsday-agbo-angela-russo-otstot-1237237186/",
-   "summary": "AGBO’s Chief Creative Officer Angela Russo-Otstot has been promoted and will add the title of President at the Anthony and Joe Russo co-founded studio. In her expanded role, Russo-Otstot will serve as AGBO’s day-to-day creative leader, guiding the company’s creative strategy, overseeing its film and TV slate from development through production and release, and heading […]",
-   "source": "Deadline",
-   "author": "Anthony D'Alessandro",
-   "published": "2026-12-01T19:00:21+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2eb660b39ec6dd93",
-   "title": "AGBO Names Angela Russo-Otstot as President, Expanding Her Role From Chief Creative Officer",
-   "link": "https://variety.com/2026/film/news/agbo-angela-russo-otstot-named-president-cco-1236961505/",
-   "summary": "Angela Russo-Otstot has been named president of AGBO, expanding her current role as Chief Creative Officer. AGBO partners Anthony and Joe Russo, Donald Mustard and Chris Brearton announced the news on Tuesday. In her expanded role, Russo-Otstot will serve as AGBO’s day-to-day creative leader, guiding the company’s creative strategy, overseeing its film and television slate […]",
-   "source": "Variety",
-   "author": "Angelique Jackson",
-   "published": "2026-12-01T19:00:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c6b89d4b9ebfa036",
-   "title": "‘The Hunger Games: Sunrise on the Reaping’ Sets Limited-Edition 4K Steelbook Release",
-   "link": "https://variety.com/2026/shopping/news/hunger-games-sunrise-on-the-reaping-steelbook-4k-buy-online-1236962167/",
-   "summary": "“The Hunger Games: Sunrise on the Reaping” is still dominating the box office, but fans can already secure a copy of the latest installment in Lionsgate’s dystopian franchise for their physical media collections. The film, which hit theaters Nov. 20, is now available to pre-order in a limited-edition, Amazon-exclusive 4K Ultra HD Steelbook for $34.99. […]",
-   "source": "Variety",
-   "author": "Anna Tingley",
-   "published": "2026-12-01T18:01:09+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "4f785704f8ce3875",
-   "title": "Adele Lim, ‘Crazy Rich Asians’ TV Series Showrunner & EP, Signs Overall Deal With HBO Max & Warner Bros. Television",
-   "link": "https://deadline.com/2026/12/adele-lim-deal-hbo-max-warner-bros-television-1237236688/",
-   "summary": "EXCLUSIVE: Adele Lim has signed an overall deal with HBO Max and Warner Bros. Television. Through an exclusive, multiyear pact, Lim will develop and produce new TV projects. Most recently, Lim adapted the Crazy Rich Asians novels by Kevin Kwan for a one-hour drama series which was greenlit at HBO in early October. She will […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-12-01T18:00:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "82b95dc9280d438d",
-   "title": "LGBTQ Film Festival NewFest Names Andrew Peterson as Executive Director (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/columns/new-york-city-lgbtq-film-festival-newfest-andrew-peterson-executive-director-1236961399/",
-   "summary": "New York City’s leading LGBTQ+ film festival NewFest has named Andrew Peterson as its next executive director. Peterson, who has led the Minnesota filmmaker support organization FilmNorth for 14 years and programmed the Provincetown International Film Festival since 2006, begins at NewFest on Jan. 4. “NewFest audiences are some of the most passionate anywhere,” Peterson […]",
-   "source": "Variety",
-   "author": "Marc Malkin",
-   "published": "2026-12-01T18:00:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "6ff32cf81b971267",
-   "title": "Coco König Joins Bailee Madison In Darkly Comic Thriller ‘In The Blue’",
-   "link": "https://deadline.com/2026/12/coco-konig-joins-in-the-blue-bailee-madison-1237237215/",
-   "summary": "EXCLUSIVE: Austrian-Hungarian actress Coco König will round out the cast of In the Blue, a darkly comic thriller from writer-directors Lucy Powers and Delilah Napier, which has wrapped filming in Los Angeles. Character details are being kept under wraps. König joins the previously announced Bailee Madison, Adam Goldberg, Sasha Lane, Nat Faxon, Betsy Brandt, Maddox […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-01T17:38:39+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a4c37828cd4e88c1",
-   "title": "Podcast Company Acast Agrees to Acquire Libsyn in $103 Million Deal",
-   "link": "https://www.hollywoodreporter.com/business/digital/podcast-company-acast-agrees-to-acquire-rival-libsyn-1236765922/",
-   "summary": "The deal will make Acast the largest pure-play podcasting company in the U.S.",
-   "source": "THR",
-   "author": "Caitlin Huston",
-   "published": "2026-12-01T17:21:34+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c14ec52b200f7ff7",
-   "title": "Filmmaker Maria Belafonte Signs With Black Bear For Representation",
-   "link": "https://deadline.com/2026/12/maria-belafonte-signs-with-black-bear-representation-1237237008/",
-   "summary": "EXCLUSIVE: Writer, director and producer Maria Belafonte, whose feature debut Pockets Of Heaven is in post, has signed with Black Bear for representation. Belafonte, the granddaughter of Hollywood icon and civil rights trailblazer Harry Belafonte, has signed with Joanne Wiles at Black Bear. Brandon Wilson (Nickel Boys), model Soap Collins, and Aaron Holliday (Sharp Objects) […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-12-01T17:15:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "cf36d6a3addc982a",
-   "title": "NBCUniversal Acquires Oscar Contender ‘The Second Life Of Freddie Nole,’ Sets Peacock Premiere Date",
-   "link": "https://deadline.com/2026/12/the-second-life-of-freddie-nole-nbcuniversal-acquisition-1237236696/",
-   "summary": "EXCLUSIVE: NBCUniversal has acquired rights to The Second Life of Freddie Nole, an award-winning short documentary about a man who spent nearly half a century behind bars and now dedicates himself to helping newly freed prisoners. The film directed by Dana Nachman has won jury prizes at the Philadelphia Film Festival, Naples International Film Festival, […]",
-   "source": "Deadline",
-   "author": "Matthew Carey",
-   "published": "2026-12-01T17:00:00+00:00",
-   "found": "2026-12-01T21:26:22.344646+00:00",
-   "tags": [
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
