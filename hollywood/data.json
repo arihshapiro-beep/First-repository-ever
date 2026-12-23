@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:56:33.759714+00:00",
+ "updated": "2026-12-23T23:10:31.743866+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 36,
+ "search_cursor": 38,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,84 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "fdfebc18eb1e5fb8",
+   "title": "‘East Of Eden’ Showrunner Zoe Kazan & Composer Laura Karpman On Finding The Sound Of Steinbeck’s Family Saga—The Process",
+   "link": "https://deadline.com/video/east-of-eden-interview-zoe-kazan-laura-karpman/",
+   "summary": "In the darkest shadows of nightfall, Cathy Ames’ (Florence Pugh) hand reaches out of the mud in the opening moments of Netflix’s East of Eden, startling Adam Trask (Christopher Abbott), who sees the broken, bloodied woman struggling to stay conscious. Writer and co-showrunner Zoe Kazan, whose grandfather Elia Kazan directed the 1955 film starring James […]",
+   "source": "Deadline",
+   "author": "Destiny Jackson",
+   "published": "2026-12-23T23:00:00+00:00",
+   "found": "2026-12-23T23:10:31.743866+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "bf8320c901ec3d2f",
+   "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+   "link": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/",
+   "summary": "Warner Bros. Pictures, Clockwork and New Line Cinema have added and rescheduled several films on their calendars heading into the new year, including “The Conjuring” spinoff “The Revenge of La Llorona,” Mary Bronstein’s “Nasty” and an untitled M. Night Shyamalan blockbuster. New Line has re-dated “The Revenge of La Llorona” for May 2027 after previously […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-23T20:00:08+00:00",
+   "found": "2026-12-23T23:10:31.743866+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e1249ed8d9bb5c1c",
+   "title": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar",
+   "link": "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-release-warner-bros-animal-friends-nasty-1236783254/",
+   "summary": "Also landing release dates are the Jenna Ortega thriller 'Nasty' and the horror sequel 'The Revenge of La Llorona.'",
+   "source": "THR",
+   "author": "Ryan Gajewski",
+   "published": "2026-12-23T20:00:00+00:00",
+   "found": "2026-12-23T23:10:31.743866+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "05fa8b888ac45429",
+   "title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
+   "summary": "Christmas has come early for Mary Bronstein. The director’s latest film “Nasty” will keep its title, despite recent opposition from Universal Pictures and its forthcoming Christmas comedy “Naughty.” Variety told you a month ago that Bronstein’s next movie – a Jenna Ortega vehicle about an Olympic hopeful with a nightmare coach in Rose Byrne – […]",
+   "source": "Variety",
+   "author": "Matt Donnelly",
+   "published": "2026-12-23T19:55:00+00:00",
+   "found": "2026-12-23T23:10:31.743866+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "601f20a42d6d43ee",
+   "title": "Live Streamer Frndly TV Sets ‘Buy One, Get One Free’ Subscription Offer for the Holidays",
+   "link": "https://variety.com/2026/shopping/news/frndly-tv-streaming-deal-december-2026-subscription-offer-1236983046/",
+   "summary": "Live TV streamer Frndly TV is hoping to win over some new customers before the year is over, with a “buy one, get one free” offer on monthly subscription plans. New users can sign up for a Frndly TV Classic Subscription at the regular rate of $10.99 for their first month and then get the […]",
+   "source": "Variety",
+   "author": "Tim Chan",
+   "published": "2026-12-23T19:15:31+00:00",
+   "found": "2026-12-23T23:10:31.743866+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "012bcd257dce2889",
    "title": "‘The Legend Of Vox Machina’ Sets Release Date For Fifth & Final Season; First-Look Photos",
@@ -496,9 +574,9 @@
    "published": "2026-12-23T11:14:15+00:00",
    "found": "2026-12-23T17:56:33.759714+00:00",
    "tags": [
-    "Writers & Directors",
     "Agents & Managers",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -10866,23 +10944,6 @@
    "found": "2026-12-03T19:38:08.127928+00:00",
    "tags": [
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5668fabfdaab771e",
-   "title": "Vincent D’Onofrio Signs With Strand Entertainment",
-   "link": "https://deadline.com/2026/12/vincent-donofrio-signs-strand-entertainment-1237238655/",
-   "summary": "EXCLUSIVE: Emmy-nominated actor Vincent D’Onofrio has signed with Strand Entertainment for management. D’Onofrio recently wrapped Netflix’s Vegas drama series The Roman, opposite Oscar Isaac, Alec Baldwin, Betty Gilpin and Kate Mara. He can currently be seen starring as Wilson Fisk in Disney+’s Daredevil: Born Again and was most recently seen on the big screen in […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-02T18:20:07+00:00",
-   "found": "2026-12-03T19:38:08.127928+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
