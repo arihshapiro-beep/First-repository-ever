@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:32:19.885399+00:00",
+ "updated": "2026-12-23T10:21:03.271192+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 32,
+ "search_cursor": 34,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -377,6 +377,21 @@
  ],
  "items": [
   {
+   "id": "a987bd7a465f7ffe",
+   "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+   "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+   "summary": "Cut back to late July 2024 in Hall H at San Diego Comic-Con. As Disney executives watched the mic drop unveiling of Iron Man thespian Robert Downey, Jr. as Avengers: Doomsday main baddie, Victor Von Doom, it became immediately apparent that the stakes for this Marvel Cinematic Universe tentpole would be more epic than any […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-23T05:02:17+00:00",
+   "found": "2026-12-23T10:21:03.271192+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "97fe54ab3e4017c9",
    "title": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
    "link": "https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/",
@@ -386,8 +401,8 @@
    "published": "2026-12-23T02:01:09+00:00",
    "found": "2026-12-23T02:32:19.885399+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -402,8 +417,8 @@
    "published": "2026-12-22T22:10:03+00:00",
    "found": "2026-12-23T02:32:19.885399+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -11163,52 +11178,6 @@
    "people": [
     "Lucas Hedges"
    ]
-  },
-  {
-   "id": "df9d9ee85e5e17b4",
-   "title": "Mark Milsome Foundation Launches Anonymous Service To Gather Data On Crew Experiences",
-   "link": "https://deadline.com/2026/12/mark-milsome-foundation-launches-anonymous-service-1237238162/",
-   "summary": "The Mark Milsome Foundation (MMF), which emerged after the tragic death of the camera operator, has launched an anonymous service to gather data on film and TV crew’s experiences regarding sexual harassment, bullying, racism, discrimination, intimidation and health and safety. The foundation will share the data with the anonymous whistleblowing body, the Creative Industries Independent […]",
-   "source": "Deadline",
-   "author": "Max Goldbart",
-   "published": "2026-12-02T10:08:49+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "20088fcc71a5e26c",
-   "title": "Guardian Sets December 7 Free Release Date For Gaza Documentary ‘NAZA’",
-   "link": "https://deadline.com/2026/12/guardian-naza-december-7-release-free-1237238150/",
-   "summary": "The Guardian has announced that award-winning documentary NAZA, exposing the Israeli military’s targeting of civilian sites in Gaza, will be made available for free on its site from December 7 in more than 20 languages. The UK-based newspaper, which reaches around 120 million unique users a month, is a producer on the film by Israeli […]",
-   "source": "Deadline",
-   "author": "Melanie Goodfellow",
-   "published": "2026-12-02T10:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9ae5d2964bc4d964",
-   "title": "Anthony Chen’s First Series ‘Fish Head Curry’ Wraps In Chengdu With Vivian Wu & Wu Kang-ren Heading Cast",
-   "link": "https://deadline.com/2026/12/anthony-chen-wu-kang-ren-vivian-wu-fish-head-curry-1237236784/",
-   "summary": "Fish Head Curry, a 13-episode urban family drama created by Singaporean filmmaker Anthony Chen, has wrapped the main portion of its shoot in Chengdu, China. The ensemble cast is headed by Vivian Wu, known internationally for The Last Emperor and The Joy Luck Club, and Wu Kang-ren, who won Best Actor at Taiwan’s Golden Horse […]",
-   "source": "Deadline",
-   "author": "Liz Shackleton",
-   "published": "2026-12-02T08:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "ef38885fe444bb90",
