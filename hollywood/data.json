@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:21:03.271192+00:00",
+ "updated": "2026-12-23T17:56:33.759714+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 34,
+ "search_cursor": 36,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,133 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "012bcd257dce2889",
+   "title": "‘The Legend Of Vox Machina’ Sets Release Date For Fifth & Final Season; First-Look Photos",
+   "link": "https://deadline.com/gallery/the-legend-of-vox-machina-season-5-release-date-photos/",
+   "summary": "Prime Video has set April 14, 2027 for the premiere of the fifth and final season of animated series The Legend of Vox Machina, The series will continue its usual rollout, dropping three episodes weekly on the streaming network. Prime Video also released several first-look Season 5 photos, which you scroll through in the gallery […]",
+   "source": "Deadline",
+   "author": "Denise Petski",
+   "published": "2026-12-23T17:51:58+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b905dec70049e86e",
+   "title": "‘Nemesis’: Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts",
+   "link": "https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/",
+   "summary": "EXCLUSIVE: Netflix’s crime drama Nemesis will return for its second season without a third of its Season 1 main cast. Four series regulars, Gabrielle Dennis, Domenick Lombardozzi, Ariana Guerra and Cedric Joe, are not coming back, Deadline has learned. According to sources, their exit, which comes six months after Nemesis was renewed for a second […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-23T17:00:00+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "311fa32a7219e590",
+   "title": "Aura Entertainment Acquires U.S. Rights To Sci-Fi ‘UAP’ With Joel Courtney, Celeste O’Connor, Josh Macqueen, Charlie Evans & Amelie Zilber",
+   "link": "https://deadline.com/2026/12/joel-courtney-sci-fi-uap-us-release-aura-entertainment-1237257219/",
+   "summary": "EXCLUSIVE: Aura Entertainment has acquired U.S. rights to UAP, the sci-fi thriller from director and writer Mason Howard marking his feature directorial debut. Starring are Joel Courtney (The Kissing Booth), Celeste O’Connor (Ghostbusters: Frozen Empire), Josh Macqueen (Motorheads), Charlie Evans (Off Campus), and Amelie Zilber (Slanted). The synopsis reads: “During a Fourth of July reunion, […]",
+   "source": "Deadline",
+   "author": "Andreas Wiseman",
+   "published": "2026-12-23T16:30:00+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Casting",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "42e1872a09664e15",
+   "title": "‘Chronovisor’ Lands Limited Christmas VOD Release",
+   "link": "https://deadline.com/2026/12/chronovisor-christmas-vod-grasshopper-film-1237257365/",
+   "summary": "Jack Auen and Kevin Walker’s buzzy sci-fi feature Chronovisor will be available to purchase for a limited period over the Christmas break through Grasshopper Film’s VOD platform Watch. The film will be available to purchase for a 3-day rental period from Christmas Day through December 31. The film will continue its theatrical run in arthouse […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-23T16:14:47+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8c0c1a2216ad29d3",
+   "title": "‘Nocturne’ Showrunners Break Down Jonah’s Secret Twin, Tragic Backstory and That Cliffhanger Ending",
+   "link": "https://www.hollywoodreporter.com/tv/tv-features/nocturne-finale-cliffhanger-showrunners-interview-apple-1236780943/",
+   "summary": "The creators of Apple TV's Lars Kepler adaptation break down the season one finale's biggest reveals, from the Walter twins to Jonah's secret.",
+   "source": "THR",
+   "author": "Lexy Perez",
+   "published": "2026-12-23T15:45:00+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "12445ab3270e6bd2",
+   "title": "Heidi Klum Joins ‘Germany’s Got Talent’ for Netflix Europe",
+   "link": "https://variety.com/2026/tv/global/heidi-klum-germanys-got-talent-netflix-1236983686/",
+   "summary": "Heidi Klum is joining a German version of “America’s Got Talent” for Netflix. “Germany’s Got Talent” is set to be available on Netflix in Germany, Austria and Switzerland, the three regions from which it also seeks to recruit “the best talent… to a very special stage.” Casting is open now for the show. Klum was […]",
+   "source": "Variety",
+   "author": "K.J. Yossman",
+   "published": "2026-12-23T14:56:05+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "ff5e177f2f88330a",
+   "title": "Spain Joins Ireland, Netherlands in Eurovision Boycott",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/spain-to-boycott-eurovision-2027-over-israel-1236783056/",
+   "summary": "Spanish state broadcaster RTVE said it will not take part in the popular pan-European song contest in protest over Israel’s participation.",
+   "source": "THR",
+   "author": "Scott Roxborough",
+   "published": "2026-12-23T14:29:43+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "5d60be77471d86a6",
+   "title": "The Owl Screenwriting Workshop Sets 2027 Participants & Mentors",
+   "link": "https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/",
+   "summary": "EXCLUSIVE: The Athens Film Office and The Black List have named the ten writers and projects selected for the 2027 edition of The Owl Screenwriting Workshop. Scroll down to see the projects. The 2027 workshop will run from January 12 to 15 in Athens, Greece. The workshop is now in its fifth year. The partnership […]",
+   "source": "Deadline",
+   "author": "The Deadline Team",
+   "published": "2026-12-23T11:14:15+00:00",
+   "found": "2026-12-23T17:56:33.759714+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Agents & Managers",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "a987bd7a465f7ffe",
    "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
@@ -10761,71 +10888,6 @@
    "people": []
   },
   {
-   "id": "3f77cffa983fb5ac",
-   "title": "‘The Hunting Wives’ Season 3 Casts Felicity Huffman",
-   "link": "https://deadline.com/2026/12/the-hunting-wives-season-3-felicity-huffman-cast-1237238341/",
-   "summary": "Felicity Huffman is set to join the upcoming third season of Netflix’s hit series The Hunting Wives in a recurring role. She is the latest new cast member for Season 3, joining previously announced Dove Cameron. Character details are under wraps. The Hunting Wives hails from creator Rebecca Cutter, Lionsgate Television and 3 Arts Entertainemtn. […]",
-   "source": "Deadline",
-   "author": "Denise Petski",
-   "published": "2026-12-02T17:30:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e410b0eaf21ab717",
-   "title": "‘Hunting Wives’ Season 3 Casts Felicity Huffman",
-   "link": "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-felicity-huffman-1236963230/",
-   "summary": "Felicity Huffman is the latest addition to the cast of “The Hunting Wives” Season 3, Variety has learned. Huffman will appear in the third season of the Netflix drama in a recurring guest role. News of her casting comes just after it was announced that Dove Cameron would also be in Season 3. The series […]",
-   "source": "Variety",
-   "author": "Joe Otterson",
-   "published": "2026-12-02T17:30:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9f2f8f3df6b965ce",
-   "title": "Felicity Huffman Joins ‘The Hunting Wives’ in Season 3 Guest Role",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-felicity-huffman-1236767470/",
-   "summary": "The 'When They See Us' and 'American Crime' actress will recur in the next season of creator Rebecca Cutter's buzzy Netflix series starring Malin Akerman and Brittany Snow.",
-   "source": "THR",
-   "author": "Jackie Strause",
-   "published": "2026-12-02T17:30:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "7868b1e79268fad7",
-   "title": "‘Violent Night 2’ Review: Kristen Bell Joins David Harbour in a Sequel That Feels More Like a Regift",
-   "link": "https://www.hollywoodreporter.com/movies/movie-reviews/violent-night-2-review-kristen-bell-david-harbour-1236766206/",
-   "summary": "Jared Harris and Joe Pantoliano are also on hand in Tommy Wirkola's follow-up to the hit 2022 holiday action-comedy.",
-   "source": "THR",
-   "author": "Frank Scheck",
-   "published": "2026-12-02T17:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
    "id": "3144c4ad210552b4",
    "title": "‘WILDWOOD’: Choosing to Make a Stop-Motion Film Is Like a Quiet Act of Rebellion",
    "link": "https://variety.com/2026/biz/news/wildwood-choosing-to-make-stop-motion-film-quiet-act-of-rebellion-1236958486/",
@@ -10839,330 +10901,6 @@
    "people": [
     "Alejandro Hernandez"
    ]
-  },
-  {
-   "id": "f293a48e9e7d3d24",
-   "title": "Cover Story: ‘Artificial’ Director Luca Guadagnino And His Cast Discuss AI, The Rise Of Silicon Valley Tech & An American “Crisis”",
-   "link": "https://deadline.com/2026/12/artificial-oscars-luca-guadagnino-yura-borisov-andrew-garfield-1237233518/",
-   "summary": "“In a deep sense,” Sam Altman told Time magazine in 2023, “AI is the technology that the world, that people, have always wanted.” This is very much the kind of thing that Altman — co-founder and CEO of OpenAI, the company behind ChatGPT — would say, as we see in Luca Guadagnino’s funny and frightening […]",
-   "source": "Deadline",
-   "author": "Damon Wise",
-   "published": "2026-12-02T16:58:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b046403617c535ce",
-   "title": "‘Angry Birds’ Sets New Games, Platform Expansions Ahead of Third Film Debut (Gaming News Roundup)",
-   "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-november-30-1236962075/",
-   "summary": "The Angry Birds franchise is expanding to new experiences across mobile, Fortnite, Nex Playground, Roblox and Imagine Island. The expansion comes ahead of the release of “The Angry Birds Movie 3,” which hits theaters Dec. 23. Angry Birds: Egg Wars launches in Fortnite on Dec. 16. Rovio and Team Unite team up on the franchise’s […]",
-   "source": "Variety",
-   "author": "Mya Copeland",
-   "published": "2026-12-02T16:03:04+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ea747919cbe22413",
-   "title": "Skydance Streaming Division Sets Communications Team, Multiple Execs Exiting in Reorg",
-   "link": "https://variety.com/2026/tv/news/skydance-dtc-streaming-comms-team-execs-exiting-1236963162/",
-   "summary": "The communications team for Skydance’s direct-to-consumer streaming division — comprising Paramount+, HBO Max and Pluto — is the latest to get shaken up following the completion of the megamerger between Paramount and Warner Bros. Discovery. The new structure for the Skydance DTC comms team was revealed in a memo Tuesday by Jeff Cusson, the division’s […]",
-   "source": "Variety",
-   "author": "Todd Spangler",
-   "published": "2026-12-02T16:01:21+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "15a696434a0b55ff",
-   "title": "‘Ballard’ Sets Season 2 Release Date, Drops First-Look Photos (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/news/ballard-season-2-release-date-first-look-photos-1236963152/",
-   "summary": "“Ballard” has officially set its Season 2 premiere date on Amazon Prime Video, Variety has learned exclusively. The second season of the “Bosch” spinoff will launch on Feb. 24, 2027 with all eight episodes. The series, which is based on the Renée Ballard novels by Michael Connelly, originally debuted on Prime Video in July 2025. […]",
-   "source": "Variety",
-   "author": "Joe Otterson",
-   "published": "2026-12-02T16:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c91d8d4bca704ea8",
-   "title": "Italian Comedian Francesco De Carlo Sets New Special ‘Live In Brooklyn’ With 800 Pound Gorilla",
-   "link": "https://deadline.com/2026/12/francesco-de-carlo-special-where-to-watch-1237238345/",
-   "summary": "EXCLUSIVE: Italian comedian Francesco De Carlo is set to release his newest stand-up comedy special, Live in Brooklyn, with 800 Pound Gorilla. It’ll debut on their streamer Gorilla Comedy+ on December 14 before premiering on 800 Pound Gorilla’s YouTube channel at 7 p.m. CT on January 12. One of Italy’s most established stand-ups, now based […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-02T15:49:32+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "448cf75537ebf7ef",
-   "title": "‘One Piece’ Netflix Anime Remake Sets Release Date; Unveils Trailer",
-   "link": "https://deadline.com/2026/12/one-piece-anime-remake-netflix-release-date-1236881460/",
-   "summary": "UPDATED: We knew it was coming in February and now we have a date. Netflix has set February 4 for the premiere of The One Piece anime series. The streamer also released the first trailer for the anime remake of the original One Piece series, which you watch above. See additional series details below. PREVIOUS, […]",
-   "source": "Deadline",
-   "author": "Denise Petski",
-   "published": "2026-12-02T15:30:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b2b1dd42ef098f26",
-   "title": "‘The Ms. Pat Show’ Reveals Season 6 Premiere Date, First-Look Photos & Guest Stars Including Billy Porter, Tia Mowry & Bert Kreischer",
-   "link": "https://deadline.com/2026/12/the-ms-pat-show-season-6-premiere-date-photos-guest-stars-1237237844/",
-   "summary": "EXCLUSIVE: Patricia “Ms. Pat” Williams-Lee and her comedy series The Ms. Pat Show will return to televisions with its sixth season via Paramount+ on January 20, and Deadline has your first look at the season below. Season 6 will bring even more chaos as the family prepares for Denise (Tami Roman) and Kareem’s (Khalil Kain) […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-12-02T15:30:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1c06e55cd75beb25",
-   "title": "British Actors Union Equity Votes Yes On New Deal With Pact",
-   "link": "https://deadline.com/2026/12/equity-votes-yes-pact-deal-1237238287/",
-   "summary": "It’s a deal. Members of UK actors union Equity have voted overwhelmingly to accept a new set of contracts with producer trade body Pact. But there has been one snag, with a long-running dispute over stunt performers now set for arbitration. Almost all (98%) of Equity’s 8,000-strong film and TV actor member base voted “yes” […]",
-   "source": "Deadline",
-   "author": "Max Goldbart",
-   "published": "2026-12-02T15:26:11+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "223b3ab28a1581ba",
-   "title": "Former Prime Video Nordics Exec Andreas Bakka Hjertø Lands New Role",
-   "link": "https://deadline.com/2026/12/prime-video-nordics-exec-andreas-bakka-hjerto-new-role-1237238290/",
-   "summary": "Former Prime Video Nordics content chief Andreas Bakka Hjertø has been appointed Director of Strategy and Business Development at a Norwegian TV network. He has taken up a post Schibsted-owned VGTV, which has been expanding in the Norwegian TV market and is now set to up investment n content, rights and its streaming offering. Bakka […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-02T15:09:51+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "cb124b156cad1e57",
-   "title": "‘Demo Dogs’ Ob-Doc From Black Watch, Hollywood Suite, Crossroads Television & Sphere Abacus Gets 2-Season Order",
-   "link": "https://deadline.com/2026/12/demo-dogs-2-season-order-1237238199/",
-   "summary": "EXCLUSIVE: A series based on a demolition company in Manitoba is shooting two seasons back-to-back in Canada. Meghan Duffy’s Black Watch Entertainment has greenlit Demo Dogs in partnership with Canadian streamer Hollywood Suite and Crossroads Television, with Bell Media-owned distributor Sphere Abacus distributing internationally. The “adrenaline-fuelled” occupational doc series comes from filmmak",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-02T15:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5f527d0c21068fd5",
-   "title": "Kurosawa Kiyoshi’s ‘The Samurai and the Prisoner’ Sets Criterion Channel Streaming Premiere (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/news/kurosawa-kiyoshi-samurai-and-the-prisoner-criterion-debut-1236962582/",
-   "summary": "Kurosawa Kiyoshi’s feudal-era murder mystery “The Samurai and the Prisoner” will make its exclusive streaming debut on the Criterion Channel on Dec. 15, following its theatrical run. Criterion Premieres will put the film out on home video in March 2027. A clip from a new interview with Kurosawa has been unveiled. The film bowed in […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-02T15:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "af3f872a7bb6b0fd",
-   "title": "Hasan Minhaj Inks Deal With Daylight Media for His Comedy Interview Podcast",
-   "link": "https://variety.com/2026/digital/news/hasan-minhaj-doesnt-know-podcast-daylight-distribution-deal-1236961961/",
-   "summary": "Comedian Hasan Minhaj signed a new deal for ad sales and distribution for his “Hasan Minhaj Doesn’t Know” podcast — which he calls “a dumb show for curious people” — with media and tech company Daylight Media. Under the pact, Daylight will handle sales and distribution for “Hasan Minhaj Doesn’t Know.” Previously, Minhaj’s podcast was […]",
-   "source": "Variety",
-   "author": "Todd Spangler",
-   "published": "2026-12-02T15:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1ed655861b8cbefa",
-   "title": "French Broadcasters’ Pacts With Streamers Like Netflix and Amazon Remain Flexible, Federation Studios Chief Says",
-   "link": "https://variety.com/2026/tv/global/french-broadcasters-streamers-pacts-financing-1236963085/",
-   "summary": "Fears about the effect on TV financing of the partnerships formed between broadcasters and streamers in France have yet to be realized, a Gallic TV business leader reported at Content London on Wednesday. The past year and a half have seen France Télévisions’ tie-up with Amazon’s Prime Video and Netflix’s partnership with TF1 bring thousands […]",
-   "source": "Variety",
-   "author": "Leo Barraclough",
-   "published": "2026-12-02T14:35:32+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ece11de2733c1289",
-   "title": "Gucci Family Series Reveals First-Look Images as Director Teases Details That Have ‘Largely Remained Buried’: ‘No One Knows the Full Story’ (EXCLUSIVE)",
-   "link": "https://variety.com/2026/tv/global/gucci-family-series-reveal-secrets-buried-director-1236947521/",
-   "summary": "Italian director Gabriele Muccino’s journey into the juicy saga of the Gucci family started on their yacht, the Creole, a 214-foot schooner that is the world’s largest wooden sailboat. That’s where Muccino first met Allegra Gucci, the daughter of Patrizia Reggiani and Maurizio Gucci. In 1995, the murder of her father was infamously ordered by […]",
-   "source": "Variety",
-   "author": "Nick Vivarelli",
-   "published": "2026-12-02T14:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "49dfb7fff20e0b36",
-   "title": "Multi-Award-Winning Japanese Dramedy ‘Fujiko’ Lands North American Deal as SC Films Deepens Asia Push (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/japanese-dramedy-fujiko-north-american-deal-outsider-pictures-1236963074/",
-   "summary": "Award-laden Japanese dramedy “Fujiko” has found a North American distributor in Outsider Pictures, which will bring Kimura Taichi’s film to U.S. and Canadian audiences in early 2027. London-based sales and production company SC Films International closed the deal following the American Film Market. Kimura drew on his own mother’s life for the story. The film […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-02T13:21:43+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "44b158787788957f",
-   "title": "Jason Flemyng Boards ‘G.S.W.,’ Short Starring Genevieve O’Reilly, as Exec Producer (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/jason-flemyng-g-s-w-short-film-with-genevieve-oreilly-ep-1236767275/",
-   "summary": "Kya Brame also stars as a paramedic, with Gemma Whelan as the voice of a dispatcher, in the high-intensity film from writer-director Jonny Durgan.",
-   "source": "THR",
-   "author": "Georg Szalai",
-   "published": "2026-12-02T13:15:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "aece6dd43d6221e5",
-   "title": "Skydance Names Asia-Pacific and MENA Leadership Team as Three Senior Executives Exit",
-   "link": "https://variety.com/2026/tv/asia/skydance-apac-mena-leadership-team-three-senior-execs-exit-1236963067/",
-   "summary": "Skydance has set out its leadership for Asia-Pacific and the Middle East and North Africa in the wake of Paramount’s acquisition of Warner Bros. Discovery. Three senior executives from the Warner side are leaving, among them Jason Monteiro, a key figure in the HBO Max rollout across the region. The team, unveiled by APAC and […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-02T13:06:13+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9e61a98a547a1683",
-   "title": "Spotify Wrapped 2026: Bad Bunny Named Global Top Artist for a Record-Setting Fifth Time",
-   "link": "https://variety.com/2026/music/news/spotify-wrapped-2026-bad-bunny-global-top-artist-fifth-time-1236962808/",
-   "summary": "Bad Bunny has been named Spotify Wrapped‘s global top artist of 2026 for a fifth year, earning him the record for the most GTA wins ever. Spotify previously bestowed the honor on Bad Bunny in 2020, 2021, 2022, 2025 and now 2026. In addition to securing GTA, the Puerto Rican artist had the global top […]",
-   "source": "Variety",
-   "author": "Steven J. Horowitz",
-   "published": "2026-12-02T13:00:00+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "4f1f4238637d5698",
-   "title": "Pact, Equity Ink Three-Year Deal for U.K. TV and Indie Film Setting Out Rules on Self-Tape Auditions and AI",
-   "link": "https://variety.com/2026/biz/global/pact-equity-three-year-deal-ai-self-tape-1236963066/",
-   "summary": "U.K. producers body Pact have updated their deal with performers union Equity for TV and indie film productions. The three-year deal, which encompasses the Cinema Films Agreement and TV/SVOD Agreement, will take effect from Jan. 1. The terms cover everything from rules around self-tape auditions to equitable hair and make-up provision for actors from minority […]",
-   "source": "Variety",
-   "author": "K.J. Yossman",
-   "published": "2026-12-02T12:56:46+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "6e523a620e82954d",
-   "title": "The Guardian Sets Global Release Date for ‘NAZA’",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/guardian-global-release-date-for-idf-expose-naza-1236767320/",
-   "summary": "The Guardian will release the exposé from Israeli directors Yuval Abraham and Rachel Szor on the IDF's war in Gaza for free on its website in more than 20 languages.",
-   "source": "THR",
-   "author": "Scott Roxborough",
-   "published": "2026-12-02T11:17:13+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "186b69e131330671",
-   "title": "Go-N Productions Is The Latest Producer To Exit Federation Studios",
-   "link": "https://deadline.com/2026/12/go-n-productions-exits-federation-studios-1237238183/",
-   "summary": "Animation specialist Go-N Productions has become the latest to extract itself from Federation Studios. With Federation rejigging to focus on live-action scripted content, Paris-based Go-N has bought out of the group, with co-founders Anne de Galard and Eric Garnet regaining control. They had sold the business to Federation in 2023. This comes after Federation appointed […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-02T10:44:50+00:00",
-   "found": "2026-12-02T17:33:26.266992+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "7fdc1920f94c1810",
