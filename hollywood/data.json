@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:25:21.653804+00:00",
+ "updated": "2026-12-24T11:39:28.113425+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 40,
+ "search_cursor": 42,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,21 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "858d1387fcc440c9",
+   "title": "HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland",
+   "link": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
+   "summary": "EXCLUSIVE: HBO Max has acquired UK and Irish rights to David Gleeson’s Once Upon a Time in a Cinema. The film will begin streaming on the platform on January 1. The comedy-drama stars Colin Morgan (Belfast, Merlin) and Calam Lynch (Bridgerton). The film had its world premiere as the opening title of the 2026 Dublin […]",
+   "source": "Deadline",
+   "author": "Zac Ntim",
+   "published": "2026-12-24T09:32:42+00:00",
+   "found": "2026-12-24T11:39:28.113425+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "ae9f77b4c9d5ad6f",
    "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
@@ -10882,52 +10897,6 @@
    "tags": [
     "Writers & Directors",
     "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3b3a23711d07f897",
-   "title": "Jack Champion, Percy Hynes White, Isaac Kragten, Romy Weltman, Dani Kind & Steven Ogg Cast In ‘Letting Go’, Filming Underway",
-   "link": "https://deadline.com/2026/12/jack-champion-percy-hynes-white-cast-letting-go-canada-1237239392/",
-   "summary": "Jack Champion (Avatar: The Way of Water), Percy Hynes White (My Old Ass), Isaac Kragten (Ginny & Georgia), Romy Weltman (Revival), Dani Kind (Workin’ Moms) and Steven Ogg (Unabomber) are currently in production in Canada on feature Letting Go. Pic follows “two brothers whose promising futures are shattered by a devastating accident, leaving their family […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-12-03T11:14:33+00:00",
-   "found": "2026-12-03T19:38:08.127928+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "bdf8780abf62b1ae",
-   "title": "Oliver Rawlins Exits Netflix After Seven Years As EMEA Comms Chief",
-   "link": "https://deadline.com/2026/12/netflix-oliver-rawlins-exits-emea-comms-chief-1237239361/",
-   "summary": "EXCLUSIVE: Netflix’s long-serving VP of communications in EMEA has exited. Oliver Rawlins left the streamer last month after more than seven years as Vice President, Communications across the Europe, Middle East and Africa region, which also included a stint overseeing all global comms. Netflix confirmed his exit. Rawlins’ departure is distinct from the 6% layoffs […]",
-   "source": "Deadline",
-   "author": "Max Goldbart",
-   "published": "2026-12-03T10:15:31+00:00",
-   "found": "2026-12-03T19:38:08.127928+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5d078c0081e74d79",
-   "title": "YMU Signs Karen Loderick-Peace, ‘Real Housewives’ Star Behind Wildly Viral Comment",
-   "link": "https://deadline.com/2026/12/ymu-signs-karen-loderick-peace-housewives-star-1237239376/",
-   "summary": "EXCLUSIVE: YMU has signed Karen Loderick-Peace, the Real Housewives star who went viral for her cutting “low-budget vagina” takedown line. Loderick-Peace is a fashion entrepreneur and reality TV star, whose distinctive personality and sharp wit has cut through on Hayu’s series The Real Housewives of London (RHOLDN). YMU will represent her and work on building […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-03T10:04:48+00:00",
-   "found": "2026-12-03T19:38:08.127928+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
