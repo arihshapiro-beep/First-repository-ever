@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:10:31.743866+00:00",
+ "updated": "2026-12-24T03:25:21.653804+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 38,
+ "search_cursor": 40,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -377,6 +377,36 @@
  ],
  "items": [
   {
+   "id": "ae9f77b4c9d5ad6f",
+   "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+   "link": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
+   "summary": "Frisco King is off to a strong start on Paramount+ with 4.8 million viewers through its first three days globally, per Skydance. The company says that the latest expansion of the Taylor Sheridan creative universe, which stars Samuel L. Jackson, ranks as the No. 2 Paramount+ U.S. original series launch ever, behind only Dutton Ranch, […]",
+   "source": "Deadline",
+   "author": "Katie Campione",
+   "published": "2026-12-24T00:14:17+00:00",
+   "found": "2026-12-24T03:25:21.653804+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0df150acfab9163d",
+   "title": "Netflix’s World Cup Deal Enters the Political Arena",
+   "link": "https://www.hollywoodreporter.com/business/business-news/netflixs-world-cup-deal-enters-political-arena-1236783549/",
+   "summary": "As the issue draws increasing scrutiny in D.C., a central question is how much access to the matches the streaming giant's deal actually limits.",
+   "source": "THR",
+   "author": "Winston Cho",
+   "published": "2026-12-23T23:19:05+00:00",
+   "found": "2026-12-24T03:25:21.653804+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
    "id": "fdfebc18eb1e5fb8",
    "title": "‘East Of Eden’ Showrunner Zoe Kazan & Composer Laura Karpman On Finding The Sound Of Steinbeck’s Family Saga—The Process",
    "link": "https://deadline.com/video/east-of-eden-interview-zoe-kazan-laura-karpman/",
@@ -386,8 +416,8 @@
    "published": "2026-12-23T23:00:00+00:00",
    "found": "2026-12-23T23:10:31.743866+00:00",
    "tags": [
-    "Writers & Directors",
-    "Casting"
+    "Casting",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -448,8 +478,8 @@
    "published": "2026-12-23T19:15:31+00:00",
    "found": "2026-12-23T23:10:31.743866+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -10916,37 +10946,6 @@
    "people": [
     "Jefferson White"
    ]
-  },
-  {
-   "id": "5ea710ffc236b313",
-   "title": "‘Scrubs’: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore",
-   "link": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/",
-   "summary": "SPOILER ALERT: The story includes details about Episode 209 of ABC’s Scrubs revival, “My Worthless Peon.” For its 200th episode, Scrubs brought back a dozen popular recurring cast members from the original series to pay tribute to beloved alum Sam Lloyd, who died in 2020 at the age of 56. The OG characters returned to […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-03T02:07:32+00:00",
-   "found": "2026-12-03T19:38:08.127928+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "bd0039744a9ee697",
-   "title": "‘Abbott Elementary’ At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth",
-   "link": "https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767/",
-   "summary": "It didn’t take long for buzz to spread that the cast of Abbott Elementary was filming inside Disneyland Resort. Videos surfaced online in early October of the beloved Philadelphia school teachers assembled in front of Sleeping Beauty’s castle. They were filming the series’ milestone 100th episode at the park — and that would not be […]",
-   "source": "Deadline",
-   "author": "Katie Campione",
-   "published": "2026-12-03T02:00:00+00:00",
-   "found": "2026-12-03T19:38:08.127928+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "3144c4ad210552b4",
