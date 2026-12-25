@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:33:27.917640+00:00",
+ "updated": "2026-12-25T06:21:13.801183+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 46,
+ "search_cursor": 48,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -10082,97 +10082,6 @@
     "Casting",
     "Deals & Projects",
     "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c4bbd238698075c5",
-   "title": "Cuba Gooding Jr.’s Space Thriller ‘Quantum Supremacy’ Lands at Hong Kong’s Cappu Films (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/cuba-gooding-jr-space-thriller-quantum-supremacy-cappu-sales-1236963080/",
-   "summary": "Cuba Gooding Jr.’s deep-space thriller “Quantum Supremacy” has found an international sales home, with Hong Kong outfit Cappu Films handling sales worldwide, excluding North America, the U.K., Poland, CIS, Latam, Airlines, Bulgaria, former Yugoslavia and South Korea, Italy. Jesse Baget directed the sci-fi action film, an independent production that drew on a CGI team. Gooding […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-04T06:00:00+00:00",
-   "found": "2026-12-04T10:19:34.938129+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a9d1d42bc097a428",
-   "title": "Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline",
-   "link": "https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450/",
-   "summary": "With two weeks left in the Republican-controlled Congress’ lame duck session, the long-shot goal of making Hollywood great again with a federal film and TV tax credit has sudden become more focused and realistic. Late on Thursday, soon-to-be deposed House Ways and Means Committee chair Rep. Jason Smith (R-MO) sent out an official missive saying […]",
-   "source": "Deadline",
-   "author": "Dominic Patten",
-   "published": "2026-12-04T04:05:23+00:00",
-   "found": "2026-12-04T10:19:34.938129+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "bf0f10a6dbdee034",
-   "title": "‘Above the Below’ Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller",
-   "link": "https://variety.com/2026/film/reviews/above-the-below-review-1236965234/",
-   "summary": "A survival thriller in which three astronauts must fight their way back to the surface of the ocean when their landing capsule sinks after splashdown, “Above the Below” is that most endangered of species: an authentic B-movie. The cast can be counted on one hand, the title is portentous yet nonsensical, and the vastness of […]",
-   "source": "Variety",
-   "author": "Mark Asch",
-   "published": "2026-12-04T01:52:10+00:00",
-   "found": "2026-12-04T10:19:34.938129+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "47bb3f13f0c952e2",
-   "title": "‘RuPaul’s Drag Race’ Season 19 Cast Revealed: Meet the 14 New Queens",
-   "link": "https://www.hollywoodreporter.com/lists/rupauls-drag-race-season-19-cast-meet-queens/",
-   "summary": "The upcoming season premieres Friday, Jan. 8, on MTV.",
-   "source": "THR",
-   "author": "McKinley Franklin",
-   "published": "2026-12-04T01:35:32+00:00",
-   "found": "2026-12-04T10:19:34.938129+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8cd8844ed701c7ec",
-   "title": "Twitch Names New CEO One Day After The Departure Of Dan Clancy",
-   "link": "https://deadline.com/2026/12/twitch-new-ceo-stephen-gillett-1237240332/",
-   "summary": "Twitch announced today that Stephen Gillett will become its new CEO, one day after it was revealed that Dan Clancy will be exiting that post. Gillett will start at the Amazon-owned live-streaming platform early next year. Gillett, who said he “couldn’t be more fired up!” about the new gig, coms from Verily, an AI health […]",
-   "source": "Deadline",
-   "author": "Tom Tapp",
-   "published": "2026-12-04T00:53:01+00:00",
-   "found": "2026-12-04T10:19:34.938129+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "f19f28e44df9d722",
-   "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-   "summary": "\"It's fun playing a bad guy,\" Downey told the raucous audience from the CCXP stage ahead of the Marvel film hitting theaters Dec. 18.",
-   "source": "THR",
-   "author": "Ryan Gajewski",
-   "published": "2026-12-03T23:59:22+00:00",
-   "found": "2026-12-04T10:19:34.938129+00:00",
-   "tags": [
-    "Casting"
    ],
    "business": true,
    "people": []
