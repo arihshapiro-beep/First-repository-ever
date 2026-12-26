@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:17:31.205620+00:00",
+ "updated": "2026-12-26T08:45:54.389821+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 54,
+ "search_cursor": 56,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -376,6 +376,22 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "c721ba11ccdb6c94",
+   "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+   "link": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+   "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec. 22 at the age of 96, Francesca Eastwood wrote, “The best dad in the world” next to a childhood photo with her father. Francesca Eastwood’s […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-26T06:50:22+00:00",
+   "found": "2026-12-26T08:45:54.389821+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "5f10a47a2a412142",
    "title": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
@@ -9513,36 +9529,6 @@
    "tags": [
     "Agents & Managers",
     "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "669c115f2ef38050",
-   "title": "Trump Names UN Ambassador Michael Waltz, a Former Fox News Contributor, as Next White House Press Secretary",
-   "link": "https://variety.com/2026/politics/news/trump-names-michael-waltz-white-house-press-secretary-1236966463/",
-   "summary": "President Donald Trump has found his next White House press secretary: Michael Waltz, who currently serves at the U.S. ambassador to the United Nations and previously served as his national security adviser. Trump announced his latest pick for White House press secretary Friday night in a post on Truth Social. According to the president, Waltz […]",
-   "source": "Variety",
-   "author": "Todd Spangler",
-   "published": "2026-12-05T05:05:23+00:00",
-   "found": "2026-12-05T12:11:12.665232+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "75dcfcf615b653c0",
-   "title": "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
-   "link": "https://www.hollywoodreporter.com/news/general-news/trump-rename-san-bernadino-national-forest-john-wayne-1236770015/",
-   "summary": "California’s Orange County voted to drop the movie star’s name from its airport on Tuesday.",
-   "source": "THR",
-   "author": "The Associated Press",
-   "published": "2026-12-05T04:51:25+00:00",
-   "found": "2026-12-05T12:11:12.665232+00:00",
-   "tags": [
     "Deals & Projects"
    ],
    "business": true,
