@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:45:54.389821+00:00",
+ "updated": "2026-12-26T15:44:45.550497+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 56,
+ "search_cursor": 58,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -344,6 +344,7 @@
   "17aa8f682cdc0eca",
   "1e17276d3d9cfc7b",
   "3144c4ad210552b4",
+  "3a99bde45977e8e2",
   "3c9633f9384d202b",
   "3ea9410e1aa8c847",
   "401a58bb8b923743",
@@ -353,6 +354,7 @@
   "4a279d84164f75a2",
   "53dbee48898ccc7d",
   "56b17c0a7db31f4a",
+  "5c87776f4a18551a",
   "6324c10c4818b1cf",
   "677b47ba1a90accd",
   "6b395b7511f69ee4",
@@ -406,6 +408,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "5c87776f4a18551a",
+   "title": "Ron Howard to be Honored at 2026 Critics Choice Documentary Awards",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kdHU5REQ4NnFoZ3N4TWlody1qUXhKajVJOXBvWkRVMS1UOUd1bmZsU0N3SDV3U1lWQ3c0dDVTWGhmTjBOU3VpU29sVUNjbzU3ZFltNU1aZGFCb3NDMlJNNGVB?oc=5",
+   "summary": "Ron Howard to be Honored at 2026 Critics Choice Documentary Awards The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-25T19:04:12+00:00",
+   "found": "2026-12-26T15:44:45.550497+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
   },
   {
    "id": "212d4bdce2b56b0f",
@@ -482,6 +499,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "3a99bde45977e8e2",
+   "title": "Woman Arrested on Murder Charge in Wrong-Way Bus Accident That Led to Deadly News Helicopter Crash",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rV0djVHZtaGZsQ1p4LWtBRWFFbWVGNnMyMW1WMUZTcW53eC1hUW5ab0ZzMHNQTWx1VEdGamZySmlseVhRNGdWNmFiSlZXVVNpcVZ2SFFrZ2w4QTdOOUpTTg?oc=5",
+   "summary": "Woman Arrested on Murder Charge in Wrong-Way Bus Accident That Led to Deadly News Helicopter Crash The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-25T04:20:50+00:00",
+   "found": "2026-12-26T15:44:45.550497+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
   },
   {
    "id": "fd8dcb95e58fb321",
