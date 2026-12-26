@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:44:45.550497+00:00",
+ "updated": "2026-12-26T20:11:09.794080+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 58,
+ "search_cursor": 60,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -378,6 +378,36 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "b8bebb4a92ac0d47",
+   "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+   "link": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+   "summary": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise actor Paapa Essiedu, who took on the role of Severus Snape. Rowling responded to several X posts on Friday from users skeptical of […]",
+   "source": "Variety",
+   "author": "Payton Turkeltaub",
+   "published": "2026-12-26T19:19:34+00:00",
+   "found": "2026-12-26T20:11:09.794080+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "11599180f7132f3f",
+   "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
+   "link": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/",
+   "summary": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on Christmas Eve, but stars Lily Collins and Ashley Park already have plans in mind for a potential reunion. “A double date wedding is […]",
+   "source": "Variety",
+   "author": "Isabelle Farina",
+   "published": "2026-12-26T19:00:00+00:00",
+   "found": "2026-12-26T20:11:09.794080+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "c721ba11ccdb6c94",
    "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
@@ -9529,38 +9559,6 @@
    "published": "2026-12-05T22:23:52+00:00",
    "found": "2026-12-06T02:25:25.197518+00:00",
    "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c0d37aab61131ddf",
-   "title": "Viola Davis Exits Paramount+’s Thriller Series ‘Ascent’ Due to Creative Differences",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/viola-davis-exits-paramount-series-ascent-1236770086/",
-   "summary": "The Hollywood Reporter has learned that the EGOT winner's departure was amicable.",
-   "source": "THR",
-   "author": "Lexi Carson",
-   "published": "2026-12-05T18:48:08+00:00",
-   "found": "2026-12-05T20:39:07.270678+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3c6b9d0e1b9508cf",
-   "title": "Viola Davis Exits Paramount+ Series ‘Ascent’",
-   "link": "https://deadline.com/2026/12/viola-davis-drops-out-ascent-paramount-plus-series-exit-1237241410/",
-   "summary": "EXCLUSIVE: This is a shocker: Viola Davis, whose attachment helped secure a series order for Ascent, has dropped out as the lead of Paramount+’s character-driven thriller created by John Logan. The exit, due to creative differences, comes late in the game. Greenlighted in August, Ascent already has assembled its main cast around Davis, which includes […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-05T16:57:35+00:00",
-   "found": "2026-12-05T20:39:07.270678+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
     "Deals & Projects"
    ],
    "business": true,
