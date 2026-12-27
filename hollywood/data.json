@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:55:44.403968+00:00",
+ "updated": "2026-12-27T22:56:54.377587+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 68,
+ "search_cursor": 70,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -378,6 +378,22 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "1ab404465c64f9f0",
+   "title": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
+   "link": "https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/",
+   "summary": "After 25 years of sharing her onscreen talents with the world, Emma Watson has added writer to her resume with her latest degree. The actress revealed that she recently graduated from Oxford University with a master’s degree in creative writing, which she celebrated with the launch of a self-titled Substack poetry newsletter. “This picture was […]",
+   "source": "Deadline",
+   "author": "Glenn Garner",
+   "published": "2026-12-27T22:01:38+00:00",
+   "found": "2026-12-27T22:56:54.377587+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "fc7960fadfddad5c",
    "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
