@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:47:02.285243+00:00",
+ "updated": "2026-12-28T22:37:53.553211+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 74,
+ "search_cursor": 76,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -378,6 +378,116 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "ea8649a0aeb1005b",
+   "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
+   "link": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/",
+   "summary": "“The Wire” actor Julito McCullum said it was “disheartening” that a recent Harlem photoshoot of him and his former co-stars was interrupted by a woman threatening to call the police over their gathering, and that the irony of the situation “isn’t lost on us.” Variety reached out to McCullum, his co-stars and photographer Anthony Prince […]",
+   "source": "Variety",
+   "author": "Aramide Tinubu",
+   "published": "2026-12-28T21:56:15+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "442c613f3b20bbb0",
+   "title": "‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max",
+   "link": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/",
+   "summary": "The streamer claims a three-day average of 45 million viewers for the series' first two episodes.",
+   "source": "THR",
+   "author": "Rick Porter",
+   "published": "2026-12-28T20:20:59+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "59b1eafaf29a7de0",
+   "title": "Emily Deschanel & James Roday Rodriguez Star In Sarah Smick’s ‘Thoughts And Prayers’ Inspired By Director’s Palisades Fire Experience",
+   "link": "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268/",
+   "summary": "EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers, inspired by her real life during the Pacific Palisades fire. The pic stars Emily Deschanel (Bones), James Roday Rodriguez (Psych) and Emily Mitchell (The Murder of JonBenét Ramsey), with Alanna Ubach (Euphoria) and Colleen Camp (Club Kid), who also executive produced. […]",
+   "source": "Deadline",
+   "author": "Anthony D'Alessandro",
+   "published": "2026-12-28T19:28:57+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "681b6e699692d7f5",
+   "title": "Media M&A’s Next Puzzle: In 2027, All Eyes Will Be On Netflix And Comcast",
+   "link": "https://deadline.com/2026/12/media-mergers-2027-netflix-comcast-nbcuniversal-1237253505/",
+   "summary": "Comcast’s NBCUniversal spinoff and Netflix’s next move are driving M&A buzz into 2027. Lionsgate is in play. TKO denied talks with Formula 1, but Wall Street thinks a deal makes sense. A spotlight is on IP, creators, live events and sports. Major 2026 deals from Skydance-Warner Bros. Discovery ($110 billion), Charter-Cox ($34 billion) and Fox-Roku […]",
+   "source": "Deadline",
+   "author": "Jill Goldsmith",
+   "published": "2026-12-28T16:15:00+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "8334672b15314317",
+   "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
+   "link": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/",
+   "summary": "Kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert Pattinson was ultimately selected to be 007 in the upcoming movie from director Denis Villeneuve and […]",
+   "source": "Variety",
+   "author": "Zack Sharf",
+   "published": "2026-12-28T15:32:42+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "e3091fc3a1aca0e4",
+   "title": "Jaylen Brown Signs With Night Management as Creator Firm Makes Big Push Into Sports",
+   "link": "https://www.hollywoodreporter.com/business/business-news/creator-firm-night-signs-nba-jaylen-brown-1236781572/",
+   "summary": "Night will manage Brown's digital media and content strategy, as well as off-court brand partnerships.",
+   "source": "THR",
+   "author": "Alex Weprin",
+   "published": "2026-12-28T15:00:00+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Agents & Managers",
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b15329e12c53d4a7",
+   "title": "Trump Launches Military Strike on Cuba, Sparking International Backlash",
+   "link": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927/",
+   "summary": "Donald Trump’s attack on Cuba, which he described as a “precision strike” on a military facility and naval shipyard in Havana, is prompting first reactions across the world. The Cuban government itself has responded to Trump’s attack by demanding that the U.S. respect Cuban sovereignty. Cuba’s Deputy Prime Minister Carlos Fernández de Cossío has posted […]",
+   "source": "Variety",
+   "author": "John Hopewell",
+   "published": "2026-12-28T10:38:40+00:00",
+   "found": "2026-12-28T22:37:53.553211+00:00",
+   "tags": [
+    "Writers & Directors",
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "ad740bf610fa917c",
    "title": "Sundance Competition Film ‘Thirstygirl,’ Executive Produced by Chloé Zhao, Boarded by Paradise City Sales (EXCLUSIVE)",
@@ -9063,363 +9173,6 @@
    "tags": [
     "Agents & Managers",
     "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "0f78ae443b8474f9",
-   "title": "Deadline Launches Its Contenders Film Documentary Streaming Site",
-   "link": "https://deadline.com/2026/12/contenders-film-documentary-streaming-site-launch-1237243218/",
-   "summary": "Deadline on Monday launched the streaming site for its Contenders Film Documentary, its virtual panel showcase that took place December 6. Click here to launch the site. This year, the event that shines a spotlight on the awards season’s buzziest nonfiction features and shorts hosted seven films, with topics focused on the impact of war, […]",
-   "source": "Deadline",
-   "author": "The Deadline Team",
-   "published": "2026-12-07T21:30:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "fb92422b302ea069",
-   "title": "Ryan Murphy Gives Updates On ‘Glee’, ‘Monster’, ‘The Watcher’ & ‘The Shards’ As ‘Love Story’ Lands Him His 69th Golden Globe Nomination",
-   "link": "https://deadline.com/2026/12/ryan-murphy-golden-globes-love-story-glee-monster-watcher-1237243299/",
-   "summary": "Ryan Murphy loves awards shows. The auteur just landed his 69th Golden Globe nomination, thanks to Love Story: John F. Kennedy Jr. & Carolyn Bessette, more than twenty years after Nip/Tuck delivered him his first one. The FX limited series was nominated for Best Television Limited Series, Anthology Series or Motion Picture Made for Television, […]",
-   "source": "Deadline",
-   "author": "Peter White",
-   "published": "2026-12-07T21:07:51+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "1f1521681c8f7453",
-   "title": "David Harbour Joins Curry Barker’s ‘Anything But Ghosts’",
-   "link": "https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984/",
-   "summary": "David Harbour has joined the cast of Curry Barker’s “Obsession“ follow-up “Anything But Ghosts,” Variety has confirmed. Details about Harbour’s character remain under wraps. He joins the film’s latest addition, Matthew Lillard and previously announced cast members Aaron Paul, Bryce Dallas Howard and Violet McGraw. Barker also stars alongside his longtime collaborator and “Obsession” actor […]",
-   "source": "Variety",
-   "author": "Jack Dunn",
-   "published": "2026-12-07T20:34:44+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "6186cfdb89ad6cf1",
-   "title": "Curry Barker’s ‘Anything But Ghosts’ Casts David Harbour",
-   "link": "https://deadline.com/2026/12/curry-barker-next-movie-anything-but-ghosts-david-harbour-1237242783/",
-   "summary": "EXCLUSIVE: Fresh off a Golden Globe nomination for DTF St. Louis, and with his film Violent Night 2 out in theaters, David Harbour has inked to join Anything but Ghosts, Curry Barker’s follow-up to Obsession. Harbour is the second big addition to the cast amid additional photography. The first was Matthew Lillard, whose casting we […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-07T19:45:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2ef8d18a1271ab73",
-   "title": "Zac Efron And ‘Landman’s Michelle Randolph To Star In Olympic Rom-Com ‘Winter Games’ For Netflix",
-   "link": "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
-   "summary": "EXCLUSIVE: While we are still a year and a half away from the summer games in Los Angeles, Netflix is in the olympic spirit as it has come on to the comedy Winter Games tapping Zac Efron and Michelle Randolph to star. Paul Downs Colaizzo is directing the pic based on a script he co-wrote […]",
-   "source": "Deadline",
-   "author": "Justin Kroll",
-   "published": "2026-12-07T19:30:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "95d8120424b99647",
-   "title": "CBS Orders ‘Sheriff Country’ Spinoff ‘Edgewater Medical’ Starring Noah Reid & ‘Strike Force’ Starring Jesse Lee Soffer For 2027-28 Season",
-   "link": "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
-   "summary": "After locking in its first two returning series for 2027-28 with early renewals for NCIS: New York and Cupertino, CBS has picked up its first two new shows for next season with series orders for Fire/Sheriff Country universe extension Edgewater Medical, starring Noah Reid, and Strike Force, headlined by Jesse Lee Soffer. The dramas hail […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-07T19:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3769885e4fb9e8e3",
-   "title": "‘Harry Potter’ Showrunner Francesca Gardiner Says HBO Can’t Guarantee A New Season Every Year: “It May Kill Us”",
-   "link": "https://deadline.com/2026/12/harry-potter-francesca-gardiner-hbo-season-a-year-1237236835/",
-   "summary": "The Hogwarts Express embarks on HBO this Christmas, but the Skydance-owned network can’t guarantee that it will stop every year with a new season of Harry Potter. Series showrunner Francesca Gardiner has said that the creative team is working as fast as it can, but delivering a new season every year could be difficult for […]",
-   "source": "Deadline",
-   "author": "Jake Kanter",
-   "published": "2026-12-07T19:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "74b1c3ec2c268db2",
-   "title": "‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS",
-   "link": "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/",
-   "summary": "CBS has picked up two new dramas for the 2027-2028 broadcast season. The network has ordered the shows “Edgewater Medical” and “Strike Force” (both working titles), both of which have been in the works since earlier this year. The former show stars Noah Reid while the latter will be led by Jesse Lee Soffer. “Edgewater […]",
-   "source": "Variety",
-   "author": "Joe Otterson",
-   "published": "2026-12-07T19:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "30a8f604bcba7dbc",
-   "title": "‘The White Lotus’ Eyes All-Star Final Season With Returning Cast",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/the-white-lotus-season-6-returning-cast-1236770961/",
-   "summary": "HBO boss Casey Bloys all but confirms creator Mike White is planning a season of returning favorites: \"I feel very confident in his plan.\"",
-   "source": "THR",
-   "author": "James Hibberd",
-   "published": "2026-12-07T18:55:43+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "15cc4f968004c704",
-   "title": "‘Michael’ Star Jaafar Jackson, ‘Project Hail Mary’ VFX Team and More Oscar Contenders Join Variety’s For the Love of the Craft",
-   "link": "https://variety.com/2026/film/awards/for-the-love-of-the-craft-michael-project-hail-mary-1236963385/",
-   "summary": "The leading voices behind some of this year’s biggest films joined Variety‘s For the Love of the Craft: The Contenders to discuss their processes in bringing their projects to life. Moderated by Variety‘s senior artisans editor Jazz Tangcay and senior entertainment writer Angelique Jackson, the eight videos highlight the contributions spanning across acting, VFX, directing, […]",
-   "source": "Variety",
-   "author": "Tanya Fedak",
-   "published": "2026-12-07T18:40:06+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a87be099387572a0",
-   "title": "Nina Gold On Working Across The UK & Nigeria To Cast ‘Clarissa’ & The “Terrifying” Experience Of Finding The Next James Bond",
-   "link": "https://deadline.com/2026/12/nina-gold-clarissa-james-bond-1237242867/",
-   "summary": "Non-fiction features have offered the most unique experiences this year at the cinema, with documentaries like Nathan Fielder and Lance Oppenheim’s You Can See Everything and Once Upon a Time in Harlem, shot by William Greaves and completed by his son, David, playing with form and expanding mainstream ideas about the construction of narrative. We’ve […]",
-   "source": "Deadline",
-   "author": "Zac Ntim",
-   "published": "2026-12-07T18:25:27+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ef3c94d426ab61f5",
-   "title": "Deadline Launches Its Contenders Film International Streaming Site",
-   "link": "https://deadline.com/2026/12/contenders-film-international-streaming-site-launches-1237242331/",
-   "summary": "Deadline on Monday launched the streaming site for its Contenders Film International, the 14-movie showcase of movies in the Best International Feature Film Oscar race. The virtual event took place December 5. Click here to launch the site. This year’s edition features films from 13 countries, as well as Shame and Money, which qualified for […]",
-   "source": "Deadline",
-   "author": "The Deadline Team",
-   "published": "2026-12-07T18:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "baac0c362194f280",
-   "title": "Xbox’s Blizzard Sets Next BlizzCon Fan Convention for 2028",
-   "link": "https://variety.com/2026/gaming/news/blizzcon-2028-dates-skip-2027-convention-1236967764/",
-   "summary": "Good news for “Diablo,” “World of Warcraft,” “Overwatch” and “StarCraft” fans: BlizzCon will return — but not for a couple years. On Monday, Xbox’s Blizzard Entertainment announced that its next BlizzCon fan convention will take place Nov. 18-19, 2028 at the Anaheim Convention Center. “Getting to pull back the curtain on some of what our […]",
-   "source": "Variety",
-   "author": "Jennifer Maas",
-   "published": "2026-12-07T18:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d34641a19e895c4b",
-   "title": "Uzo Aduba To EP & Possibly Star In ‘Deepwater’ Drama In Works At Hulu From Jenny Lumet, Alex Kurtzman NAACP & CBS Studios",
-   "link": "https://deadline.com/2026/12/uzo-aduba-deepwater-drama-ep-star-hulu-jenny-lumet-1237241787/",
-   "summary": "EXCLUSIVE: Following the success of Furious, Hulu is developing another female-driven thriller, Deepwater. Emmy winner Uzo Aduba (The Residence, Orange is the New Black) is executive producing with an eye to star in the project, which landed at the Disney streamer in a competitive situation. It is based on a collection of novels from The […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-07T17:30:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3abc8480355fe0df",
-   "title": "Jack Kesy, Sturgill Simpson & Kenneth Miller Join Netflix’s ‘Trigger Point’",
-   "link": "https://deadline.com/2026/12/sturgill-simpson-jack-kesy-join-trigger-point-netflix-1237242747/",
-   "summary": "EXCLUSIVE: Netflix has added three more to the cast of Trigger Point, its action drama series from Harrison Query and A24: Jack Kesy (Task), Sturgill Simpson (Killers of the Flower Moon) and Kenneth Miller (12 Strong). Trigger Point follows a group of former Tier One Special Forces Operators who sell their elite skills to the […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-07T17:30:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "06261ed679ff1cbd",
-   "title": "‘Harry Potter’ Showrunner Francesca Gardiner Tells J.K. Rowling Haters That HBO Series Is Safe Space: “Our Show Is For Everyone”",
-   "link": "https://deadline.com/2026/12/harry-potter-francesca-gardiner-jk-rowling-safe-space-1237240547/",
-   "summary": "Harry Potter showrunner Francesca Gardiner has said she wants the HBO series to be an inclusive experience amid an ongoing backlash over J.K. Rowling’s views on transgender rights. Speaking at a press conference on the set of Harry Potter, Gardiner said the creative team spends time talking about how to make the show a safe […]",
-   "source": "Deadline",
-   "author": "Jake Kanter",
-   "published": "2026-12-07T17:02:32+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "17cb5a25b3664e52",
-   "title": "Antonio Banderas Joins Producing Team Of Broadway-Bound ‘Take The Lead’ Musical Adaptation",
-   "link": "https://deadline.com/2026/12/antonio-banderas-take-the-lead-broadway-musical-1237241131/",
-   "summary": "EXCLUSIVE: Antonio Banderas, who starred as ballroom dance pioneer Pierre Dulaine in the 2006 film Take The Lead, has joined the producing team of the new Broadway-bound stage musical adaptation. He joins a producing team that includes Tony winner Eva Price (& Juliet, Oklahoma!, Dear Evan Hansen) and Diane Nabatoff, who produced the original film […]",
-   "source": "Deadline",
-   "author": "Greg Evans",
-   "published": "2026-12-07T16:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "412adea450aedb69",
-   "title": "UK Creator Management Firm Sixteenth Staffs Up In U.S. & Sets IP Ownership Plan",
-   "link": "https://deadline.com/2026/12/sixteenth-staffs-up-us-uk-creator-management-1237242440/",
-   "summary": "EXCLUSIVE: UK creator management company Sixteenth is adding staff and moving towards a new hybrid operating model, as the sector continues to evolve towards IP ownership. The London-based business, which is part of social media agency Whalar Group, said the moves in the UK and U.S. are part of a trend that sees digital-native talent […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-07T14:45:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c122af8ff6484638",
-   "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million",
-   "link": "https://deadline.com/2026/12/new-york-times-to-acquire-letterboxd-in-cash-deal-1237242463/",
-   "summary": "The New York Times has entered into an agreement to acquire Letterboxd from PE firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027. The site will be free to access with paid subscription options, as it is today, and will continue to operate from Auckland, New […]",
-   "source": "Deadline",
-   "author": "Jill Goldsmith",
-   "published": "2026-12-07T13:30:35+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "04a0d577ea41619e",
-   "title": "‘Obsession’ Breakout Inde Navarrette Nabs Golden Globe Nomination for Female Actor in a Motion Picture Musical or Comedy",
-   "link": "https://variety.com/2026/film/news/obsession-inde-navarrette-golden-globe-nomination-1236966139/",
-   "summary": "After taking over the box office and horror fandom earlier this year, “Obsession” is kicking off its awards season run with the Golden Globes. Director Curry Barker’s horror sensation has been nominated for best motion picture musical or comedy and cinematic and box office achievement at the 2027 Golden Globes. Breakout star Inde Navarrette is […]",
-   "source": "Variety",
-   "author": "Jordan Moreau",
-   "published": "2026-12-07T13:27:11+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "0923616292ac18d8",
-   "title": "‘You Can See Everything’ Lands Golden Globe Nomination for Cinematic and Box Office Achievement",
-   "link": "https://variety.com/2026/film/awards/you-can-see-everything-golden-globes-nomination-box-office-1236965968/",
-   "summary": "“You Can See Everything,” the genre-bending Elizabeth Holmes documentary from Nathan Fielder and Lance Oppenheim, has landed a Golden Globe nomination for cinematic and box office achievement. The nod, announced Monday morning, makes the A24 release only the second documentary to crack the category, following “Taylor Swift: The Eras Tour” at the 2024 ceremony, also […]",
-   "source": "Variety",
-   "author": "Clayton Davis",
-   "published": "2026-12-07T13:19:40+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ac10213d32c205c5",
-   "title": "Taylor Swift Lands Golden Globe Nomination for ‘I Knew It, I Knew You’ From ‘Toy Story 5’",
-   "link": "https://variety.com/2026/film/awards/taylor-swift-golden-globe-nomination-toy-story-5-i-knew-it-i-knew-you-1236966559/",
-   "summary": "Taylor Swift has landed a Golden Globe nomination for best original song for “’I Knew It, I Knew You” from “Toy Story 5.“ This marks her sixth nomination. Previously, Swift earned four nominations in the best original song category for “Safe & Sound” from “The Hunger Games,” “Sweeter Than Fiction” from “One Chance,” “Beautiful Ghosts” […]",
-   "source": "Variety",
-   "author": "Jazz Tangcay",
-   "published": "2026-12-07T13:19:15+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "267535c52632b163",
-   "title": "Osas Ighodaro, Ama K. Abebrese & Tony J. Black Among Cast To Join Psychological Thriller ‘The Neighbor’ Filming In South Africa",
-   "link": "https://deadline.com/2026/12/osas-ighodaro-ama-k-abebrese-ravyn-rochelle-join-neighbor-1237242435/",
-   "summary": "EXCLUSIVE: Nigerian-American actress Osas Ighodaro (Man of God), British-Ghanaian actress Ama K. Abebrese (Beasts of No Nation), and U.S. actor Tony J. Black (NCIS: Sydney) are among cast to have joined psychological thriller The Neighbor, which is currently filming in Cape Town, South Africa. Ravyn Rochelle, Natasha Jai, and South African actors Leroy Siyafa, Langley […]",
-   "source": "Deadline",
-   "author": "Andreas Wiseman",
-   "published": "2026-12-07T11:58:04+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Casting"
    ],
    "business": true,
    "people": []
