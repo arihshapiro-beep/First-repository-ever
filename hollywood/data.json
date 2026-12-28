@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:56:54.377587+00:00",
+ "updated": "2026-12-28T02:54:29.296196+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 70,
+ "search_cursor": 72,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -9534,21 +9534,6 @@
    "people": [
     "Jefferson White"
    ]
-  },
-  {
-   "id": "479cf440d6be7e43",
-   "title": "LAFCA Award Winners: ‘Possible Love’ Named Best Picture of the Year",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/2026-la-film-critics-association-awards-winners-1236769190/",
-   "summary": "'You Can See Everything' was the runner-up for the top prize and also won best documentary/nonfiction.",
-   "source": "THR",
-   "author": "Carly Thomas",
-   "published": "2026-12-06T23:51:00+00:00",
-   "found": "2026-12-07T02:39:11.566264+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "3c9633f9384d202b",
