@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:54:29.296196+00:00",
+ "updated": "2026-12-28T11:47:02.285243+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 72,
+ "search_cursor": 74,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -378,6 +378,38 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "ad740bf610fa917c",
+   "title": "Sundance Competition Film ‘Thirstygirl,’ Executive Produced by Chloé Zhao, Boarded by Paradise City Sales (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/global/sundance-film-thirstygirl-chloe-zhao-paradise-city-sales-1236984907/",
+   "summary": "Paradise City Sales has boarded international sales on “Thirstygirl,” the feature debut of French Filipino Chinese filmmaker Alexandra Qin, starring Brenda Song, Shirley Chen and Ed Harris. Executive produced by Oscar-winning filmmaker Chloé Zhao, the film is set to world premiere in the U.S. Dramatic Competition at the Sundance Film Festival. An irreverent road movie […]",
+   "source": "Variety",
+   "author": "Elsa Keslassy",
+   "published": "2026-12-28T10:01:00+00:00",
+   "found": "2026-12-28T11:47:02.285243+00:00",
+   "tags": [
+    "Casting",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "b48933d77dc15dd7",
+   "title": "British Martial Arts Fantasy ‘The Ninth Master’ Lands at Cappu Films for International Sales (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/asia/british-martial-arts-fantasy-the-ninth-master-cappu-films-1236984919/",
+   "summary": "“The Ninth Master,” a British martial arts fantasy with a Sikh hero at its center, has landed at Hong Kong-based Cappu Films, which will handle international sales. Actor, filmmaker and martial artist Flex Singh wrote, directed and produced the feature through his British production company FlexSingh Studios. He also plays the lead, a present-day London […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-28T09:46:43+00:00",
+   "found": "2026-12-28T11:47:02.285243+00:00",
+   "tags": [
+    "Deals & Projects",
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "1ab404465c64f9f0",
    "title": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
@@ -9388,132 +9420,6 @@
    "found": "2026-12-07T13:44:51.919643+00:00",
    "tags": [
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "42c28c65f69c8425",
-   "title": "Taika Waititi, Kal Penn Sign On as Executive Producers of Pranav Bhasin’s Oscar-Qualified Indian Short ‘We Were Here’ (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/taika-waititi-kal-penn-oscar-qualified-short-we-were-here-1236967475/",
-   "summary": "Oscar-winning filmmaker Taika Waititi and actor-writer-producer Kal Penn have signed on as executive producers of “We Were Here,” Pranav Bhasin’s Oscar-qualified Indian short, as it pushes ahead with its Academy Awards campaign. Waititi comes aboard via Waititi Productions. The two join an executive producer roster that already counts Andrew Scott, Priyanka Chopra Jonas, V (formerly […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-07T11:30:00+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "cb63a27aeec77430",
-   "title": "Latest Season Of ‘Totally Spies!’ Launches On YouTube In The U.S.",
-   "link": "https://deadline.com/2026/12/totally-spies-season-8-youtube-us-launch-1237242416/",
-   "summary": "The latest season of Totally Spies! has launched exclusively on YouTube in the U.S. The show follows the adventures of globe-trotting secret agents Sam, Clover and Alex and is produced by Banijay’s Zodiak Kids & Family France. Totally Spies! ran for six seasons before being rebooted after more than a decade with Seasons 7 and […]",
-   "source": "Deadline",
-   "author": "Stewart Clarke",
-   "published": "2026-12-07T11:02:38+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8c84e477666aab2a",
-   "title": "The Hollywood Reporter Lands 22 First-Place Wins at National Arts & Entertainment Journalism Awards, More Than Any Other Outlet",
-   "link": "https://www.hollywoodreporter.com/news/general-news/hollywood-reporter-wins-naej-awards-2026-1236770430/",
-   "summary": "Steve Zeitchik won print journalist of the year, while THR also won best website and best entertainment blog for THR, Esq.",
-   "source": "THR",
-   "author": "Kimberly Nordyke",
-   "published": "2026-12-07T10:47:58+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2793dca81e6b33e5",
-   "title": "UTA Hires Rebecca Boyce To London Creators Division",
-   "link": "https://deadline.com/2026/12/uta-rebecca-boyce-london-creators-1237242391/",
-   "summary": "EXCLUSIVE: UTA has added to its London creators division with the hire of Rebecca Boyce. Talent agent Boyce joins from Insanity Group and will bolster the growing team’s operation across digital media, TV, brand partnerships, publishing and talent-led IP. At Insanity, she was pivotal in furthering the career of the likes of UK presenter Mollie […]",
-   "source": "Deadline",
-   "author": "Max Goldbart",
-   "published": "2026-12-07T10:00:00+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "12b77532c141bcc5",
-   "title": "Tokyo Grand Prix Winner ‘Sister Brother Manhole Cover’ Lands Japan, India and Brazil Deals for Coccinelle Film Sales (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/sister-brother-manhole-cover-japan-india-brazil-deals-1236967488/",
-   "summary": "“Sister Brother Manhole Cover,” the dark comedy from Venice Golden Lion winner Milcho Manchevski, has landed distribution in Japan, India and Brazil after taking the Grand Prix at the 39th Tokyo International Film Festival. Francesca Breccia’s Coccinelle Film Sales, the Rome-based company handling the film worldwide, closed the deals. In Japan, Only Hearts has picked […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-07T09:02:47+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "df4d67fe5d26752c",
-   "title": "Skydance & Mediawan Strike International TV Production Pact",
-   "link": "https://deadline.com/2026/12/skydance-mediawan-international-tv-production-pact-1237242359/",
-   "summary": "Skydance and Mediawan have struck a multi-year partnership to develop and produce scripted series across Europe and the UK, Mexico and Australia. Under the five-year agreement, Paramount and Warner Bros. parent Skydance will work closely with Mediawan’s portfolio of companies in seven territories: the UK, France, Germany, Italy, Spain, Mexico and Australia. The slate will […]",
-   "source": "Deadline",
-   "author": "Jesse Whittock",
-   "published": "2026-12-07T07:48:23+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "15bcfbc9fad4db5d",
-   "title": "Mediawan Boss Pierre-Antoine Capton on Landmark Skydance Deal and Becoming a ‘Natural Partner’ for Hollywood’s International Ambitions",
-   "link": "https://variety.com/2026/film/global/mediawan-boss-pierre-antoine-capton-skydance-deal-1236967172/",
-   "summary": "After kicking off 2026 with the acquisition of Peter Chernin’s North Road, Mediawan is wrapping the year with a major international production deal with Skydance. While the financial terms of the five-year deal were not disclosed by the two companies, it’s worth noting that it’s Skydance’s first major strategic production partnership since completing its acquisition […]",
-   "source": "Variety",
-   "author": "Elsa Keslassy",
-   "published": "2026-12-07T07:00:00+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "0ac6b3ec1a34cbab",
-   "title": "Skydance and Mediawan Strike Five-Year International Scripted Production Deal",
-   "link": "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101/",
-   "summary": "Skydance is teaming up with European production powerhouse Mediawan (“Adolescence,” “Slow Horses”) to ramp up its international scripted slate. The two companies have struck a five-year deal to develop and produce series across seven markets, in the U.K., France, Germany, Italy, Spain, Mexico and Australia. Skydance will work with Mediawan’s roster of production companies in […]",
-   "source": "Variety",
-   "author": "Elsa Keslassy",
-   "published": "2026-12-07T05:00:00+00:00",
-   "found": "2026-12-07T13:44:51.919643+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
    ],
    "business": true,
    "people": []
