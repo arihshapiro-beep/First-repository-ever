@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:37:53.553211+00:00",
+ "updated": "2026-12-29T04:41:22.821937+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 76,
+ "search_cursor": 0,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -378,6 +378,21 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "1e0b0f09d5bca264",
+   "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+   "link": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+   "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the company’s acquisitions and production slate […]",
+   "source": "Variety",
+   "author": "Jack Dunn",
+   "published": "2026-12-29T01:18:31+00:00",
+   "found": "2026-12-29T04:41:22.821937+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "ea8649a0aeb1005b",
    "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
@@ -482,8 +497,8 @@
    "published": "2026-12-28T10:38:40+00:00",
    "found": "2026-12-28T22:37:53.553211+00:00",
    "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
+    "Deals & Projects",
+    "Writers & Directors"
    ],
    "business": true,
    "people": []
@@ -9100,82 +9115,6 @@
     "Harry Lengsfield",
     "Wyatt Fair"
    ]
-  },
-  {
-   "id": "a6a8d361079524a4",
-   "title": "Nathan Fielder Named Time’s Entertainer of the Year Following Success of ‘You Can See Everything’",
-   "link": "https://www.hollywoodreporter.com/news/general-news/nathan-fielder-named-time-entertainer-of-the-year-1236771557/",
-   "summary": "The honor caps a big Monday for the comedian-turned-documentarian, whose film also scored a Golden Globe nomination.",
-   "source": "THR",
-   "author": "Kevin Dolak",
-   "published": "2026-12-08T03:06:53+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "23e1c7c905cd7a66",
-   "title": "‘Extracted’ Season 3 Cast Photos: Meet The Survivalists & Their Families From Fox’s Reality TV Competition",
-   "link": "https://deadline.com/gallery/extracted-season-3-cast-photos-fox/",
-   "summary": "Fox has unveiled the cast of Extracted Season 3, which premieres on Thursday, January 7 at 8 p.m. ET/PT, with a two-hour season premiere. The reality TV competition introduces 12 survivalists who are plunged into the Malaysian jungle with no training, no supplies, and no mercy. Their only lifeline is their family, who watch from afar […]",
-   "source": "Deadline",
-   "author": "Armando Tinoco",
-   "published": "2026-12-08T01:34:48+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "479796dfcb6d9cf7",
-   "title": "Sinclair Promotes Adam Ware to Executive VP of Programming and Content Strategy",
-   "link": "https://variety.com/2026/tv/news/adam-ware-sinclair-promote-executive-vp-content-stategy-1236968355/",
-   "summary": "Adam Ware has been promoted to executive VP of programming and content strategy for Sinclair Broadcast Group. Ware, who is based in Los Angeles, oversees programming decisions for the Baltimore-based Sinclair station group that encompasses a vast platform of 181 stations serving 79 markets. Ware also steers Sinclair’s Growth Networks unit that includes themed digital […]",
-   "source": "Variety",
-   "author": "Cynthia Littleton",
-   "published": "2026-12-08T00:57:50+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "569acbb36e591f68",
-   "title": "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
-   "link": "https://variety.com/2026/tv/news/culinary-class-wars-season-3-team-based-january-premiere-1236967509/",
-   "summary": "“Culinary Class Wars” will return to Netflix for a third season on Jan. 5, 2027. The new season drops the solo chef battles that made the show a global hit and replaces them with contests between restaurant teams. Each team will be made up of four chefs who currently work together in the same kitchen, […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-08T00:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "6109af4acb9c741d",
-   "title": "Imax Promotes China CEO Daniel Manwaring to Managing Director, Asia-Pacific (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/imax-china-ceo-daniel-manwaring-asia-pacific-md-1236967733/",
-   "summary": "Imax has promoted its China CEO Daniel Manwaring to managing director, Asia-Pacific. He takes charge of the company’s business across a broader swath of the region and keeps running its Chinese operation. His new territories are Southeast Asia, South Korea, Australia and New Zealand. There he will work on closer ties with filmmakers, studios and […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-08T00:00:00+00:00",
-   "found": "2026-12-08T03:37:11.044224+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "a6d89c20899cfe69",
