@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:41:22.821937+00:00",
+ "updated": "2026-12-29T13:40:03.247088+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 0,
+ "search_cursor": 2,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -365,6 +365,7 @@
   "98311619b6f9069e",
   "9eecb8444d87dfc6",
   "a6d89c20899cfe69",
+  "a7988c33daa11bdf",
   "b006f9bb33131433",
   "b67f73a10caf85c0",
   "b6af7a5754a56568",
@@ -378,6 +379,21 @@
   "fe9676ae4694bbd2"
  ],
  "items": [
+  {
+   "id": "d0a2a564dd69bea0",
+   "title": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+   "summary": "Michael Sirow (“The Wrath of Becky,” “Best Pancakes in the County”) and Tennyson Crowe (“The Get Out,” “The Last Druid”) have joined upcoming sci-fi action thriller “Bluefly.” The pair join a cast being led by Oscar winner (and Tennyson Crowe’s father) Russell Crowe (“Nuremberg,” “Highlander”) and Priyanka Chopra Jonas (“The White Tiger,” “The Bluff”), alongside […]",
+   "source": "Variety",
+   "author": "Alex Ritman",
+   "published": "2026-12-29T12:39:58+00:00",
+   "found": "2026-12-29T13:40:03.247088+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "1e0b0f09d5bca264",
    "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
@@ -746,6 +762,21 @@
    "business": false,
    "people": [
     "Jefferson White"
+   ]
+  },
+  {
+   "id": "a7988c33daa11bdf",
+   "title": "TV Shows Based On Books Coming Out In 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kVG12WE56eEc1aWhkaGl4cGo4RjJnTWRZUUd3R0p6cEM5M3prN2FrWWU4YmhMQ0pQSjBpbklhWklDWVhpem9kVnNoRDUtWEtKSjhqbUpYU3NrTU0zZm1qem1JMlJ1S1AzUFRscDNudWx0VnFqVUlaYlBIVlRRQQ?oc=5",
+   "summary": "TV Shows Based On Books Coming Out In 2027 Deadline",
+   "source": "Deadline",
+   "author": "",
+   "published": "2026-12-24T21:45:00+00:00",
+   "found": "2026-12-29T13:40:03.247088+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Kayli Carter"
    ]
   },
   {
@@ -8973,129 +9004,6 @@
    "found": "2026-12-08T15:38:23.744649+00:00",
    "tags": [
     "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "094787742306a483",
-   "title": "Sofia Franklyn’s ‘Daddy Issues’ to Become Netflix Movie in Michael De Luca and Pam Abdy’s First Deal at Streamer",
-   "link": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627/",
-   "summary": "Sofia Franklyn’s bestselling memoir, “Daddy Issues,” is being turned into a movie at Netflix in former Warner Bros. film chiefs Michael De Luca and Pam Abdy’s first deal at the streamer. The $2 million acquisition is believed to be one of Netflix’s biggest bids for a book and comes just one day after De Luca […]",
-   "source": "Variety",
-   "author": "Ellise Shafer",
-   "published": "2026-12-08T13:29:26+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "4f92ace2bcb78208",
-   "title": "Germany’s Far-Right Win Piles Pressure on Public Broadcasting",
-   "link": "https://www.hollywoodreporter.com/news/politics-news/german-far-right-win-puts-pressure-on-public-broadcasting-1236771794/",
-   "summary": "Germany has its first far-right state premier since World War II, putting public broadcasting under pressure, as it is in Spain, France, and the U.K.",
-   "source": "THR",
-   "author": "Scott Roxborough",
-   "published": "2026-12-08T13:25:00+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "962ee8af84bc7bed",
-   "title": "Wrestlemania Coming to Orlando as TKO Inks Financial Incentive Deal With Florida",
-   "link": "https://www.hollywoodreporter.com/business/business-news/wwe-tko-florida-orlando-events-deal-1236771250/",
-   "summary": "WWE will also build a new performance center in Orlando, with UFC bringing events to cities across Florida.",
-   "source": "THR",
-   "author": "Alex Weprin",
-   "published": "2026-12-08T13:06:18+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3ce4be1883e33533",
-   "title": "Michael De Luca & Pam Abdy Nab Sofia Franklyn’s ‘Daddy Issues’ In 7-Figure Deal As First Netflix Buy",
-   "link": "https://deadline.com/2026/12/sofia-franklyn-daddy-issues-netflix-de-luca-abdy-1237241778/",
-   "summary": "EXCLUSIVE: In a textbook case of hitting the ground running, former Warner Bros. movie chiefs Michael De Luca and Pam Abdy secured a hot piece of IP to adapt at Netflix before they had officially started their tenure at the streamer. In what is believed to be one of the biggest deals Netflix has made […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-08T13:00:00+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "402ee19ce0fb531b",
-   "title": "TKO Group Sets Multi-Year Event Commitment in Florida, WWE to Build New Performance Center in Orlando",
-   "link": "https://variety.com/2026/tv/news/tko-group-florida-deal-wwe-new-performance-center-orlando-1236967930/",
-   "summary": "TKO Group has signed a multi-year pact with the state of Florida to bring multiple events to the U.S. state over the next several years. In addition, WWE is developing a brand new facility to replace their existing Performance Center in Orlando. The deal covers WWE, UFC, and Professional Bull Riders (PBR) events. As part […]",
-   "source": "Variety",
-   "author": "Joe Otterson",
-   "published": "2026-12-08T13:00:00+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "4625a20d4beb11fa",
-   "title": "‘Harry Potter’ Showrunner & Director On How There Are Echoes Of ‘Succession’ In HBO Series",
-   "link": "https://deadline.com/2026/12/harry-potter-showrunners-echoes-succession-hbo-series-1237226584/",
-   "summary": "Francesca Gardiner and Mark Mylod have reflected on how their shared experience working on Succession has influenced their approach to adapting Harry Potter for television. In an interview with Deadline, the Harry Potter showrunners said there are echoes of Succession in their Wizarding World, including in how they approached the writing and connections between characters. […]",
-   "source": "Deadline",
-   "author": "Jake Kanter",
-   "published": "2026-12-08T12:35:48+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b6dd87f74d1f0473",
-   "title": "Instagram Taps Russell Wilson and Ciara for PSA About Sextortion Scams Targeting Teens",
-   "link": "https://variety.com/2026/digital/news/instagram-teen-sextortion-scams-russell-wilson-ciara-1236968101/",
-   "summary": "Meta’s Instagram enlisted former NFL quarterback Russell Wilson and music superstar Ciara to promote awareness among teens and their parents about how to recognize and avoid financial sextortion scams. In an Instagram video posted Tuesday, marked as a paid partnership, Wilson and Ciara “speak directly to young men and teenage boys, who are often targets […]",
-   "source": "Variety",
-   "author": "Todd Spangler",
-   "published": "2026-12-08T12:00:00+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "be943d77c5bc6a1e",
-   "title": "‘MobLand’ Casts ‘Gangs Of London’ Star Orli Shuka In Recurring Role Alongside Stanley Tucci",
-   "link": "https://deadline.com/2026/12/mobland-casts-gangs-of-london-orli-shuka-1237243971/",
-   "summary": "EXCLUSIVE: The Harrigans are getting another new adversary — and he’s got gangland pedigree. Gangs of London star Orli Shuka has joined the cast of MobLand in a recurring role alongside Stanley Tucci, a formidable new Season 3 opponent for Conrad Harrigan and his crew. A source said Shuka will play Tucci’s “right-hand man.” Tucci […]",
-   "source": "Deadline",
-   "author": "Jake Kanter",
-   "published": "2026-12-08T09:46:00+00:00",
-   "found": "2026-12-08T15:38:23.744649+00:00",
-   "tags": [
-    "Casting"
    ],
    "business": true,
    "people": []
