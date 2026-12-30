@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:17:23.518851+00:00",
+ "updated": "2026-12-30T01:58:33.820469+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 4,
+ "search_cursor": 6,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -8323,133 +8323,6 @@
    "tags": [
     "Casting",
     "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "7edad3548e42fd20",
-   "title": "‘You Can See Everything’s Nathan Fielder Named Time’s 2026 Entertainer Of The Year",
-   "link": "https://deadline.com/2026/12/nathan-fielder-time-entertainer-of-the-year-2026-1237245049/",
-   "summary": "Nathan Fielder is closing out 2026 as Time magazine’s Entertainer of the Year after releasing his buzzy documentary, You Can See Everything. The Canadian writer, producer, and comedian co-directed the doc alongside Lance Oppenheim, following Elizabeth Holmes in the days leading up to serving her 11-year prison sentence. Fielder’s 2026 honor follows Leonardo DiCaprio (2025), […]",
-   "source": "Deadline",
-   "author": "Armando Tinoco",
-   "published": "2026-12-09T01:48:40+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d72d0c54bf9b450f",
-   "title": "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom",
-   "link": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
-   "summary": "EXCLUSIVE: Paramount+ will have the streaming window for Ketchup Entertainment’s save of Warner Bros’ Coyote Vs. Acme. The Dave Green-directed, Chris DeFaria-produced movie will debut on December 18 in U.S., Canada, UK, Ireland, Australia, France and Italy. The news comes in the wake of Coyote Vs. Acme landing a Golden Globe nomination in Best Featured […]",
-   "source": "Deadline",
-   "author": "Anthony D'Alessandro",
-   "published": "2026-12-09T00:01:42+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "7cac9f65dd94484b",
-   "title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/",
-   "summary": "Prepare for more “Scream” — production on the next installment of the billion-grossing slasher franchise is kicking into high gear with Vanessa and Joseph Winter (“Deadstream,” “V/H/S/99”) tapped to direct “Scream 8.” Isabel May will return as Sidney Prescott’s daughter, Tatum, and the story will continue her journey as she, presumably, faces off against more […]",
-   "source": "Variety",
-   "author": "Angelique Jackson",
-   "published": "2026-12-09T00:00:00+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Casting",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8fe3b8a02aabb43b",
-   "title": "Warner Bros. Sets First-Look Deal With ‘The Batman’ Filmmaker Matt Reeves and His 6th & Idaho Banner",
-   "link": "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
-   "summary": "As “The Batman Part II” speeds toward its 2028 release date, Warner Bros. Pictures has signed a new multi-year producing deal with filmmaker Matt Reeves and his 6th & Idaho banner. The production company, which Reeves runs with partner Lynn Harris, has a separate television deal with Warner Bros. Television, which was renewed in September. […]",
-   "source": "Variety",
-   "author": "Angelique Jackson",
-   "published": "2026-12-08T23:24:31+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a590d0dc5618a102",
-   "title": "Warner Bros Inks Multi-Year First-Look Deal With ‘The Batman’ Director Matt Reeves And 6th & Idaho",
-   "link": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
-   "summary": "Warner Bros is keeping their Batman franchise filmmaker Matt Reeves in the family as he and his studio 6th & Idaho ink a multi-year first-look deal with the studio. The three-year deal commences on Jan. 1, 2027 for Reeves and his producing partner Lynn Harris. They previously had a deal at Warners which ended in […]",
-   "source": "Deadline",
-   "author": "Anthony D'Alessandro",
-   "published": "2026-12-08T23:21:55+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a1603f72fe025668",
-   "title": "Jesse Eisenberg Says Lex Luthor Casting Led to ‘Death Threats’ Online: ‘I Don’t Like Those People’ and ‘I’m Not Gonna’ Talk About It",
-   "link": "https://variety.com/2026/film/news/jesse-eisenberg-lex-luthor-death-threats-1236969347/",
-   "summary": "Jesse Eisenberg is done talking about his role as Lex Luthor in Zack Snyder’s DC Universe — at least for now. Joined by Spider-Man actor and his “The Social Network” co-star Andrew Garfield for an interview as part of Variety and CNN’s “Actors on Actors,” Eisenberg declined the chance to talk about the duo’s superhero […]",
-   "source": "Variety",
-   "author": "Zack Sharf",
-   "published": "2026-12-08T23:13:43+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "00813f77a85b6826",
-   "title": "‘Avengers: Doomsday’ Cast In London Photos: Pedro Pascal, Vanessa Kirby, Anthony Mackie & More",
-   "link": "https://deadline.com/gallery/avengers-doomsday-cast-photos-london-marvel/",
-   "summary": "The cast of Avengers: Doomsday continues their globe-trotting tour to promote the upcoming release of the latest Marvel Cinematic Universe installment. Winston Duke, Sebastian Stan, Hannah John-Kamen, Letitia Wright, Paul Rudd, Florence Pugh, Robert Downey Jr., Pedro Pascal, Anthony Mackie, Vanessa Kirby, Simu Liu, Kathryn Newton, and Channing Tatum came together at London’s Corinthia Hotel. Aveng",
-   "source": "Deadline",
-   "author": "Armando Tinoco",
-   "published": "2026-12-08T23:09:10+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9e4d2ee080769755",
-   "title": "‘The Batman’ Filmmaker Matt Reeves Signs Multi-Year First-Look Deal With Warner Bros. Pictures (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/",
-   "summary": "It's a return to Warners for 6th & Idaho, which Reeves runs with Lynn Harris, and one of the first deals made by the studio under its new Skydance ownership.",
-   "source": "THR",
-   "author": "Borys Kit",
-   "published": "2026-12-08T23:02:59+00:00",
-   "found": "2026-12-09T01:55:04.934655+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
    ],
    "business": true,
    "people": []
