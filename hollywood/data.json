@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:44:09.259837+00:00",
+ "updated": "2026-12-30T23:43:15.374119+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 10,
+ "search_cursor": 12,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -380,6 +380,51 @@
   "ff0dc9ba25000287"
  ],
  "items": [
+  {
+   "id": "7e31e7d582def5d6",
+   "title": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
+   "link": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/",
+   "summary": "Magnolia Pictures has acquired the rights to “Patti Smith: Year Of Horses,” the concert documentary chronicling the live tour and performance of Patti Smith’s seminal 1975 album “Horses.” The film hits theaters Feb. 12. It captures Smith’s full performance of the album at Los Angeles’ Wiltern Theater and includes backstage footage and additional musical guests […]",
+   "source": "Variety",
+   "author": "Isabelle Farina",
+   "published": "2026-12-30T21:33:56+00:00",
+   "found": "2026-12-30T23:43:15.374119+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "22ee6f44cc9d1d47",
+   "title": "LGBTQ+ Consultancy Firm The Queer Agenda Launched by Former NewFest Executive Director David Hatkoff (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/columns/lgbtq-consultancy-firm-queer-agenda-newfest-david-hatkoff-1236986078/",
+   "summary": "Former NewFest executive director David Hatkoff has launched The Queer Agenda. The new consultancy and programming firm works with studios, streamers, brands and nonprofit organizations on cultural positioning, audience development and strategic partnerships within the LGBTQ+ community. Hatkoff exited NewFest in May after seven years leading the New York City LGBTQ+ film festival. “We’ve seen […]",
+   "source": "Variety",
+   "author": "Marc Malkin",
+   "published": "2026-12-30T18:53:51+00:00",
+   "found": "2026-12-30T23:43:15.374119+00:00",
+   "tags": [
+    "Writers & Directors"
+   ],
+   "business": true,
+   "people": []
+  },
+  {
+   "id": "0c9909e25732fa30",
+   "title": "‘The Rookie’: Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, “All Out” S9 Premiere, Talks Eclipsing ‘Castle’ Run & Who May Do ‘Dancing’",
+   "link": "https://deadline.com/2026/12/the-rookie-nathan-fillion-pete-davidson-season-9-interview-1237255823/",
+   "summary": "The upcoming ninth season of ABC’s The Rookie will feature a perennial fan favorite making his annual appearance and a high-profile guest star making his long-awaited return. The casting updates were shared by series star/executive producer Nathan Fillion in an interview with Deadline tied to The Rookie‘s two-part Season 9 premiere, which kicks off Jan. […]",
+   "source": "Deadline",
+   "author": "Nellie Andreeva",
+   "published": "2026-12-30T18:15:00+00:00",
+   "found": "2026-12-30T23:43:15.374119+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "5eeaa144ebce4955",
    "title": "Movie Casting Conundrums: From Bond Girls To X-Men, ‘Daddy Issues’ To ‘Call Of Duty’, The Biggest Roles To Be Filled In 2027",
@@ -7478,381 +7523,6 @@
    "found": "2026-12-10T05:47:36.744308+00:00",
    "tags": [
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b90e352d628ce8ae",
-   "title": "‘Being Heumann’: Read The Screenplay About The Activists Who Changed The Course Of Disability Rights",
-   "link": "https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282/",
-   "summary": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Apple Original Films’ Being Heumann, from Oscar-winning CODA writer-director Siân Heder. Heder and Rebekah Taussig co-wrote the script which is based on Judith Heumann’s 2020 memoir, written with Kristen Joiner. The film had its world premiere as the opening-night film of the […]",
-   "source": "Deadline",
-   "author": "Robert Lang",
-   "published": "2026-12-09T23:30:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "f82a3512eb5f4471",
-   "title": "France’s TF1 Moves to Acquire M6 in $2.1 Billion Deal: ‘To Compete With Global Tech Platforms, We Also Need Scale’",
-   "link": "https://variety.com/2026/tv/global/french-broadcasting-tf1-m6-revive-2-1-billion-merger-1236970825/",
-   "summary": "Four years after their planned merger fell apart over antitrust concerns, France’s two biggest commercial broadcasters, TF1 and M6, are giving it another shot at consolidation, this time through an acquisition. TF1, its parent company Bouygues and M6’s largest shareholder RTL Group have entered into exclusive negotiations for TF1 to acquire M6 in a deal […]",
-   "source": "Variety",
-   "author": "Elsa Keslassy",
-   "published": "2026-12-09T23:16:27+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "982cf76778f01a5b",
-   "title": "Dominic Fike Signs With Warner Chappell; Primary Wave Launches Artist Advisory Board With Questlove and Pete Townshend",
-   "link": "https://variety.com/2026/music/news/dominic-fike-signs-warner-chappell-1236970818/",
-   "summary": "Singer-songwriter and Columbia Recording artist Dominic Fike has signed a worldwide administration deal with Warner Chappell Music, the company announced this week. Fike released his third studio album, “How to Quit Smoking,” on October 30. Fike, said, “My relationship with the public has always been through songwriting. It’s how I find understanding with the world, […]",
-   "source": "Variety",
-   "author": "Jem Aswad",
-   "published": "2026-12-09T22:50:30+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "83bf12f2fb5260dc",
-   "title": "Ellie Goulding Discontinues Lawsuit Against Former Managers",
-   "link": "https://variety.com/2026/music/news/ellie-goulding-settles-lawsuit-former-managers-1236970676/",
-   "summary": "British singer Ellie Goulding has withdrawn a lawsuit filed in August against her former managers, Ben Mawson and Ed Millet of TaP Management, in which she claimed that following Live Nation’s partial and then full ownership of TaP’s parent company, HNOE, “the two failed to disclose to her a conflict of interest arising from the […]",
-   "source": "Variety",
-   "author": "Jem Aswad",
-   "published": "2026-12-09T22:13:12+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "cff055a036a74cef",
-   "title": "John Leguizamo Slams Elon Musk as an ‘Unlearned Man’ for Attacking ‘The Odyssey’ Casting: That He ‘Comments on Art Is Pretty Crazy’",
-   "link": "https://variety.com/2026/film/news/john-leguizamo-elon-musk-the-odyssey-casting-attacks-1236970577/",
-   "summary": "John Leguizamo slammed Elon Musk as “an unlearned man” in an IndieWire digital cover story as part of the actor’s continued press tour for “The Odyssey,” which has already earned him best supporting actor nominations from the Golden Globes and Critics’ Choice Awards this season. X owner and SpaceX founder Musk routinely spoke out against […]",
-   "source": "Variety",
-   "author": "Zack Sharf",
-   "published": "2026-12-09T22:11:11+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "998ba85b54b82298",
-   "title": "‘Dune: Part Three’ Review: A Spectacular Visual Feast And Strong Cast Makes Denis Villeneuve’s Dark Trilogy Finale Worth The Journey",
-   "link": "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
-   "summary": "Since the age of 14 when he fell in love with Frank Herbert’s novel Dune, Denis Villeneuve has been obsessed with turning it into an epic motion picture, an imposing task the great David Lynch once tried and failed to successfully make work on the big screen. Villeneuve had other ideas and, even opening in […]",
-   "source": "Deadline",
-   "author": "Pete Hammond",
-   "published": "2026-12-09T22:00:04+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "a154c4452510a36e",
-   "title": "Robert Pattinson Says James Bond Casting After ‘Dune 3,’ ‘The Odyssey’ and More Is ‘Beyond My Imagination’: ‘I Don’t Understand What’s Happening to Me This Year’",
-   "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-casting-1236970704/",
-   "summary": "With huge roles in “Dune: Part Three,” “The Odyssey,” “Primetime” and “The Drama,” and the announcement that he will be the next James Bond, Robert Pattinson has been crowned by Hollywood as the king of 2026. In an interview with ITV News, the actor indicated he knows it, too. “I don’t quite understand what’s happening […]",
-   "source": "Variety",
-   "author": "Ethan Shanfeld",
-   "published": "2026-12-09T21:45:15+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "b8740561235b8687",
-   "title": "Adele Lim Tapped To Direct New Rom-Com ‘Unbridaled’ In Development At Apple",
-   "link": "https://deadline.com/2026/12/adele-lim-direct-unbridaled-film-apple-1237244441/",
-   "summary": "EXCLUSIVE: Apple Original Films is in early development on the new rom-com film Unbridaled, an English-language remake of the 2017 French comedy feature Jour J, sources close to production tell Deadline. Cat Vasko is developing the script, and Adele Lim (Crazy Rich Asians) is eyeing the director role. Lim produces through her and Naia Cucukov […]",
-   "source": "Deadline",
-   "author": "Rosy Cordero",
-   "published": "2026-12-09T21:30:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "6f3b303d1dc6f487",
-   "title": "Javier Pons Will Become President of Telemundo as Chairman Luis Fernández Readies Exit",
-   "link": "https://variety.com/2026/tv/news/javier-pons-telemundo-presdient-luis-fernandez-readies-exit-1236970542/",
-   "summary": "Javier Pons, chief content officer at Telemundo, will be elevated to president of the NBCUniversal Spanish-language media division in January as Luis Fernández, the unit’s chairman, prepared to retire by the summer of 2027. Pons joined Telemundo in 2024 to lead Telemundo Studios and was named chief content officer in 2025/ “Javier has strengthened our […]",
-   "source": "Variety",
-   "author": "Brian Steinberg",
-   "published": "2026-12-09T21:05:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "453a2d1c05972fe5",
-   "title": "Telemundo Shake Up: Javier Pons Named President With Luis Fernández Set to Retire Next Year",
-   "link": "https://www.hollywoodreporter.com/business/business-news/new-telemundo-president-javier-pons-luis-fernandez-retires-1236773146/",
-   "summary": "Fernández has led NBCUniversal's Spanish-language division for the past three years and will retire by next summer.",
-   "source": "THR",
-   "author": "Alex Weprin",
-   "published": "2026-12-09T21:05:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "75f59aabf039d543",
-   "title": "Art Directors Guild Sets 2027 ADG Awards Career Honorees, Hall Of Famer & Host",
-   "link": "https://deadline.com/2026/12/art-directors-guild-awards-2027-host-honorees-1237245980/",
-   "summary": "The Art Directors Guild has revealed the special honorees and newest Hall of Famer who will be feted at its 2027 ADG Awards, along with the show’s host. Production designer Dennis Gassner, concept artist Tim Flattery, set designer Ron Yates and graphic artist Ted Haigh are set for Lifetime Achievement awards, and the late motion-picture […]",
-   "source": "Deadline",
-   "author": "Erik Pedersen",
-   "published": "2026-12-09T21:00:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ec4e0b4cfc9ca9c8",
-   "title": "Kieron Moore, Michael Bradway & David Mazouz Latest To Join Amazon MGM’s ‘Butcher & Blackbird’",
-   "link": "https://deadline.com/2026/12/butcher-and-blackbird-movie-cast-adds-three-1237245981/",
-   "summary": "EXCLUSIVE: Amazon MGM Studios has added three more to the cast of its dark romance Butcher & Blackbird, based on the bestselling novel by Brynne Weaver. They are Kieron Moore (Masters of the Air), Michael Bradway (Every Year After) and David Mazouz (Gotham). Moore will play Fionn Kane, with Bradway as Francis Ross, and Mazouz […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-09T21:00:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "9525e88d70281b13",
-   "title": "Javier Bardem Cannes Pic ‘The Beloved’ Sets 2027 Release With Kino Lorber",
-   "link": "https://deadline.com/2026/12/javier-bardem-the-beloved-release-date-1237245855/",
-   "summary": "EXCLUSIVE: Kino Lorber has set a theatrical release for the Javier Bardem starring The Beloved on Feb. 19, 2027 with a national expansion to follow. The pic will begin its rollout at New York’s Angelika and LA’s Laemmele Deadline first told you that Kino Lorber took North American on the Rodrigo Sorogoyen directed, Cannes world […]",
-   "source": "Deadline",
-   "author": "Anthony D'Alessandro",
-   "published": "2026-12-09T20:56:48+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "19f4631b3b9ccca6",
-   "title": "Leonardo DiCaprio’s Appian Way Rejoins Paramount With First-Look Film, TV Deal",
-   "link": "https://www.hollywoodreporter.com/business/business-news/leonardo-dicaprio-appian-way-paramount-1236773076/",
-   "summary": "Under the deal, the 'Wolf of Wall Street' star is expected to headline Paramount pics, with the company moving into the Robert Evans office on the studio lot.",
-   "source": "THR",
-   "author": "Etan Vlessing",
-   "published": "2026-12-09T20:37:40+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "659ee19a67fe9824",
-   "title": "Shirley Chen And Miku Martineau To Star In Ivy League Thriller ‘Admission’",
-   "link": "https://deadline.com/2026/12/shirley-chen-miku-martineau-admission-1237245916/",
-   "summary": "EXCLUSIVE: Shirley Chen and Miku Martineau are attached to star in Admission, a thriller feature written by Ivan Tsang, with Emmy-nominated filmmaker Dan Chen set to direct. Inspired by true stories of college impostors, the film follows Sophie Lee (Chen), an overachieving student who poses as a freshman at a prestigious Ivy League university. Sophie […]",
-   "source": "Deadline",
-   "author": "Justin Kroll",
-   "published": "2026-12-09T20:14:44+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "f82cc8162ca3a40b",
-   "title": "Comedian Matt Friend Sets Blame The Voices Stand-Up Tour For 2027",
-   "link": "https://deadline.com/2026/12/matt-friend-tour-dates-2027-stand-up-comedy-1237245939/",
-   "summary": "EXCLUSIVE: Matt Friend, the comedian who rose to fame online with his spot-on impressions of everyone from Jeff Goldblum to Sebastian Maniscalco and Howard Stern, on Wednesday announced a new stand-up tour, the Blame The Voices tour, which will take him across the country in 2027. The show blends stand-up, behind-the-scenes storytelling, celebrity impressions and […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-09T19:49:33+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8556743b0785d5f7",
-   "title": "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
-   "link": "https://variety.com/2026/tv/news/ebon-moss-bachrach-the-corrections-series-netflix-1236970422/",
-   "summary": "Ebon Moss-Bachrach has joined the upcoming Netflix series adaptation of “The Corrections.” Moss-Bachrach is the latest high-profile actor to join the series, which is based on the Jonathan Franzen novel of the same name. Meryl Streep was announced as a lead in the show when it was originally ordered at the streamer back in April. […]",
-   "source": "Variety",
-   "author": "Joe Otterson",
-   "published": "2026-12-09T19:42:50+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "36cf3b4c0a224f20",
-   "title": "CBS’ Amy Reisenbach on ‘Cupertino’ Renewal, 2027-28 Series Orders and Working at the New Skydance",
-   "link": "https://www.hollywoodreporter.com/tv/tv-news/cbs-amy-reisenbach-cupertino-2027-28-series-skydance-1236773011/",
-   "summary": "The head of CBS Entertainment is already building a lineup for the 2027-28 season.",
-   "source": "THR",
-   "author": "Rick Porter",
-   "published": "2026-12-09T19:31:19+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8ed7b3f7ebf9cb6c",
-   "title": "‘Spaceballs: The New One’ Teaser & First-Look Photos: May The Farce Be With You Again",
-   "link": "https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/",
-   "summary": "A long time ago (yeah, the Reagan Era) in a galaxy far, far away (1987 Hollywood), a film emerged that would change the course of intergalactic history… OK, not really, but Spaceballs arrived nearly 40 years ago, and now we get our initial look at its sequel. Behold the teaser trailer and first-look photos for […]",
-   "source": "Deadline",
-   "author": "Erik Pedersen",
-   "published": "2026-12-09T19:14:05+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "878fca1b91ee9280",
-   "title": "Leonardo DiCaprio-Produced Documentary ‘Nine Little Indians’ Lands 2027 Release (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/nine-little-indians-documentary-release-kring-dicaprio-1236772592/",
-   "summary": "Abramorama is set to distribute filmmaker Shannon Kring's feature that won best documentary at the Red Nation Film Festival and counts DiCaprio and Tony Robbins as executive producers.",
-   "source": "THR",
-   "author": "Ryan Gajewski",
-   "published": "2026-12-09T19:00:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "fdcc41e56743e101",
-   "title": "Ebon Moss-Bachrach Joins Meryl Streep Netflix Series ‘The Corrections’",
-   "link": "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386/",
-   "summary": "EXCLUSIVE: Coming off his Emmy-winning run on FX’s The Bear, Ebon Moss-Bachrach has found his next series, Netflix’s The Corrections. On the limited drama from Paramount Television Studios, he joins Meryl Streep, Kevin Kline and Alden Ehrenreich. Based on Jonathan Franzen’s bestselling 2001 novel, The Corrections is a sharply comic portrait of a Midwestern family […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-09T18:31:35+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d99595a79461f0b1",
-   "title": "Jeff Barry & Mahmoud Youssef Promoted To Managing Partners At Range",
-   "link": "https://deadline.com/2026/12/range-media-partners-promotions-jeff-barry-mahmoud-youssef-1237244628/",
-   "summary": "EXCLUSIVE: Range Media Partners has promoted Jeff Barry (Head of International Television) and Mahmoud Youssef (Head of Corporate Development & Ventures) to Managing Partner. Peter Micell, Jack Whigham and Rich Cook, three of Range’s founding partners, commented: “On behalf of all the founding partners, we are beyond thrilled to recognize the tremendous accomplishments of Jeff […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-09T18:25:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "56fe158841b90268",
-   "title": "CAA Signs ‘Buddy’ Filmmaker Casper Kelly",
-   "link": "https://deadline.com/2026/12/casper-kelly-signs-caa-1237245771/",
-   "summary": "EXCLUSIVE: CAA has signed Casper Kelly, the writer, director and showrunner behind the recent sleeper hit horror film Buddy. Kelly co-wrote and directed Buddy, which premiered at the 2026 Sundance Film Festival and was released theatrically by Roadside Attractions and Saban Films in August. Revolving around a children’s TV host in the mold of Barney […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-09T18:03:36+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ed96c4a4062b1e73",
-   "title": "SK Global Sets Thriller ‘This Will Be The End Of Me’ Based On Upcoming Jared Young Novel",
-   "link": "https://deadline.com/2026/12/sk-global-this-will-be-the-end-of-me-film-1237245665/",
-   "summary": "EXCLUSIVE: SK Global will finance and produce This Will Be the End of Me, a feature adaptation of the upcoming second novel from Jared Young, who will pen the script. They secured an option in a competitive situation, ahead of the book’s unveiling with Crown Publishing and Penguin Canada on January 19. Elizabeth Haggard and […]",
-   "source": "Deadline",
-   "author": "Matt Grobar",
-   "published": "2026-12-09T18:00:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
