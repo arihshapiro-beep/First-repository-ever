@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:58:33.820469+00:00",
+ "updated": "2026-12-30T09:28:47.535963+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 6,
+ "search_cursor": 8,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -8261,68 +8261,6 @@
    "tags": [
     "Casting",
     "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "360dfe6e4257e956",
-   "title": "National Theatre Lands Record $65 Million Schwarzman Gift to Launch Endowment",
-   "link": "https://variety.com/2026/theater/news/national-theatre-65-million-schwarzman-gift-launch-endowment-1236969813/",
-   "summary": "A £50 million ($65 million) gift from the Stephen A. Schwarzman Foundation will seed the first large-scale endowment in the history of British theater, giving London’s National Theatre the kind of long-term financial footing that remains rare across the art form. The fund, named the National Theatre Christine Schwarzman Endowment (NTCSE), honors Christine Schwarzman, a […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-09T08:38:36+00:00",
-   "found": "2026-12-09T15:00:45.928498+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "def4a8bf677d9cee",
-   "title": "Jonathan Rhys Meyers to Star in Psychological Horror Film ‘The Waif’ (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/",
-   "summary": "Written by Adam Hampton and selected by the online community of Kinolime, the feature just started shooting in Budapest and is being directed by Stephen Fingleton.",
-   "source": "THR",
-   "author": "Georg Szalai",
-   "published": "2026-12-09T08:01:00+00:00",
-   "found": "2026-12-09T15:00:45.928498+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "989f2bc7ebb1860f",
-   "title": "Rajkummar Rao, Keerthy Suresh Start-Up Drama ‘Raftaar’ Sets February Theatrical Release With Amazon MGM Studios (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/rajkummar-rao-keerthy-suresh-raftaar-february-release-1236968869/",
-   "summary": "Rajkummar Rao and Keerthy Suresh’s Indian drama “Raftaar” will open in theaters on Feb. 26, 2027, with Amazon MGM Studios setting the date for the film’s release. Aditya Nimbalkar (“Sector 36”) directs the film, which Patralekhaa produces through Kampa Film, the banner she runs with Rao, her husband. Rohan Narula wrote the story and screenplay, […]",
-   "source": "Variety",
-   "author": "Naman Ramachandran",
-   "published": "2026-12-09T05:25:00+00:00",
-   "found": "2026-12-09T15:00:45.928498+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d903f497665d3495",
-   "title": "‘Ghost of Tsushima Legends’ Anime Drops Action-Packed Trailer, Adds Kappei Yamaguchi to Cast (TV News Roundup)",
-   "link": "https://variety.com/2026/tv/news/tv-news-roundup-dec-7-2026-1236968333/",
-   "summary": "The anime “Ghost of Tsushima Legends” released its first trailer, giving audiences the first look at the fight against the Mongol Empire. Based on the action-adventure PlayStation video game of the same name, the series has also added Kappei Yamaguchi to its voice cast. No details of his role have been revealed. Per the series […]",
-   "source": "Variety",
-   "author": "Tanya Fedak",
-   "published": "2026-12-09T03:29:24+00:00",
-   "found": "2026-12-09T15:00:45.928498+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
