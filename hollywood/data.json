@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:43:15.374119+00:00",
+ "updated": "2026-12-31T06:42:04.236207+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 12,
+ "search_cursor": 14,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -380,6 +380,21 @@
   "ff0dc9ba25000287"
  ],
  "items": [
+  {
+   "id": "7571d92e7b4d7a1f",
+   "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+   "link": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991/",
+   "summary": "Netflix has launched Chinese sci-fi drama “We Live in Nanjing” worldwide on the same day as its premiere in China on Youku, the Alibaba-owned streaming platform. All three of the show’s platforms – Netflix, Youku and Viki – began carrying the 12-part series on Dec. 31. Ma Jiaqi plays Bai Yang, a Nanjing high schooler […]",
+   "source": "Variety",
+   "author": "Naman Ramachandran",
+   "published": "2026-12-31T05:00:00+00:00",
+   "found": "2026-12-31T06:42:04.236207+00:00",
+   "tags": [
+    "Deals & Projects"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "7e31e7d582def5d6",
    "title": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
@@ -7466,66 +7481,6 @@
    "people": [
     "Chris Manley"
    ]
-  },
-  {
-   "id": "d80c11ef1a94526c",
-   "title": "‘Scrubs’ Zach Braff & Showrunner Aseem Batra Break Down Season 2 Finale & That J.D.-Elliott Moment, Share Season 3 Hopes & To-Do List",
-   "link": "https://deadline.com/2026/12/scrubs-zach-braff-season-2-finale-jd-elliot-season-3-1237241394/",
-   "summary": "SPOILER ALERT: The story includes details about the Season 2 finale of ABC’s Scrubs revival, “My Wonderful Life”. Scrubs wrapped its second season with a packed Christmas episode, in which J.D. (Zach Braff) saved Dr. Cox’s (John C. McGinley) life after the two had teamed to save the life of Dr. Cox’s concierge patient, Turk […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-10T01:30:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "409243833034e01d",
-   "title": "France’s TF1 In Talks To Buy M6 In $2B Deal",
-   "link": "https://deadline.com/2026/12/frances-tf1-talks-buy-m6-2b-deal-1237246266/",
-   "summary": "French broadcaster TF1 has entered negotiations to acquire rival M6 in a deal worth just over $2 billion. TF1’s parent company The Bouygues Group has signed a memorandum of understanding to begin exclusive talks over the deal, which would bring together the leading French free-to-air network with the country’s fourth largest. It comes four years […]",
-   "source": "Deadline",
-   "author": "Peter White",
-   "published": "2026-12-10T01:14:43+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ed192247397ef9b9",
-   "title": "Hotel App Revisit Taps ‘The Suite Life of Zack & Cody’ Star Phill Lewis to Front Launch Campaign",
-   "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/hotel-app-revisit-booking-platform-member-reviews-phill-lewis-1236773279/",
-   "summary": "Revisit is like social media for hotel recommendations — with discounted rates and membership reviews.",
-   "source": "THR",
-   "author": "Chris Gardner",
-   "published": "2026-12-10T00:17:06+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "d4d127776b40aa15",
-   "title": "Robert Pattinson on His Busy Year and James Bond Casting: “What Am I Supposed to Do, Say No?”",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-james-bond-casting-busy-year-1236773294/",
-   "summary": "The 'Primetime' star jokingly responded to memes suggesting he's being cast in every major Hollywood movie, taking jobs from other actors.",
-   "source": "THR",
-   "author": "Lexi Carson",
-   "published": "2026-12-10T00:10:00+00:00",
-   "found": "2026-12-10T05:47:36.744308+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
   },
   {
    "id": "17aa8f682cdc0eca",
