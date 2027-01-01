@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:55:03.897493+00:00",
+ "updated": "2027-01-01T02:49:23.400122+00:00",
  "people": [
   {
    "name": "",
@@ -335,13 +335,14 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 18,
+ "search_cursor": 20,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
   "13eb7ff74db5d319",
   "176c2d51593f3b73",
   "17aa8f682cdc0eca",
+  "17e66ce9007c3f3c",
   "1e17276d3d9cfc7b",
   "3144c4ad210552b4",
   "3a99bde45977e8e2",
@@ -471,6 +472,21 @@
    ],
    "business": true,
    "people": []
+  },
+  {
+   "id": "17e66ce9007c3f3c",
+   "title": "Page 195 – Movie news, TV news, awards news, lifestyle news, business news and more from The Hollywood Reporter.",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0X2dOUnFhZlhsSUxNMVJTd0NseDJvdUVZUnNMeTVUMGlMZkt3azk1OF93RGw3blhwcXNKU1dBaXNsY0VWY2RhQ0VyX1o2SFNvWXhTNTBQa1dlV1lvSFpwUUNB?oc=5",
+   "summary": "Page 195 – Movie news, TV news, awards news, lifestyle news, business news and more from The Hollywood Reporter. The Hollywood Reporter",
+   "source": "THR",
+   "author": "",
+   "published": "2026-12-30T21:09:06+00:00",
+   "found": "2027-01-01T02:49:23.400122+00:00",
+   "tags": [],
+   "business": false,
+   "people": [
+    "Jefferson White"
+   ]
   },
   {
    "id": "22ee6f44cc9d1d47",
@@ -6649,224 +6665,6 @@
    "found": "2026-12-11T12:06:59.725556+00:00",
    "tags": [
     "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "8edabbe972ab6eed",
-   "title": "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
-   "link": "https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635/",
-   "summary": "The cast of “Family Ties” reunited on Thursday as part of NBC’s massive 100-year celebration. Michael J. Fox (Alex P. Keaton) Michael Gross (Steve Keaton), Justine Bateman (Mallory Keaton), Tina Yothers (Jennifer Keaton) and Tracey Pollan (Ellen Reed) came out on stage “NBC100: The Live Celebration,” which took place at the Dolby Theater in Los […]",
-   "source": "Variety",
-   "author": "Emily Longeretta",
-   "published": "2026-12-11T02:37:59+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "e8ea1c86d0a34410",
-   "title": "‘Parks and Recreation’ Cast Reunites With Li’l Sebastian for NBC’s 100th Anniversary: ‘The Greatest Star in NBC History’",
-   "link": "https://variety.com/2026/tv/news/parks-and-recreation-cast-reunites-nbc-100-lil-sebastian-1236969319/",
-   "summary": "Pawnee’s most famous miniature horse, Li’l Sebastian, joined the stars of “Parks and Recreation” at NBC100, the live 100th anniversary special on Thursday night. Amy Poehler, Chris Pratt, Rob Lowe, Retta and Jim O’Heir took the stage during the telecast and paid tribute to some of the famous animals that have graced NBC TV shows, […]",
-   "source": "Variety",
-   "author": "Jordan Moreau",
-   "published": "2026-12-11T01:56:24+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "f20de5f082bb68c1",
-   "title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100",
-   "link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
-   "summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the three-hour, live TV special celebrating NBC’s 100-year anniversary. Jenna Fischer, Angela Kinsey and Phyllis Smith appeared on stage as “the Party […]",
-   "source": "Variety",
-   "author": "Ethan Shanfeld",
-   "published": "2026-12-11T01:43:13+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ee394e76d249963b",
-   "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
-   "link": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
-   "summary": "Lady Gaga has been cast as a voice and motion-capture actor for CD Projekt Red’s highly anticipated “The Witcher 4” video game. In a new trailer for the game, which debuted Thursday during The Game Awards, we’re introduced to Gaga’s character, the bloodthirsty Aurelia. She’s featured briefly in the final moments of the video, when […]",
-   "source": "Variety",
-   "author": "Jennifer Maas",
-   "published": "2026-12-11T01:23:13+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "5e37578b35c7e3a9",
-   "title": "‘BioShock 4’ First Look, Title Revealed as 2K Sets Full Remake of Original Game for 2028",
-   "link": "https://variety.com/2026/gaming/news/bioshock-4-teaser-title-original-game-remake-2028-1236971419/",
-   "summary": "Big news for “BioShock” fans as developer 2K has announced a ground-up remake of the original “BioShock” and unveiled the first teaser for the fourth “BioShock” game, which has been titled “BioShock Memento Mori.” Per 2K’s description for the new game, “The next definitive chapter in the ‘BioShock’ universe will force players to confront the […]",
-   "source": "Variety",
-   "author": "Jennifer Maas",
-   "published": "2026-12-11T01:19:15+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Writers & Directors",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "fe3f46a6bebcb839",
-   "title": "FilmQuest’s Inaugural Marché du Cthulhu Market Lands Four Deals Ahead of 2027 Return (EXCLUSIVE)",
-   "link": "https://variety.com/2026/film/news/filmquest-inaugural-marche-du-cthulhu-market-four-deals-1236971801/",
-   "summary": "FilmQuest’s Marché du Cthulhu film market has landed four film deals following its inaugural iteration, with active sales discussions underway for several additional titles. The film market, named for H.P. Lovecraft’s beast, launched alongside the festival’s 13th edition this year in Provo, Utah. The inaugural Marché ran Oct. 27-29, concurrent with the festival, in a […]",
-   "source": "Variety",
-   "author": "Mya Copeland",
-   "published": "2026-12-10T23:58:21+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "015706f53e8b15bf",
-   "title": "Robert Pattinson Found Out About James Bond Casting “20 Minutes” Before It Was Announced: “Oh Ok, It’s Happening”",
-   "link": "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
-   "summary": "After landing the coveted role of 007, Robert Pattinson didn’t have to worry about blowing his cover. The newly Golden Globe-nominated actor recently noted that he only learned about his casting as James Bond “20 minutes” before the news broke, so he didn’t have to keep it a secret for long. “I mean, I only […]",
-   "source": "Deadline",
-   "author": "Glenn Garner",
-   "published": "2026-12-10T23:52:40+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "713a9906791ad99d",
-   "title": "TelevisaUnivision Shake Up: Juan Pablo Newman Named New CEO as Daniel Alegre Exits",
-   "link": "https://www.hollywoodreporter.com/business/business-news/televisaunivision-juan-pablo-newman-new-ceo-1236774452/",
-   "summary": "The current chief is exiting after \"following a loss in his family\" a few weeks ago.",
-   "source": "THR",
-   "author": "Alex Weprin",
-   "published": "2026-12-10T23:44:08+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Agents & Managers"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c0b35fd7773990f9",
-   "title": "TelevisaUnivision Names Juan Pablo Newman CEO, Replacing Daniel Alegre",
-   "link": "https://variety.com/2026/tv/news/televisaunivision-juan-pablo-newman-ceo-daniel-alegre-1236971952/",
-   "summary": "Spanish-language giant TelevisaUnivision said its current chief financial officer,. Juan Pablo Newman, would take the reins of the company as CEO, succeeding Daniel Alegre, who will step down to “dedicate time to his family following a loss in his family two weeks ago.” The executive shuffle will likely raise eyebrows as Alegre, a former chief […]",
-   "source": "Variety",
-   "author": "Brian Steinberg",
-   "published": "2026-12-10T23:33:11+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "07fb35148447c111",
-   "title": "‘The Murder of JonBenet Ramsey’ Cast Guide: Who’s Who in Netflix’s True Crime Series",
-   "link": "https://variety.com/lists/murder-of-jonbenet-ramsey-cast-guide-netflix-true-crime/",
-   "summary": "The death of six-year-old JonBenét Ramsey is one of the most discussed, debated and closely followed unsolved murders of the late ’90s. On Christmas night 1996, Ramsey was found murdered in her family’s home in Boulder, Colo. She had an 8.5 inch fracture on the side of her head, and a garrote was tied around […]",
-   "source": "Variety",
-   "author": "Isabelle Farina",
-   "published": "2026-12-10T23:30:00+00:00",
-   "found": "2026-12-11T12:06:59.725556+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2790d40819d87d27",
-   "title": "Sydney Sweeney, Belmont Cameli’s ‘Hollow’ Lands 2028 Release From Sony",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329/",
-   "summary": "Nicholas Galitzine also stars in Lindsey Anderson Beer's feature that adapts her novel reimagining of 'The Legend of Sleepy Hollow.'",
-   "source": "THR",
-   "author": "Ryan Gajewski",
-   "published": "2026-12-10T22:12:18+00:00",
-   "found": "2026-12-10T22:59:52.492997+00:00",
-   "tags": [
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "aa0e1e05f2734360",
-   "title": "Sydney Sweeney Starring ‘Hollow’ From Lindsey Anderson Beer & Sony Sets 2028 Release Date",
-   "link": "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/",
-   "summary": "That LuckyChap Sydney Sweeney Sleepy Hollow project that Sony scooped up, Hollow, will ride into theaters on Feb. 11, 2028. Deadline first told you about the project which Lindsey Anderson Beer is directing, producing and adapting off her debut novel. In addition to LuckyChap, Sweeney’s Honey Trap banner also producing. Beer is also producing through […]",
-   "source": "Deadline",
-   "author": "Anthony D'Alessandro",
-   "published": "2026-12-10T22:08:39+00:00",
-   "found": "2026-12-10T22:59:52.492997+00:00",
-   "tags": [
-    "Casting",
-    "Deals & Projects",
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "226791c535027c08",
-   "title": "Skydance’s Warner Bros. TV Sets Org Chart, Combines Some Functions With CBS Studios",
-   "link": "https://www.hollywoodreporter.com/business/business-news/skydances-warner-bros-tv-studio-org-chart-1236774295/",
-   "summary": "Several WBTV executives will depart after the restructuring.",
-   "source": "THR",
-   "author": "Rick Porter",
-   "published": "2026-12-10T22:03:21+00:00",
-   "found": "2026-12-10T22:59:52.492997+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "873f5864bc4c8266",
-   "title": "Warner Bros. TV Studios Sets Structure Under Channing Dungey & Matt Thunell With Executive Departures, Starts Integration With CBS Studios",
-   "link": "https://deadline.com/2026/12/warner-bros-tv-studios-structure-integration-cbs-studios-1237247222/",
-   "summary": "It may not be long before Skydance has a single television studio as the company is moving at a quick pace with consolidating its TV production units following the Paramount-Warner Bros. Discovery merger. Channing Dungey and Matt Thunell, Presidents of Warner Bros. Television Studios, have unveiled the structure of the new Skydance TV studio that […]",
-   "source": "Deadline",
-   "author": "Nellie Andreeva",
-   "published": "2026-12-10T22:00:19+00:00",
-   "found": "2026-12-10T22:59:52.492997+00:00",
-   "tags": [
-    "Deals & Projects"
    ],
    "business": true,
    "people": []
