@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:15:17.191923+00:00",
+ "updated": "2027-01-02T07:52:54.729510+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 26,
+ "search_cursor": 28,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -6244,36 +6244,6 @@
    "author": "Payton Turkeltaub",
    "published": "2026-12-12T16:44:29+00:00",
    "found": "2026-12-12T22:24:57.608848+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "ae202c0aca2cb55e",
-   "title": "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/",
-   "summary": "\"I could throw rocks all day and I'm not going to get a Jim Brown. I'm not going to get a Charles Bronson. I'm not going to get them,\" the Oscar winner said.",
-   "source": "THR",
-   "author": "McKinley Franklin",
-   "published": "2026-12-12T04:29:22+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "489e6d11098eb08a",
-   "title": "Nickelodeon Sets New ‘Cozy’ Life-Sim Game Featuring SpongeBob, Garfield, Katara and More (Gaming News Roundup)",
-   "link": "https://variety.com/2026/gaming/news/gaming-news-roundup-december-7-1236968958/",
-   "summary": "Trailmark Games and Nickelodeon announced a new life-simulation game, “Nickelodeon Cozy Adventures.” Featuring beloved characters like SpongeBob, Katara and Garfield, players are tasked with rebuilding campgrounds after “Rugrats’” Reptar destroys the grand opening. The game invites players to explore islands, complete quests and play minigames. “Nickelodeon Cozy Adventures” is set to launch on con",
-   "source": "Variety",
-   "author": "Tanya Fedak",
-   "published": "2026-12-12T03:41:00+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
    "tags": [
     "Deals & Projects"
    ],
