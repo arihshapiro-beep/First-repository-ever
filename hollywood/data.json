@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:58:29.755283+00:00",
+ "updated": "2027-01-02T01:15:17.191923+00:00",
  "people": [
   {
    "name": "",
@@ -335,7 +335,7 @@
   "https://www.hollywoodreporter.com/feed/?paged=3": 10,
   "https://www.hollywoodreporter.com/c/business/feed/": 10
  },
- "search_cursor": 24,
+ "search_cursor": 26,
  "alerted": [
   "0359c18088737022",
   "037c17856c6e7bb0",
@@ -382,6 +382,21 @@
   "ff0dc9ba25000287"
  ],
  "items": [
+  {
+   "id": "4bc595c2b5ba2a54",
+   "title": "‘The Traitors UK’ Season 5 Cast Photos: Meet Civilian Contestants & Episode Release Guide For BBC Competition",
+   "link": "https://deadline.com/gallery/the-traitors-uk-season-5-cast-photos-bbc/",
+   "summary": "BBC One is starting off 2027 with treachery and deceit as The Traitors UK Season 5 premieres with a new group of players. Claudia Winkleman returns to host the game and welcomes contestants to the Scottish Highlands, where they hope to win up to £120,000. However, their road to victory will not be easy as hidden […]",
+   "source": "Deadline",
+   "author": "Armando Tinoco",
+   "published": "2027-01-02T00:30:21+00:00",
+   "found": "2027-01-02T01:15:17.191923+00:00",
+   "tags": [
+    "Casting"
+   ],
+   "business": true,
+   "people": []
+  },
   {
    "id": "b294ffb0645ec739",
    "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
@@ -6261,82 +6276,6 @@
    "found": "2026-12-12T05:56:46.900603+00:00",
    "tags": [
     "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "99c5ae0932cda2b4",
-   "title": "Denis Villeneuve Explains Bold ‘Dune 3’ Choices, From Aging Up Chalamet to Changing Zendaya’s Arc, and Casting Pattinson as Bond: ‘I Think the Pope Must Have an Opinion’",
-   "link": "https://variety.com/2026/film/awards/denis-villeneuve-dune-3-robert-pattinson-james-bond-1236972528/",
-   "summary": "Denis Villeneuve’s own mother has an opinion about James Bond. So do his brothers. And, he suspects, probably even the Pope. “Everybody has an opinion about Bond,” Villeneuve tells Variety. “Your president has an opinion about who should be Bond.” The debate quieted, at least officially, on Nov. 16, when Amazon MGM Studios named Robert […]",
-   "source": "Variety",
-   "author": "Clayton Davis",
-   "published": "2026-12-12T00:25:15+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
-   "tags": [
-    "Agents & Managers",
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "2c538842169c1667",
-   "title": "Devon Sawa, Rico Nasty Join ‘Gasoline’ From ‘SLC Punk!’ Director James Merendino (Exclusive)",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/devon-sawa-rico-nasty-gasoline-weezer-fishbone-merendino-1236775205/",
-   "summary": "Weezer's Brian Bell and Fishbone's Angelo Moore will also have roles in the feature that is set in the 1990s punk rock scene and stars Tanner Buchanan and Peyton Elizabeth Lee.",
-   "source": "THR",
-   "author": "Ryan Gajewski",
-   "published": "2026-12-11T23:47:11+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
-   "tags": [
-    "Writers & Directors"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "3c443da5bc3823c6",
-   "title": "Charlie Cox Says Potential Daredevil Recasting “Doesn’t Worry Me”",
-   "link": "https://deadline.com/2026/12/charlie-cox-potential-daredevil-recasting-doesnt-worry-me-1237248739/",
-   "summary": "After his version of blind justice came back from cancelation once, Charlie Cox isn’t too concerned about what Marvel decides to do with Daredevil next. Following the Disney+ cancellation of Daredevil: Born Again after the upcoming third season, the actor behind Matt Murdock/Daredevil admitted he “would have put money on the fact that it was […]",
-   "source": "Deadline",
-   "author": "Glenn Garner",
-   "published": "2026-12-11T22:12:40+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
-   "tags": [
-    "Casting"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "4241ac0d2e8e3508",
-   "title": "Lego Owner Acquires Theme Park Company Merlin, Operator of Legoland",
-   "link": "https://www.hollywoodreporter.com/business/business-news/lego-owner-buys-legoland-owner-merlin-entertainment-1236775157/",
-   "summary": "Financial terms of the deal between Lego owner KIRKBI A/S and Merlin owner Blackstone were not disclosed.",
-   "source": "THR",
-   "author": "Alex Weprin",
-   "published": "2026-12-11T21:51:52+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
-   "tags": [
-    "Deals & Projects"
-   ],
-   "business": true,
-   "people": []
-  },
-  {
-   "id": "c4ff5fc2e28493de",
-   "title": "Did the ‘Heated Rivalry’ Cast Shack Up at This Mexican Resort?",
-   "link": "https://variety.com/2026/shopping/news/heated-rivalry-mexico-hotel-w-punta-de-mita-puerto-vallarta-1236972006/",
-   "summary": "It’s getting heated in Mexico. The official “Heated Rivalry” Instagram account posted a video of the show’s cast and crew posing together on a beach this week as they wrapped filming on the second and third seasons of the hit Crave television series. Stars Connor Storrie and Hudson Williams were both spotted in the video, […]",
-   "source": "Variety",
-   "author": "Tim Chan",
-   "published": "2026-12-11T21:40:32+00:00",
-   "found": "2026-12-12T05:56:46.900603+00:00",
-   "tags": [
-    "Casting"
    ],
    "business": true,
    "people": []
